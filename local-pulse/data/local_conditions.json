@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:58:25.568887+00:00",
+  "generatedAt": "2026-11-28T19:52:09.217670+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,16 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-11-28T13:00:00-05:00",
-        "temperature": 50,
-        "temperatureUnit": "F",
-        "windSpeed": "15 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "startTime": "2026-11-28T14:00:00-05:00",
         "temperature": 51,
@@ -127,6 +117,16 @@
         "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0,
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-11-29T01:00:00-05:00",
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ]
   },
@@ -134,126 +134,45 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "Garden State Parkway southbound : Crash",
-      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway southbound North of Exit 137 - NJ 28 (Cranford Twp) left lane blocked",
-      "published": "Sat, 28 Nov 2026 13:56:35 -0500",
+      "title": "New Jersey Turnpike/I-95 northbound : Disabled vehicle",
+      "description": "NJ Turnpike Auth.: Disabled vehicle on New Jersey Turnpike/I-95 Local Lanes northbound South of Exit 72 (NB) - US 9W/US 1&9/US 46 (Englewood) 1 Center lane of 3 lanes blocked",
+      "published": "Sat, 28 Nov 2026 14:37:34 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.6659305018,
-      "longitude": -74.2857499022
+      "latitude": 40.8705278471962,
+      "longitude": -73.9788268749751
     },
     {
       "type": "incident",
       "title": "Taconic State Parkway southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway southbound north of Exit 28 - Pudding St. (Putnam Valley) right shoulder of 2 lanes blocked MM 29.6 CAD#99251080",
-      "published": "Sat, 28 Nov 2026 13:53:00 -0500",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway southbound at Exit 17A - US 202; NY 35; Crompond Road (Yorktown) right shoulder of 3 lanes blocked MM 17.0 CAD#99253080",
+      "published": "Sat, 28 Nov 2026 14:34:32 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.4469,
-      "longitude": -73.8164
+      "latitude": 41.2913,
+      "longitude": -73.821
     },
     {
       "type": "incident",
-      "title": "Southern State Parkway eastbound : Crash",
-      "description": "NYSDOT - Region 10: Crash on Southern State Parkway eastbound between Exit 17N - Hempstead Avenue (Hempstead) and Exit 18 - Eagle Avenue (Hempstead) 1 Left lane of 3 lanes closed",
-      "published": "Sat, 28 Nov 2026 13:52:01 -0500",
+      "title": "I-87 - NYS Thruway northbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at Before Woodbury Toll Barrier starting 2:02 PM, 11/28/2026 [CARS CAD-263320201]",
+      "published": "Sat, 28 Nov 2026 14:02:37 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.68227,
-      "longitude": -73.6630020141601
+      "latitude": 41.25331,
+      "longitude": -74.163498
     },
     {
       "type": "incident",
-      "title": "New Jersey Turnpike : Debris",
-      "description": "NJ Turnpike Auth.: Debris on New Jersey Turnpike inside exit Interchange 9 - NJ 18 (East Brunswick Twp) 1 Center lane of 11 lanes blocked",
-      "published": "Sat, 28 Nov 2026 13:36:34 -0500",
+      "title": "Sprain Brook State Pkwy southbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on Sprain Brook State Pkwy southbound at START ROUTE Sprain Brook State Parkway (Eastchester) right shoulder of 3 lanes blocked MM 0.1 CAD#99252080",
+      "published": "Sat, 28 Nov 2026 14:01:12 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.478255,
-      "longitude": -74.407705
-    },
-    {
-      "type": "incident",
-      "title": "I-287 - Cross Westchester Expwy westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-287 - Cross Westchester Expwy westbound at Before Exit 9 (I-287) - Hutchinson River Parkway starting 1:22 PM, 11/28/2026 [CARS CAD-263320185]",
-      "published": "Sat, 28 Nov 2026 13:22:29 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.014224,
-      "longitude": -73.716924
-    },
-    {
-      "type": "incident",
-      "title": "NJ 24 westbound : Disabled vehicle",
-      "description": "NJ DOT - STMC: Disabled Vehicle on NJ 24 Westbound At Exit 1 - CR 511/Whippany Rd (Morris Twp), right shoulder closed",
-      "published": "Sat, 28 Nov 2026 13:14:02 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.8031539916992,
-      "longitude": -74.4434356689453
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at After Exit 17 (I-87) - Newburgh (I-84 - Rte 17K) starting 1:08 PM, 11/28/2026 [CARS CAD-263320179]",
-      "published": "Sat, 28 Nov 2026 13:08:13 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.591199,
-      "longitude": -74.087734
-    },
-    {
-      "type": "incident",
-      "title": "CT 9S_X23B_OFF unknown : Emergency construction",
-      "description": "ConnDOT: RT 9 Southbound Exit 23B OFFRAMP CLOSED because of Emergency Road Work. Reported Saturday, November 28 at 12:54 pm.",
-      "published": "Sat, 28 Nov 2026 13:44:40 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.55954,
-      "longitude": -72.64552
-    },
-    {
-      "type": "incident",
-      "title": "Garden State Parkway northbound : Debris",
-      "description": "NJ Turnpike Auth.: Debris on Garden State Parkway northbound South of Exit 74 - CR 614 (Lacey Twp) 1 Center lane of 3 lanes blocked",
-      "published": "Sat, 28 Nov 2026 12:47:51 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 39.8441131644767,
-      "longitude": -74.2235859315063
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway eastbound : Crash with Injuries",
-      "description": "NYSTA - Statewide Ops.: injury crash ,right lane blocked on I-90 - NYS Thruway eastbound at Before Exit 41 (I-90) - Waterloo (Rte 414) starting 12:49 PM, 11/28/2026 [CARS CAD-263320160]",
-      "published": "Sat, 28 Nov 2026 12:49:04 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.992169,
-      "longitude": -76.750651
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at After Exit 14A (I-87) - Garden State Parkway Connection NJ starting 12:18 PM, 11/28/2026 [CARS CAD-263320155]",
-      "published": "Sat, 28 Nov 2026 12:18:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.097217,
-      "longitude": -74.049328
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway eastbound : Vehicle fire",
-      "description": "NYSTA - Statewide Ops.: vehicle on fire on I-90 - NYS Thruway eastbound at Before Exit 41 (I-90) - Waterloo (Rte 414) starting 12:17 PM, 11/28/2026 [CARS CAD-263320150]",
-      "published": "Sat, 28 Nov 2026 12:17:59 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.998478,
-      "longitude": -76.728647
-    },
-    {
-      "type": "incident",
-      "title": "I-287 - Cross Westchester Expwy westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-287 - Cross Westchester Expwy westbound at Before Exit 9 (I-287) - Hutchinson River Parkway starting 11:32 AM, 11/28/2026 [CARS CAD-263320131]",
-      "published": "Sat, 28 Nov 2026 11:32:43 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.03252,
-      "longitude": -73.752469
+      "latitude": 40.9361,
+      "longitude": -73.8366
     },
     {
       "type": "incident",
       "title": "NJ 140 both directions : Downed pole",
       "description": "NJ DOT - STMC: Downed Pole/Wires on NJ 140 Both Directions At US 130/Shell Rd (Carneys Point Twp), All lanes closed eastbound; All lanes closed westbound",
-      "published": "Sat, 28 Nov 2026 11:38:35 -0500",
+      "published": "Sat, 28 Nov 2026 14:47:43 -0500",
       "link": "https://511nj.org/",
       "latitude": 39.6873397827148,
       "longitude": -75.4880065917969
@@ -1807,11 +1726,152 @@
       "longitude": -74.1505620476053
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "title": "Doctor finally learns what became of children he saved 60 years ago",
+      "url": "https://www.duluthnewstribune.com/lifestyle/doctor-finally-learns-what-became-of-children-he-saved-60-years-ago",
+      "domain": "duluthnewstribune.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/6d/e5/21a24df043ab92aa30e94bc50fb0/kimberly-wachter-ev-duthoy-sue-bruns-at-the-good-life-cafe-in-park-rapids.jpg"
+    },
+    {
+      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – The Oakland Press",
+      "url": "https://www.theoaklandpress.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
+      "domain": "theoaklandpress.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://www.theoaklandpress.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+    },
+    {
+      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – Oneida Dispatch",
+      "url": "https://www.oneidadispatch.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
+      "domain": "oneidadispatch.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://www.oneidadispatch.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+    },
+    {
+      "title": "Thanksgiving travelers could face weather delays as over 150 , 000 remain without power",
+      "url": "https://www.nbcnews.com/news/us-news/thanksgiving-travelers-face-weather-delays-150000-remain-power-rcna611675",
+      "domain": "nbcnews.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261128-Boston-Travelers-aa-1120-94e945.jpg"
+    },
+    {
+      "title": "PSE & G Restores Power to All Customers Affected by Thanksgiving Storm",
+      "url": "https://www.prnewswire.com/news-releases/pseg-restores-power-to-all-customers-affected-by-thanksgiving-storm-302952055.html",
+      "domain": "prnewswire.com",
+      "seenDate": "20261128T193000Z",
+      "image": null
+    },
+    {
+      "title": "National - Carroll Broadcasting Inc . ",
+      "url": "https://wkjc.com/national/6c87df677c055c965125c9cffc1c6fe3",
+      "domain": "wkjc.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://s3.amazonaws.com/syndication.abcaudio.com/files/2026-11-28/saturday-travel-map-abc-jt-261127_1795803658400_hpEmbed.jpg"
+    },
+    {
+      "title": "Millions clean up after massive Thanksgiving storms flood streets , knock out power",
+      "url": "https://www.theboneonline.com/news/national/millions-clean-up-after-massive-thanksgiving-storms-flood-streets-knock-out-power/BTNWOY5HJMY5NETGJ23NQE3YLI/",
+      "domain": "theboneonline.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://cmg-cmg-rd-20104-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2F36E2EWMSO47MPOM6XWRC7ERU5E.jpg?auth=f6245e10ca9e7780a2ce4ac4ad7caace7642d248ea089dbc20b9df21369c9dc4&smart=true"
+    },
+    {
+      "title": "Doctor finally learns what became of children he saved 60 years ago",
+      "url": "https://www.thedickinsonpress.com/lifestyle/doctor-finally-learns-what-became-of-children-he-saved-60-years-ago",
+      "domain": "thedickinsonpress.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/6d/e5/21a24df043ab92aa30e94bc50fb0/kimberly-wachter-ev-duthoy-sue-bruns-at-the-good-life-cafe-in-park-rapids.jpg"
+    },
+    {
+      "title": "Commodore Barry Bridge expected to reopen Sunday",
+      "url": "https://www.delcotimes.com/2026/11/28/commodore-barry-bridge-expected-to-reopen-sunday/",
+      "domain": "delcotimes.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://www.delcotimes.com/wp-content/uploads/2026/11/image-2026-11-28T135424.509.jpg"
+    },
+    {
+      "title": "Doctor finally learns what became of children he saved 60 years ago",
+      "url": "https://www.brainerddispatch.com/lifestyle/doctor-finally-learns-what-became-of-children-he-saved-60-years-ago",
+      "domain": "brainerddispatch.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/6d/e5/21a24df043ab92aa30e94bc50fb0/kimberly-wachter-ev-duthoy-sue-bruns-at-the-good-life-cafe-in-park-rapids.jpg"
+    },
+    {
+      "title": "Αντιμέτωπες με νέα κακοκαιρία οι ΗΠΑ – Χιλιάδες νοικοκυριά ακόμα χωρίς ρεύμα από την προηγούμενη θεομηνία",
+      "url": "https://www.inewsgr.com/182/antimetopes-me-nea-kakokairia-oi-ipa--chiliades-noikokyria-akoma-choris-revma-apo-tin-proigoumeni-theominia.htm",
+      "domain": "inewsgr.com",
+      "seenDate": "20261128T193000Z",
+      "image": "https://images32.inewsgr.com/6094/60947497/1.jpg"
+    },
+    {
+      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – Hartford Courant",
+      "url": "https://www.courant.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
+      "domain": "courant.com",
+      "seenDate": "20261128T191500Z",
+      "image": "https://www.courant.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+    },
+    {
+      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – The Mercury",
+      "url": "https://www.pottsmerc.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
+      "domain": "pottsmerc.com",
+      "seenDate": "20261128T191500Z",
+      "image": "https://www.pottsmerc.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+    },
+    {
+      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – Daily Herald",
+      "url": "https://www.dailyherald.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
+      "domain": "dailyherald.com",
+      "seenDate": "20261128T191500Z",
+      "image": "https://www.dailyherald.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+    },
+    {
+      "title": "Parts of the US clean up , power being restored after Thanksgiving storm soaks East Coast",
+      "url": "https://abc30.com/story/parts-us-clean-power-being-restored-thanksgiving-storm-soaks-east-coast/20095169/",
+      "domain": "abc30.com",
+      "seenDate": "20261128T191500Z",
+      "image": "https://cdn.abcotvs.com/dip/images/20095346_112826-ktrk-east-coast-flooding-ap-img.jpg"
+    },
+    {
+      "title": "New York Macy Parade Has Never Been Postponed in 100 Years . This Thanksgiving Storm Just Made History and Left Millions of Travelers Holding the Bill » Live Insurance News",
+      "url": "https://www.liveinsurancenews.com/new-yorks-macys-parade-has-never-been-postponed-in-100-years-this-thanksgiving-storm/8578121/",
+      "domain": "liveinsurancenews.com",
+      "seenDate": "20261128T191500Z",
+      "image": "https://www.liveinsurancenews.com/wp-content/uploads/2026/11/New-York-Parade-Postponed-1.jpg"
+    },
+    {
+      "title": "ABC - National News - Xtra 99 . 1 FM - Today Hits and Yesterday Favorites",
+      "url": "https://xtra99.com/abc-national-news/37b6d2febd00423003f28bb76cd87b7a",
+      "domain": "xtra99.com",
+      "seenDate": "20261128T190000Z",
+      "image": "https://s3.amazonaws.com/syndication.abcaudio.com/files/2026-11-28/saturday-travel-map-abc-jt-261127_1795803658400_hpEmbed.jpg"
+    },
+    {
+      "title": "Doctor finally learns what became of children he saved 60 years ago",
+      "url": "https://www.dglobe.com/lifestyle/doctor-finally-learns-what-became-of-children-he-saved-60-years-ago",
+      "domain": "dglobe.com",
+      "seenDate": "20261128T183000Z",
+      "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/6d/e5/21a24df043ab92aa30e94bc50fb0/kimberly-wachter-ev-duthoy-sue-bruns-at-the-good-life-cafe-in-park-rapids.jpg"
+    },
+    {
+      "title": "Worst Thanksgiving Storm in Decades Leaves Nearly a Million Without Power on the East Coast",
+      "url": "https://www.latintimes.com/noreaster-east-coast-power-outages-parade-postponed-601927",
+      "domain": "latintimes.com",
+      "seenDate": "20261128T183000Z",
+      "image": "https://d.latintimes.com/en/full/484958/nyc-flood.jpg"
+    },
+    {
+      "title": "US coastal storm leaves homes flooded , thousands without power",
+      "url": "https://www.orissapost.com/us-coastal-storm-leaves-homes-flooded-thousands-without-power/",
+      "domain": "orissapost.com",
+      "seenDate": "20261128T183000Z",
+      "image": "https://www.orissapost.com/wp-content/uploads/2026/11/Ians.png"
+    }
+  ],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 19 records",
+    "incidents": "available: 10 records",
     "construction": "available: 167 records",
-    "news": "unavailable: HTTP Error 429: Too Many Requests"
+    "news": "available: 20 records"
   }
 }
