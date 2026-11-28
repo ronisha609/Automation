@@ -1,49 +1,24 @@
 {
-  "generatedAt": "2026-11-27T19:59:41.725729+00:00",
+  "generatedAt": "2026-11-28T18:58:33.890967+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. The weather service has a Coastal Flood Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 3 construction zones could slow you down. It's 50°F, Scattered Rain Showers, up to 50°.",
+  "text": "Good morning, Central New Jersey. No crashes nearby right now, but 3 construction zones could slow you down. It's 50°F, Mostly Cloudy, up to 51°.",
   "source": "rules",
-  "fingerprint": "6b4d541d837c747b",
+  "fingerprint": "7ffdf908ab36a8d6",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Friday, November 27",
+    "date": "Saturday, November 28",
     "special": "",
     "weather": {
-      "now": "50°F, Scattered Rain Showers",
-      "low": 45,
-      "high": 50,
-      "maxRainChance": 29,
-      "wettestHour": "3 PM",
+      "now": "50°F, Mostly Cloudy",
+      "low": 42,
+      "high": 51,
+      "maxRainChance": 1,
+      "wettestHour": "1 PM",
       "hoursCovered": 12
     },
-    "weatherAlerts": [
-      {
-        "event": "Coastal Flood Advisory",
-        "headline": "Coastal Flood Advisory issued November 27 at 2:52PM EST until November 27 at 3:00PM EST by NWS Mount Holly NJ",
-        "severity": "Minor",
-        "instruction": ""
-      },
-      {
-        "event": "Coastal Flood Advisory",
-        "headline": "Coastal Flood Advisory issued November 27 at 2:52PM EST until November 27 at 3:00PM EST by NWS Mount Holly NJ",
-        "severity": "Minor",
-        "instruction": ""
-      },
-      {
-        "event": "Coastal Flood Warning",
-        "headline": "Coastal Flood Warning issued November 27 at 2:52PM EST until November 27 at 8:00PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood wate"
-      },
-      {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued November 27 at 8:56AM EST until November 27 at 6:00PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles."
-      }
-    ],
+    "weatherAlerts": [],
     "roads": [
       {
         "what": "construction",
@@ -68,12 +43,7 @@
       "incidents": 0,
       "construction": 3
     },
-    "headlines": [
-      "Major storm batters US on Thanksgiving holiday",
-      "Thanksgiving storms leave nearly a million without power across the US - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
-      "ΗΠΑ : Σχεδόν 1 εκατ . νοικοκυριά χωρίς ρεύμα στις Ευχαριστίες",
-      "У Нью - Йорку через шторм уперше в історії перенесли парад до Дня подяки"
-    ]
+    "headlines": []
   },
   "ntfyTopic": "local-pulse-nj"
 }
