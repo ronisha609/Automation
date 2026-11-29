@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:52:09.217670+00:00",
+  "generatedAt": "2026-11-29T01:10:03.942482+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,66 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-11-28T14:00:00-05:00",
-        "temperature": 51,
-        "temperatureUnit": "F",
-        "windSpeed": "15 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-11-28T15:00:00-05:00",
-        "temperature": 51,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-11-28T16:00:00-05:00",
-        "temperature": 50,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-11-28T17:00:00-05:00",
-        "temperature": 48,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
-      {
-        "startTime": "2026-11-28T18:00:00-05:00",
-        "temperature": 47,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Clear",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
-      {
-        "startTime": "2026-11-28T19:00:00-05:00",
-        "temperature": 46,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "W",
-        "shortForecast": "Clear",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
       {
         "startTime": "2026-11-28T20:00:00-05:00",
         "temperature": 45,
@@ -127,6 +67,66 @@
         "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0,
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-11-29T02:00:00-05:00",
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-11-29T03:00:00-05:00",
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      },
+      {
+        "startTime": "2026-11-29T04:00:00-05:00",
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      },
+      {
+        "startTime": "2026-11-29T05:00:00-05:00",
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      },
+      {
+        "startTime": "2026-11-29T06:00:00-05:00",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "SW",
+        "shortForecast": "Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "startTime": "2026-11-29T07:00:00-05:00",
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "SW",
+        "shortForecast": "Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ]
   },
@@ -134,39 +134,66 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "New Jersey Turnpike/I-95 northbound : Disabled vehicle",
-      "description": "NJ Turnpike Auth.: Disabled vehicle on New Jersey Turnpike/I-95 Local Lanes northbound South of Exit 72 (NB) - US 9W/US 1&9/US 46 (Englewood) 1 Center lane of 3 lanes blocked",
-      "published": "Sat, 28 Nov 2026 14:37:34 -0500",
+      "title": "I-87 - NYS Thruway southbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at After Exit 7 (I-87) - Ardsley (Rte 9A) starting 8:05 PM, 11/28/2026 [CARS CAD-263320308]",
+      "published": "Sat, 28 Nov 2026 20:05:54 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.8705278471962,
-      "longitude": -73.9788268749751
-    },
-    {
-      "type": "incident",
-      "title": "Taconic State Parkway southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway southbound at Exit 17A - US 202; NY 35; Crompond Road (Yorktown) right shoulder of 3 lanes blocked MM 17.0 CAD#99253080",
-      "published": "Sat, 28 Nov 2026 14:34:32 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.2913,
-      "longitude": -73.821
+      "latitude": 41.012013,
+      "longitude": -73.849124
     },
     {
       "type": "incident",
       "title": "I-87 - NYS Thruway northbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at Before Woodbury Toll Barrier starting 2:02 PM, 11/28/2026 [CARS CAD-263320201]",
-      "published": "Sat, 28 Nov 2026 14:02:37 -0500",
+      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at Before Exit 6 (I-87) - Yonkers - Bronxville - Tuckahoe Rd starting 7:38 PM, 11/28/2026 [CARS CAD-263320295]",
+      "published": "Sat, 28 Nov 2026 19:38:16 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.25331,
-      "longitude": -74.163498
+      "latitude": 40.955394,
+      "longitude": -73.860908
     },
     {
       "type": "incident",
-      "title": "Sprain Brook State Pkwy southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Sprain Brook State Pkwy southbound at START ROUTE Sprain Brook State Parkway (Eastchester) right shoulder of 3 lanes blocked MM 0.1 CAD#99252080",
-      "published": "Sat, 28 Nov 2026 14:01:12 -0500",
+      "title": "US 9 both directions : Downed pole",
+      "description": "NJ DOT - STMC: Downed Pole on US 9 Both Directions At CR 571/Indian Head Rd (Toms River Twp), All lanes closed northbound; All lanes closed southbound",
+      "published": "Sat, 28 Nov 2026 19:53:26 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.9361,
-      "longitude": -73.8366
+      "latitude": 39.9920997619629,
+      "longitude": -74.2112426757812
+    },
+    {
+      "type": "incident",
+      "title": "Taconic State Parkway northbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway northbound at Stevens Avenue (Mount Pleasant) right shoulder of 2 lanes blocked MM 2.0 CAD#99272080",
+      "published": "Sat, 28 Nov 2026 19:34:25 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0912,
+      "longitude": -73.792
+    },
+    {
+      "type": "incident",
+      "title": "I-87 - NYS Thruway northbound : Crash with Injuries",
+      "description": "NYSTA - Statewide Ops.: injury crash ,right lane blocked on I-87 - NYS Thruway northbound at Before Exit 7 (I-87) - Ardsley (Rte 9A) starting 7:39 PM, 11/28/2026 [CARS CAD-263320290]",
+      "published": "Sat, 28 Nov 2026 19:39:34 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.99866,
+      "longitude": -73.853715
+    },
+    {
+      "type": "incident",
+      "title": "I-287 - Cross Westchester Expwy eastbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-287 - Cross Westchester Expwy eastbound at Before Exit 4 (I-287) - Knollwood Rd (Rte 100A) starting 7:12 PM, 11/28/2026 [CARS CAD-263320291]",
+      "published": "Sat, 28 Nov 2026 19:12:57 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.047321,
+      "longitude": -73.803821
+    },
+    {
+      "type": "incident",
+      "title": "New Jersey Turnpike - Western Spur northbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike - Western Spur northbound South of Interchange 16W - NJ 3 (Lyndhurst Twp) right shoulder blocked",
+      "published": "Sat, 28 Nov 2026 19:42:53 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7861738158654,
+      "longitude": -74.0917740024659
     },
     {
       "type": "incident",
@@ -179,30 +206,12 @@
     },
     {
       "type": "incident",
-      "title": "I-95 southbound : Disabled tractor trailer",
-      "description": "NYSDOT - Region 11: Disabled tractor trailer on I-95 southbound just past I-87 Major Deegan Expressway (New York) 1 Right lane of 4 lanes blocked",
-      "published": "Sat, 28 Nov 2026 12:29:41 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.8454620101564,
-      "longitude": -73.92797083961
-    },
-    {
-      "type": "incident",
       "title": "New Jersey Turnpike : Collapsed Sewer Grate",
       "description": "NJ Turnpike Auth.: Collapsed Sewer Grate and Emergency maintenance on New Jersey Turnpike inside entry Interchange 11 - Garden State Parkway (Woodbridge Twp) 2 Center lanes of 8 lanes blocked",
       "published": "Sat, 28 Nov 2026 10:06:56 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.539727803538,
       "longitude": -74.2992997681583
-    },
-    {
-      "type": "incident",
-      "title": "NJ 37 eastbound : Utility Pole Down",
-      "description": "NJ DOT - TOC South: Utility Pole Down on NJ 37 Eastbound from CR 39/Mule Rd (Toms River Twp) to CR 527/Lakehurst Rd (Toms River Twp), 1 right lane of 3 lanes, right shoulder closed",
-      "published": "Sat, 28 Nov 2026 12:19:28 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 39.9727210998535,
-      "longitude": -74.2384567260742
     },
     {
       "type": "incident",
@@ -224,264 +233,93 @@
     },
     {
       "type": "construction",
+      "title": "I-84 both directions : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , construction on I-84 both directions between Exit 8 - US 6/Newtown Road (Bethel) and Exit 13 - River Road (Eastbound Only) (Southbury) All lanes of 4 lanes open until 5:00 AM There will be intermittent nightly lane closures",
+      "published": "Sat, 28 Nov 2026 19:56:10 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.415917,
+      "longitude": -73.405011
+    },
+    {
+      "type": "construction",
+      "title": "Wilbur Cross Parkway northbound : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , safety improvements on Wilbur Cross Parkway northbound between Exit 66 - CT 68 (Wallingford) and Exit 68W (Meriden) All lanes of 2 lanes open until 6:00 AM lane closures and shoulder closures",
+      "published": "Sat, 28 Nov 2026 19:56:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.4895897788774,
+      "longitude": -72.8120144799237
+    },
+    {
+      "type": "construction",
+      "title": "I-84 both directions : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , paving operations on I-84 both directions between Exit 13 - River Road (Eastbound Only) (Southbury) and Exit 16 - CT 188 (Southbury) All lanes of 3 lanes open until 6:00 AM There will be nighttime lane closures",
+      "published": "Sat, 28 Nov 2026 19:56:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.441691,
+      "longitude": -73.249411
+    },
+    {
+      "type": "construction",
+      "title": "I-384 eastbound : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , bridge rehabilitation on I-384 eastbound between Exit 1 - West Center Street/Silver Line (Manchester) and Exit 1 - West Center Street/Silver Line (Manchester) All lanes of 3 lanes open until 8:00 AM Lane closures can be expected",
+      "published": "Sat, 28 Nov 2026 19:56:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.772645,
+      "longitude": -72.583989
+    },
+    {
+      "type": "construction",
+      "title": "I-691 westbound : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , guard rail repairs on I-691 westbound between Exit 5 - CT 71 North (Meriden) and Exit 3 - CT 10 (Cheshire) right shoulder of 2 lanes closed until 6:00 AM",
+      "published": "Sat, 28 Nov 2026 18:56:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.550152,
+      "longitude": -72.813605
+    },
+    {
+      "type": "construction",
+      "title": "I-91 both directions : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , reconstruction on I-91 both directions between Exit 15 - CT 68 (Wallingford) and Exit 18 - I-691 (Meriden) All lanes of 3 lanes open until 9:00 AM There will be lane closures",
+      "published": "Sat, 28 Nov 2026 18:56:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.480566,
+      "longitude": -72.769415
+    },
+    {
+      "type": "construction",
+      "title": "I-691 westbound : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , guard rail repairs on I-691 westbound Entrance ramp Exit 4 - CT 66/CT 322 (Southington) to Exit 4 - CT 66/CT 322 (Southington) All lanes closed until 6:00 AM",
+      "published": "Sat, 28 Nov 2026 18:56:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.555219,
+      "longitude": -72.849255
+    },
+    {
+      "type": "construction",
+      "title": "I-91 both directions : Construction",
+      "description": "CT DOT-Bridgeport-Oper: Construction , safety improvements on I-91 both directions Exit 15 - CT 68 (Wallingford) to Exit 18 - I-691 (Meriden) All lanes of 3 lanes open until 9:00 AM",
+      "published": "Sat, 28 Nov 2026 18:56:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.480566,
+      "longitude": -72.769415
+    },
+    {
+      "type": "construction",
+      "title": "Wilbur Cross Parkway both directions : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction, reconstruction on Wilbur Cross Parkway both directions Exit 66 - CT 68 (Wallingford) and Exit 67 - I-91 (Meriden) All lanes of 2 lanes open until 6:00 AM There will be lane closures",
+      "published": "Sat, 28 Nov 2026 19:00:11 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.489486374134,
+      "longitude": -72.8121609699769
+    },
+    {
+      "type": "construction",
       "title": "NJ 36 southbound : Electrical Repairs",
       "description": "NJ DOT - STMC: Electrical Repairs on NJ 36 Southbound North of NJ 35 (Eatontown), 1 right lane of 3 lanes, right shoulder closed",
-      "published": "Sat, 28 Nov 2026 11:27:48 -0500",
+      "published": "Sat, 28 Nov 2026 16:55:37 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.2911987304688,
       "longitude": -74.0466613769531
-    },
-    {
-      "type": "construction",
-      "title": "IRVING AVE both directions : Construction",
-      "description": "NYSDOT - Region 3: Construction , longterm construction on IRVING AVE both directions between E ADAMS ST (Syracuse) and E FAYETTE ST (Syracuse) All lanes of 1 lane open until 3:00 PM ; Alternating one-way traffic with flaggers",
-      "published": "Sat, 28 Nov 2026 09:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0427520182119,
-      "longitude": -76.1378729532482
-    },
-    {
-      "type": "construction",
-      "title": "I-81 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , drainage improvements on I-81 northbound between Exit 78 (Old Exit 16) - US 11; Nedrow; Onondaga Nation (Onondaga) and Exit 16A - I-481 (Syracuse) All lanes of 3 lanes open until 3:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 28 Nov 2026 09:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.9524358170613,
-      "longitude": -76.1383555013009
-    },
-    {
-      "type": "construction",
-      "title": "I-481 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-481 southbound Exit 89B - Kirkville Road; CR 53 (De Witt) to Exit 88 - I-690 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 28 Nov 2026 09:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.083364,
-      "longitude": -76.053714
-    },
-    {
-      "type": "construction",
-      "title": "S CROUSE AVE northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , longterm construction on S CROUSE AVE northbound between E ADAMS ST (Syracuse) and NY-5 - ERIE BLVD E (Syracuse) 1 Right lane of 2 lanes closed until 3:00 PM",
-      "published": "Sat, 28 Nov 2026 09:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.043027,
-      "longitude": -76.136618
-    },
-    {
-      "type": "construction",
-      "title": "NY 15A southbound : Construction",
-      "description": "NYSDOT - Region 4: Construction , utility work on NY 15A southbound at 1555 E Henrietta Rd (Henrietta) All lanes of 3 lanes open until 3:00 PM",
-      "published": "Sat, 28 Nov 2026 09:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0898838307506,
-      "longitude": -77.6102898922994
-    },
-    {
-      "type": "construction",
-      "title": "I-481 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-481 northbound between Exit 86B (Old Exit 3W) - NY 5; NY 92 (De Witt) and Exit 89B (Old Exit 5W) - Kirkville Road; CR 53 (De Witt) All lanes of 2 lanes open until 3:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 28 Nov 2026 09:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0321009526616,
-      "longitude": -76.060574819744
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , installation of fiber optics on NY 14 both directions West Broad Street (Horseheads) to Town of Veteran; Town of Catlin Line (Catlin) All lanes of 2 lanes open until 3:00 PM 2 lanes reduced to 1",
-      "published": "Sat, 28 Nov 2026 09:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.1650665922639,
-      "longitude": -76.8400798324124
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , installation of fiber optics on NY 14 both directions Town of Veteran; Town of Montour Line; Schuyler - Chemung County Line (Veteran) to Clawson Boulevard; NY 224 (Montour) All lanes of 1 lane open until 3:30 PM 1 lane, 2 way, flagger control",
-      "published": "Sat, 28 Nov 2026 08:30:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.2925984622753,
-      "longitude": -76.8443169394748
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , installation of fiber optics on NY 14 both directions CR 59 (Veteran) to Town of Veteran; Town of Montour Line; Schuyler - Chemung County Line (Veteran) All lanes of 1 lane open until 3:30 PM 2 lanes reduced to 1",
-      "published": "Sat, 28 Nov 2026 08:30:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.2386789852231,
-      "longitude": -76.8394764059107
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , installation of fiber optics on NY 14 both directions West Broad Street (Horseheads) to CR 12; Johnson Hollow (Veteran) All lanes of 3 lanes open until 3:30 PM 1 Lane, 2 Way, Flagger Control",
-      "published": "Sat, 28 Nov 2026 08:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.164027,
-      "longitude": -76.83965
-    },
-    {
-      "type": "construction",
-      "title": "NY 8 both directions : Construction",
-      "description": "NYSDOT - Region 2: Construction, construction on NY 8 both directions at US 20 (Bridgewater) until 4:00 P.M. Motorists will encounter shoulder closures at the intersection",
-      "published": "Sat, 28 Nov 2026 07:00:49 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.8791007995605,
-      "longitude": -75.2511978149414
-    },
-    {
-      "type": "construction",
-      "title": "NY 15 both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , traffic signal repairs on NY 15 both directions from Jefferson Road; NY 252 (Henrietta) to Lehigh Station Road; NY 253 (Henrietta) All lanes and both shoulder closed intermittently until 3:00 PM",
-      "published": "Sat, 28 Nov 2026 07:00:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0885491274652,
-      "longitude": -77.636060254438
-    },
-    {
-      "type": "construction",
-      "title": "NY 14A both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , roadwork on NY 14A both directions Highland Drive (Starkey) to Highland Drive (Starkey) All lanes of 1 lane open until 3:30 PM 1 Lane, 2 Way, Flagger Control",
-      "published": "Sat, 28 Nov 2026 07:00:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.5166025287313,
-      "longitude": -76.9745329391384
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , drainage improvements on NY 14 both directions CR 64 (Horseheads) to Westinghouse Road (Horseheads) All lanes of 2 lanes open until 6:00 PM 2 lanes reduced to 1",
-      "published": "Sat, 28 Nov 2026 07:00:11 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.161089,
-      "longitude": -76.838532
-    },
-    {
-      "type": "construction",
-      "title": "I-86 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , roadwork on I-86 both directions (Elmira) All lanes of 2 lanes open until 5:30 PM 2 lanes reduced to 1",
-      "published": "Sat, 28 Nov 2026 07:00:12 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.1166747968101,
-      "longitude": -76.8001101798849
-    },
-    {
-      "type": "construction",
-      "title": "NY 414 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , bridge work on NY 414 both directions I-86 (Corning) to I-86 (Corning) All lanes and left shoulder closed southbound; right shoulder of 1 lane closed northbound until 5:00 PM 3 lanes reduced to 1",
-      "published": "Sat, 28 Nov 2026 07:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.155520274833,
-      "longitude": -77.0531031403461
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , bridge replacement on NY 14 both directions Chemung Street (Horseheads) to CR 64 (Horseheads) All lanes of 2 lanes open until 5:30 PM Lane Closure(Multilane HWY )",
-      "published": "Sat, 28 Nov 2026 07:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.1544907272148,
-      "longitude": -76.8360934402304
-    },
-    {
-      "type": "construction",
-      "title": "CR-92 eastbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , roadwork on CR-92 eastbound between BEACH RD (Halfmoon) and ROUTE 9 (Halfmoon) All lanes of 1 lane open until 3:00 PM pipe fusing",
-      "published": "Sat, 28 Nov 2026 07:00:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.8228470051322,
-      "longitude": -73.7427269538102
-    },
-    {
-      "type": "construction",
-      "title": "NY 19 both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , utility work on NY 19 both directions from W Bergen Rd (Le Roy) to Mill St (Le Roy) right shoulder of 1 lane closed intermittently until 4:00 PM",
-      "published": "Sat, 28 Nov 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.9882101534995,
-      "longitude": -77.9904388665792
-    },
-    {
-      "type": "construction",
-      "title": "I-481 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 southbound between Exit 86 (Old Exit 3W) - NY 5; NY 92 (De Witt) and I-481; I-81 (Onondaga) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 28 Nov 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0376361561872,
-      "longitude": -76.0561814225072
-    },
-    {
-      "type": "construction",
-      "title": "I-81 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , drainage improvements on I-81 southbound between Exit 1C (Old Exit 17) - South Salina Street; Brighton Avenue; State Street (Syracuse) and Exit 78 (Old Exit 16) - US 11; Nedrow; Onondaga Nation (Onondaga) All lanes of 2 lanes open until 3:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 28 Nov 2026 07:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0199654196533,
-      "longitude": -76.1405422028076
-    },
-    {
-      "type": "construction",
-      "title": "NY 54 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , utility work on NY 54 both directions Liberty Street; End NY 415 overlap (Bath) to Liberty Street; End NY 415 overlap (Bath) All lanes and both shoulder of 1 lane open southbound; All lanes of 1 lane open northbound until 3:30 PM 2 lanes reduced to 1 lane.",
-      "published": "Sat, 28 Nov 2026 07:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.3370539098018,
-      "longitude": -77.317973379498
-    },
-    {
-      "type": "construction",
-      "title": "I-481 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 northbound between START ROUTE I-481; I-81 (Syracuse) and Exit 86B (Old Exit 3W) - NY 5; NY 92 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 28 Nov 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.007106707602,
-      "longitude": -76.1299400264631
-    },
-    {
-      "type": "construction",
-      "title": "US 9 northbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , bridge work on US 9 northbound ramp to I-90 WB (Albany) All lanes of 2 lanes open until 5:00 PM Right and Left lane closures on ramp",
-      "published": "Sat, 28 Nov 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.67054,
-      "longitude": -73.752652
-    },
-    {
-      "type": "construction",
-      "title": "NY 54 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , utility work on NY 54 both directions Liberty Street; End NY 415 overlap (Bath) to NY 415 at Liberty Street; NY 54 (Bath) All lanes of 1 lane open until 3:30 PM 2 lanes reduced to 1 lane",
-      "published": "Sat, 28 Nov 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.3390437134248,
-      "longitude": -77.3177012656751
-    },
-    {
-      "type": "construction",
-      "title": "NY 275 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , drainage improvements on NY 275 both directions Town of Wirt; Town of Bolivar Line (Bolivar) to Town of Wirt; Town of Bolivar Line (Bolivar) All lanes of 1 lane open until 5:00 PM 1 Lane, 2 Way, temp signal or STOP sign",
-      "published": "Sat, 28 Nov 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.0801636832683,
-      "longitude": -78.1607521373568
-    },
-    {
-      "type": "construction",
-      "title": "NY 259 northbound : Construction",
-      "description": "NYSDOT - Region 4: Construction , construction on NY 259 northbound between NY 531 (Ogden) and Nichols Street -NY-31 (Ogden) right shoulder of 3 lanes closed until 4:00 PM",
-      "published": "Sat, 28 Nov 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.1758801968334,
-      "longitude": -77.8045751372333
-    },
-    {
-      "type": "construction",
-      "title": "NY 167 both directions : Construction",
-      "description": "NYSDOT - Region 2: Construction, construction on NY 167 both directions between NY 5 (Little Falls) and Village of Dolgeville; Brockett Road (Manheim) until 6:00 P.M. Motorists will encounter lane closures in both directions with flaggers in place",
-      "published": "Sat, 28 Nov 2026 06:00:58 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0475499143776,
-      "longitude": -74.8014434426747
     },
     {
       "type": "construction",
@@ -491,15 +329,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.6497127490642,
       "longitude": -72.8818944527624
-    },
-    {
-      "type": "construction",
-      "title": "NJ 36 both directions : Emergency maintenance",
-      "description": "NJ DOT - TOC South: Emergency Maintenance on NJ 36 Both Directions between Beach Rd (Monmouth Beach) and South of Center St (Sea Bright), 1 right lane of 2 lanes closed northbound; 1 right lane of 2 lanes closed southbound",
-      "published": "Sat, 28 Nov 2026 06:08:26 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.3313484191895,
-      "longitude": -73.9749221801758
     },
     {
       "type": "construction",
@@ -1728,150 +1557,150 @@
   ],
   "news": [
     {
-      "title": "Doctor finally learns what became of children he saved 60 years ago",
-      "url": "https://www.duluthnewstribune.com/lifestyle/doctor-finally-learns-what-became-of-children-he-saved-60-years-ago",
-      "domain": "duluthnewstribune.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/6d/e5/21a24df043ab92aa30e94bc50fb0/kimberly-wachter-ev-duthoy-sue-bruns-at-the-good-life-cafe-in-park-rapids.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.london-now.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "london-now.co.uk",
+      "seenDate": "20261128T224500Z",
+      "image": "https://www.london-now.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – The Oakland Press",
-      "url": "https://www.theoaklandpress.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
-      "domain": "theoaklandpress.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://www.theoaklandpress.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "clactonandfrintongazette.co.uk",
+      "seenDate": "20261128T223000Z",
+      "image": "https://www.clactonandfrintongazette.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – Oneida Dispatch",
-      "url": "https://www.oneidadispatch.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
-      "domain": "oneidadispatch.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://www.oneidadispatch.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
-    },
-    {
-      "title": "Thanksgiving travelers could face weather delays as over 150 , 000 remain without power",
-      "url": "https://www.nbcnews.com/news/us-news/thanksgiving-travelers-face-weather-delays-150000-remain-power-rcna611675",
-      "domain": "nbcnews.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261128-Boston-Travelers-aa-1120-94e945.jpg"
-    },
-    {
-      "title": "PSE & G Restores Power to All Customers Affected by Thanksgiving Storm",
-      "url": "https://www.prnewswire.com/news-releases/pseg-restores-power-to-all-customers-affected-by-thanksgiving-storm-302952055.html",
-      "domain": "prnewswire.com",
-      "seenDate": "20261128T193000Z",
+      "title": "Local Freeport shops draw traffic on  Small Business Saturday :  It kind of our Super Bowl  ",
+      "url": "https://www.pressherald.com/2026/11/28/local-freeport-shops-draw-traffic-on-small-business-saturday-its-kind-of-our-super-bowl/",
+      "domain": "pressherald.com",
+      "seenDate": "20261128T223000Z",
       "image": null
     },
     {
-      "title": "National - Carroll Broadcasting Inc . ",
-      "url": "https://wkjc.com/national/6c87df677c055c965125c9cffc1c6fe3",
-      "domain": "wkjc.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://s3.amazonaws.com/syndication.abcaudio.com/files/2026-11-28/saturday-travel-map-abc-jt-261127_1795803658400_hpEmbed.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.denbighshirefreepress.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "denbighshirefreepress.co.uk",
+      "seenDate": "20261128T223000Z",
+      "image": "https://www.denbighshirefreepress.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "Millions clean up after massive Thanksgiving storms flood streets , knock out power",
-      "url": "https://www.theboneonline.com/news/national/millions-clean-up-after-massive-thanksgiving-storms-flood-streets-knock-out-power/BTNWOY5HJMY5NETGJ23NQE3YLI/",
-      "domain": "theboneonline.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://cmg-cmg-rd-20104-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2F36E2EWMSO47MPOM6XWRC7ERU5E.jpg?auth=f6245e10ca9e7780a2ce4ac4ad7caace7642d248ea089dbc20b9df21369c9dc4&smart=true"
+      "title": "New Jersey Governor Sherrill Lifts State of Emergency After Thanksgiving Noreaster",
+      "url": "https://newsroomamerica.com/a/ICXi0FlJtFgbhNPmYqND0RJfGU9/the_order_declared_november_25_ahead_of_the_storm_ended_at_3_p_m_saturday_as_the_state_shifts_from_storm_response_to_damage_assessment_with_coastal_flood_hit_towns_promised_help.html",
+      "domain": "newsroomamerica.com",
+      "seenDate": "20261128T223000Z",
+      "image": null
     },
     {
-      "title": "Doctor finally learns what became of children he saved 60 years ago",
-      "url": "https://www.thedickinsonpress.com/lifestyle/doctor-finally-learns-what-became-of-children-he-saved-60-years-ago",
-      "domain": "thedickinsonpress.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/6d/e5/21a24df043ab92aa30e94bc50fb0/kimberly-wachter-ev-duthoy-sue-bruns-at-the-good-life-cafe-in-park-rapids.jpg"
+      "title": "Νέο « χτύπημα » της κακοκαιρίας στις ΗΠΑ με πλημμύρες από τις μεσοδυτικές πολιτείες έως την ανατολική ακτή",
+      "url": "https://www.newsit.gr/kosmos/neo-xtypima-tis-kakokairias-stis-ipa-me-plimmyres-apo-tis-mesodytikes-politeies-eos-tin-anatoliki-akti/4834091/",
+      "domain": "newsit.gr",
+      "seenDate": "20261128T223000Z",
+      "image": "https://www.newsit.gr/wp-content/uploads/2026/11/usa-kakokairia-28112026-1200x630.jpg?v=1795900275"
     },
     {
-      "title": "Commodore Barry Bridge expected to reopen Sunday",
-      "url": "https://www.delcotimes.com/2026/11/28/commodore-barry-bridge-expected-to-reopen-sunday/",
-      "domain": "delcotimes.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://www.delcotimes.com/wp-content/uploads/2026/11/image-2026-11-28T135424.509.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over | Harwich and Manningtree Standard",
+      "url": "https://www.harwichandmanningtreestandard.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "harwichandmanningtreestandard.co.uk",
+      "seenDate": "20261128T223000Z",
+      "image": "https://www.harwichandmanningtreestandard.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "Doctor finally learns what became of children he saved 60 years ago",
-      "url": "https://www.brainerddispatch.com/lifestyle/doctor-finally-learns-what-became-of-children-he-saved-60-years-ago",
-      "domain": "brainerddispatch.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/6d/e5/21a24df043ab92aa30e94bc50fb0/kimberly-wachter-ev-duthoy-sue-bruns-at-the-good-life-cafe-in-park-rapids.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.bridportnews.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "bridportnews.co.uk",
+      "seenDate": "20261128T223000Z",
+      "image": "https://www.bridportnews.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "Αντιμέτωπες με νέα κακοκαιρία οι ΗΠΑ – Χιλιάδες νοικοκυριά ακόμα χωρίς ρεύμα από την προηγούμενη θεομηνία",
-      "url": "https://www.inewsgr.com/182/antimetopes-me-nea-kakokairia-oi-ipa--chiliades-noikokyria-akoma-choris-revma-apo-tin-proigoumeni-theominia.htm",
-      "domain": "inewsgr.com",
-      "seenDate": "20261128T193000Z",
-      "image": "https://images32.inewsgr.com/6094/60947497/1.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.elystandard.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "elystandard.co.uk",
+      "seenDate": "20261128T223000Z",
+      "image": "https://www.elystandard.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – Hartford Courant",
-      "url": "https://www.courant.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
-      "domain": "courant.com",
-      "seenDate": "20261128T191500Z",
-      "image": "https://www.courant.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.cambstimes.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "cambstimes.co.uk",
+      "seenDate": "20261128T223000Z",
+      "image": "https://www.cambstimes.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – The Mercury",
-      "url": "https://www.pottsmerc.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
-      "domain": "pottsmerc.com",
-      "seenDate": "20261128T191500Z",
-      "image": "https://www.pottsmerc.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.wharfedaleobserver.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "wharfedaleobserver.co.uk",
+      "seenDate": "20261128T223000Z",
+      "image": "https://www.wharfedaleobserver.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "In  Strip Club Heiress , Laurel Woods explores her dad murder conviction – Daily Herald",
-      "url": "https://www.dailyherald.com/2026/11/28/in-strip-club-heiress-laurel-woods-explores-her-dads-murder-conviction/",
-      "domain": "dailyherald.com",
-      "seenDate": "20261128T191500Z",
-      "image": "https://www.dailyherald.com/wp-content/uploads/2026/11/OCR-L-BOOK-STRIPCLUB-1011-05-1-1.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.westerntelegraph.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "westerntelegraph.co.uk",
+      "seenDate": "20261128T221500Z",
+      "image": "https://www.westerntelegraph.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "Parts of the US clean up , power being restored after Thanksgiving storm soaks East Coast",
-      "url": "https://abc30.com/story/parts-us-clean-power-being-restored-thanksgiving-storm-soaks-east-coast/20095169/",
-      "domain": "abc30.com",
-      "seenDate": "20261128T191500Z",
-      "image": "https://cdn.abcotvs.com/dip/images/20095346_112826-ktrk-east-coast-flooding-ap-img.jpg"
+      "title": "Kalamazoo Toy Show draws packed crowds with 400 - plus tables of collectibles , antiques",
+      "url": "https://wwmt.com/news/local/kalamazoo-toy-show-draws-packed-crowds-with-400-plus-tables-of-collectibles-antiques",
+      "domain": "wwmt.com",
+      "seenDate": "20261128T221500Z",
+      "image": "https://wwmt.com/resources/media2/16x9/1920/1320/center/90/70d90e87-a64c-4090-aba4-3bf0aee9bcff-videoframe_8802.png"
     },
     {
-      "title": "New York Macy Parade Has Never Been Postponed in 100 Years . This Thanksgiving Storm Just Made History and Left Millions of Travelers Holding the Bill » Live Insurance News",
-      "url": "https://www.liveinsurancenews.com/new-yorks-macys-parade-has-never-been-postponed-in-100-years-this-thanksgiving-storm/8578121/",
-      "domain": "liveinsurancenews.com",
-      "seenDate": "20261128T191500Z",
-      "image": "https://www.liveinsurancenews.com/wp-content/uploads/2026/11/New-York-Parade-Postponed-1.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.barryanddistrictnews.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "barryanddistrictnews.co.uk",
+      "seenDate": "20261128T221500Z",
+      "image": "https://www.barryanddistrictnews.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "ABC - National News - Xtra 99 . 1 FM - Today Hits and Yesterday Favorites",
-      "url": "https://xtra99.com/abc-national-news/37b6d2febd00423003f28bb76cd87b7a",
-      "domain": "xtra99.com",
-      "seenDate": "20261128T190000Z",
-      "image": "https://s3.amazonaws.com/syndication.abcaudio.com/files/2026-11-28/saturday-travel-map-abc-jt-261127_1795803658400_hpEmbed.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.readingchronicle.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "readingchronicle.co.uk",
+      "seenDate": "20261128T221500Z",
+      "image": "https://www.readingchronicle.co.uk/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "Doctor finally learns what became of children he saved 60 years ago",
-      "url": "https://www.dglobe.com/lifestyle/doctor-finally-learns-what-became-of-children-he-saved-60-years-ago",
-      "domain": "dglobe.com",
-      "seenDate": "20261128T183000Z",
-      "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/6d/e5/21a24df043ab92aa30e94bc50fb0/kimberly-wachter-ev-duthoy-sue-bruns-at-the-good-life-cafe-in-park-rapids.jpg"
+      "title": "Νέο κύμα κακοκαιρίας πλήττει τις ΗΠΑ με πλημμύρες και διακοπές ρεύματος",
+      "url": "https://www.madata.gr/epikairotita/world/997985-neo-kyma-kakokairias-plittei-tis-ipa-me-plimmyres-kai-diakopes-reymatos.html",
+      "domain": "madata.gr",
+      "seenDate": "20261128T221500Z",
+      "image": "https://www.madata.gr/gimimage/1200/675/2026/11/neo-kyma-kakokairias-plittei-tis-ipa-me-plimmyres-kai-diakopes-reymatos.webp"
     },
     {
-      "title": "Worst Thanksgiving Storm in Decades Leaves Nearly a Million Without Power on the East Coast",
-      "url": "https://www.latintimes.com/noreaster-east-coast-power-outages-parade-postponed-601927",
-      "domain": "latintimes.com",
-      "seenDate": "20261128T183000Z",
-      "image": "https://d.latintimes.com/en/full/484958/nyc-flood.jpg"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.irvinetimes.com/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "irvinetimes.com",
+      "seenDate": "20261128T221500Z",
+      "image": "https://www.irvinetimes.com/resources/images/21776039.jpg?type=og-image"
     },
     {
-      "title": "US coastal storm leaves homes flooded , thousands without power",
-      "url": "https://www.orissapost.com/us-coastal-storm-leaves-homes-flooded-thousands-without-power/",
-      "domain": "orissapost.com",
-      "seenDate": "20261128T183000Z",
-      "image": "https://www.orissapost.com/wp-content/uploads/2026/11/Ians.png"
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.wiltshiretimes.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "wiltshiretimes.co.uk",
+      "seenDate": "20261128T221500Z",
+      "image": "https://www.wiltshiretimes.co.uk/resources/images/21776039.jpg?type=og-image"
+    },
+    {
+      "title": "ΗΠΑ : Σχεδόν ένα εκατομμύριο σπίτια έμειναν χωρίς ρεύμα από την κακοκαιρία",
+      "url": "https://www.newsbomb.gr/kosmos/story/1779685/ipa-sxedon-ena-ekatommyrio-spitia-emeinan-xoris-reyma-apo-tin-kakokairia",
+      "domain": "newsbomb.gr",
+      "seenDate": "20261128T221500Z",
+      "image": "https://img.bbmd.gr/img/1200/630/90/2026/11/28/e57d3b55-ap26331662550492-og.jpg?t=nDYg2jyKiKlJPywK-fROUA"
+    },
+    {
+      "title": "In Pictures : Postponed Macy 100th Thanksgiving Day parade gets a do - over",
+      "url": "https://www.borehamwoodtimes.co.uk/news/national/26771712.pictures-postponed-macys-100th-thanksgiving-day-parade-gets-do-over/",
+      "domain": "borehamwoodtimes.co.uk",
+      "seenDate": "20261128T221500Z",
+      "image": "https://www.borehamwoodtimes.co.uk/resources/images/21776039.jpg?type=og-image"
     }
   ],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 10 records",
-    "construction": "available: 167 records",
+    "incidents": "available: 11 records",
+    "construction": "available: 147 records",
     "news": "available: 20 records"
   }
 }
