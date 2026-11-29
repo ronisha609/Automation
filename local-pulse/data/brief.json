@@ -1,25 +1,31 @@
 {
-  "generatedAt": "2026-11-28T18:58:33.890967+00:00",
+  "generatedAt": "2026-11-29T19:19:33.694647+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. No crashes nearby right now, but 3 construction zones could slow you down. It's 50°F, Mostly Cloudy, up to 51°.",
+  "text": "Good morning, Central New Jersey. No crashes nearby right now, but 4 construction zones could slow you down. It's 57°F, Partly Sunny, up to 57°. Rain is likely around 1 AM, so bring an umbrella.",
   "source": "rules",
-  "fingerprint": "7ffdf908ab36a8d6",
+  "fingerprint": "b40bc44ed8795653",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Saturday, November 28",
+    "date": "Sunday, November 29",
     "special": "",
     "weather": {
-      "now": "50°F, Mostly Cloudy",
-      "low": 42,
-      "high": 51,
-      "maxRainChance": 1,
-      "wettestHour": "1 PM",
+      "now": "57°F, Partly Sunny",
+      "low": 46,
+      "high": 57,
+      "maxRainChance": 68,
+      "wettestHour": "1 AM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
     "roads": [
+      {
+        "what": "construction",
+        "where": "US 130 southbound : Electrical Repairs",
+        "detail": "NJ DOT - TOC South: Electrical Repairs on US 130 Southbound North of NJ 90 (Pennsauken Twp), 1 right lane of 3 lanes, right shoulder closed",
+        "milesAway": 22.4
+      },
       {
         "what": "construction",
         "where": "US 202 northbound",
@@ -41,7 +47,7 @@
     ],
     "roadCounts": {
       "incidents": 0,
-      "construction": 3
+      "construction": 4
     },
     "headlines": []
   },

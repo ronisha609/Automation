@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:10:00.737784+00:00",
+  "generatedAt": "2026-11-29T19:19:21.100108+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,16 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-11-29T13:00:00-05:00",
-        "temperature": 57,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "startTime": "2026-11-29T14:00:00-05:00",
         "temperature": 57,
@@ -127,6 +117,16 @@
         "shortForecast": "Slight Chance Light Rain",
         "probabilityOfPrecipitation": 21,
         "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
+      },
+      {
+        "startTime": "2026-11-30T01:00:00-05:00",
+        "temperature": 50,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain Likely",
+        "probabilityOfPrecipitation": 68,
+        "icon": "https://api.weather.gov/icons/land/night/rain,70?size=small"
       }
     ]
   },
@@ -134,66 +134,66 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "Cross County Parkway eastbound : Crash with Injuries",
-      "description": "NYSDOT - Region 8: Crash with injuries on Cross County Parkway eastbound west of Exit 3 - Yonkers Avenue (Yonkers) left and center lanes of 5 lanes blocked MM 0.9",
-      "published": "Sun, 29 Nov 2026 13:05:36 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.9324989318848,
-      "longitude": -73.8710021972656
-    },
-    {
-      "type": "incident",
-      "title": "Sprain Brook State Pkwy northbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on Sprain Brook State Pkwy northbound north of Exit - I-287 (Greenburgh) right shoulder of 3 lanes blocked MM 9.6 CAD 99313080",
-      "published": "Sun, 29 Nov 2026 13:00:01 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.0562,
-      "longitude": -73.8094
-    },
-    {
-      "type": "incident",
-      "title": "NY 9D northbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on NY 9D northbound at I-84 (Fishkill) right shoulder of 1 lane blocked CAD 999312080",
-      "published": "Sun, 29 Nov 2026 12:56:17 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.5183,
-      "longitude": -73.9738
-    },
-    {
-      "type": "incident",
       "title": "I-287 - Cross Westchester Expwy eastbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash ,right and center lanes blocked on I-287 - Cross Westchester Expwy eastbound at After Exit 9A (I-287) - Brewster (I-684) starting 1:01 PM, 11/29/2026 [CARS CAD-263330127]",
-      "published": "Sun, 29 Nov 2026 13:01:38 -0500",
+      "description": "NYSTA - Statewide Ops.: crash on I-287 - Cross Westchester Expwy eastbound at Before Exit 6 (I-287) - Broadway (Rte 22) starting 2:16 PM, 11/29/2026 [CARS CAD-263330163]",
+      "published": "Sun, 29 Nov 2026 14:16:16 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.018982,
-      "longitude": -73.726207
+      "latitude": 41.045887,
+      "longitude": -73.769661
     },
     {
       "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at Before Woodbury Toll Barrier starting 11:57 AM, 11/29/2026 [CARS CAD-263330119]",
-      "published": "Sun, 29 Nov 2026 11:57:48 -0500",
+      "title": "Taconic State Parkway northbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway northbound at Exit 16 - Franklin D. Roosevelt Drive State Park Road (Yorktown) right shoulder of 3 lanes blocked MM 16.4 CAD#99321080",
+      "published": "Sun, 29 Nov 2026 14:11:32 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.25331,
-      "longitude": -74.163498
+      "latitude": 41.2836,
+      "longitude": -73.8198
     },
     {
       "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash with Injuries",
-      "description": "NYSTA - Statewide Ops.: injury crash on I-90 - NYS Thruway westbound at After Exit 27 (I-90) - Amsterdam (Rte 30) starting 11:57 AM, 11/29/2026 [CARS CAD-263330121]",
-      "published": "Sun, 29 Nov 2026 11:57:26 -0500",
+      "title": "US 30 both directions : Downed wires",
+      "description": "NJ DOT - TOC South: Downed Wires on US 30 Both Directions West of CR 719/Vineyard Rd (Waterford Twp), All lanes closed eastbound; All lanes closed westbound",
+      "published": "Sun, 29 Nov 2026 14:10:45 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.932464,
-      "longitude": -74.265766
+      "latitude": 39.7568664550781,
+      "longitude": -74.8828430175781
     },
     {
       "type": "incident",
-      "title": "Taconic State Parkway northbound : Crash with Injuries",
-      "description": "NYSDOT - Region 8: Crash with injuries on Taconic State Parkway northbound north of Manor Rock Road (Claverack) right shoulder of 2 lanes blocked mm 85.7 CAD#99308080",
-      "published": "Sun, 29 Nov 2026 11:32:12 -0500",
+      "title": "I-684 southbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on I-684 southbound south of Exit 9 E/W - I-84 - Danbury - Newburgh (Southeast) right shoulder of 3 lanes blocked MM 27.1 CAD#99320080",
+      "published": "Sun, 29 Nov 2026 14:04:54 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.1838,
-      "longitude": -73.6529
+      "latitude": 41.3752,
+      "longitude": -73.6079
+    },
+    {
+      "type": "incident",
+      "title": "US 9 northbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on US 9 northbound at Merritt Boulevard (Fishkill) right shoulder of 2 lanes blocked CAD #99316080",
+      "published": "Sun, 29 Nov 2026 14:02:20 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.5298396633001,
+      "longitude": -73.8937075588446
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway westbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash ,right lane blocked on I-90 - NYS Thruway westbound at After Exit 47 (I-90) - Rochester - LeRoy (I-490 - Rte 19) starting 2:04 PM, 11/29/2026 [CARS CAD-263330151]",
+      "published": "Sun, 29 Nov 2026 14:04:23 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.029526,
+      "longitude": -77.985102
+    },
+    {
+      "type": "incident",
+      "title": "I-495 westbound : Crash",
+      "description": "NYSDOT - Region 11: Crash on I-495 outer roadway westbound at Exit 20 - Junction Boulevard / Queens Boulevard (New York) 1 Center lane of 4 lanes blocked",
+      "published": "Sun, 29 Nov 2026 13:29:37 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7340732095898,
+      "longitude": -73.864425096324
     },
     {
       "type": "incident",
@@ -221,6 +221,15 @@
       "link": "https://511nj.org/",
       "latitude": 40.8567846997699,
       "longitude": -73.9734259635123
+    },
+    {
+      "type": "construction",
+      "title": "US 130 southbound : Electrical Repairs",
+      "description": "NJ DOT - TOC South: Electrical Repairs on US 130 Southbound North of NJ 90 (Pennsauken Twp), 1 right lane of 3 lanes, right shoulder closed",
+      "published": "Sun, 29 Nov 2026 14:09:55 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.9774360656738,
+      "longitude": -75.0295715332031
     },
     {
       "type": "construction",
@@ -1618,152 +1627,11 @@
       "longitude": -74.1505620476053
     }
   ],
-  "news": [
-    {
-      "title": "bet365 bonus code : bet $10 , get $200 in bonus bets for Ravens vs . Texans",
-      "url": "https://nypost.com/2026/11/29/betting/bet365-bonus-code-bet-10-get-200-in-bonus-bets-for-ravens-vs-texans/",
-      "domain": "nypost.com",
-      "seenDate": "20261129T144500Z",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-uionilet7-1795625054363.jpg?quality=75&strip=all&1795607128"
-    },
-    {
-      "title": "The Optimist : We can work it out",
-      "url": "https://www.citizensvoice.com/2026/11/29/the-optimist-we-can-work-it-out/",
-      "domain": "citizensvoice.com",
-      "seenDate": "20261129T144500Z",
-      "image": "https://www.citizensvoice.com/wp-content/uploads/2025/12/CVC-L-ACKERMAN-1231-01.jpg"
-    },
-    {
-      "title": "Hasnt Stopped Working For South Jersey - Despite Surprise Defeat",
-      "url": "https://catcountry1073.com/ixp/564/p/hasnt-stopped-working-for-south-jersey/",
-      "domain": "catcountry1073.com",
-      "seenDate": "20261129T144500Z",
-      "image": "https://townsquare.media/site/564/files/2026/11/attachment-img_3230-2.jpeg?&format=natural"
-    },
-    {
-      "title": "Appalachian Trail Hall of Fame inducts 4 new members in 2026",
-      "url": "https://www.lehighvalleylive.com/outdoors/2026/11/appalachian-trail-hall-of-fame-inducts-4-new-members-in-2026.html",
-      "domain": "lehighvalleylive.com",
-      "seenDate": "20261129T143000Z",
-      "image": "https://www.lehighvalleylive.com/resizer/v2/EGNJXHTLAFHV7NV4BXFWIFTCDY.JPG?auth=97a3be445f117ad7c10e3bba4b92441c01abe9edb6df4186f69267d29fe8bf1c&smart=true"
-    },
-    {
-      "title": "  Im dyslexic and Im a writer : How  I Play Rocky  screenwriter Peter Gamble beat his own long odds",
-      "url": "https://fortune.com/2026/11/29/i-play-rocky-screenwriter-peter-gamble-stallone/",
-      "domain": "fortune.com",
-      "seenDate": "20261129T134500Z",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2305629337.jpg"
-    },
-    {
-      "title": "GNR Sunday 11 / 29 ☀️ Good News Roundup ☀️ 77 Uplifting Pips ! ",
-      "url": "https://www.dailykos.com/stories/2026/11/29/800135224/community/gnr-sunday-11-29-%E2%98%80%EF%B8%8F-good-news-roundup-%E2%98%80%EF%B8%8F-77-uplifting-pips-%E2%98%80%EF%B8%8F-poll/",
-      "domain": "dailykos.com",
-      "seenDate": "20261129T134500Z",
-      "image": "https://www.dailykos.com/wp-content/uploads/sites/2/2026/04/Art-by-Starhawk-Gnu-butts-a-lion-whose-crown-falls-off.webp"
-    },
-    {
-      "title": "Топ 12 филма , които да гледаме през декември 2026 г . ",
-      "url": "https://www.bgonair.bg/a/163-lyubopitno/438087-top-12-filma-koito-da-gledame-prez-dekemvri-2026-g",
-      "domain": "bgonair.bg",
-      "seenDate": "20261129T134500Z",
-      "image": "https://www.bgonair.bg/media/files/resized/article/w1280x720/c62/6194db11de8b3fb156c245356ee64c62-otmustitelite.jpg"
-    },
-    {
-      "title": "Surveillance pricing for groceries and Tallahassee does nothing | Opinion",
-      "url": "https://www.sun-sentinel.com/2026/11/29/surveillance-pricing-for-groceries-and-tallahassee-does-nothing-opinion/",
-      "domain": "sun-sentinel.com",
-      "seenDate": "20261129T131500Z",
-      "image": "https://www.sun-sentinel.com/wp-content/uploads/2026/10/Instacart_Hiring_Settlement_59529_5f4f48.jpg"
-    },
-    {
-      "title": "This breed just won the National Dog Show . Does it belong in NYC ? ",
-      "url": "https://nypost.com/2026/11/29/lifestyle/this-breed-just-won-the-national-dog-show-does-it-belong-in-nyc/",
-      "domain": "nypost.com",
-      "seenDate": "20261129T124500Z",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/crop-42094745.jpg?quality=75&strip=all"
-    },
-    {
-      "title": "Betting on Everything !! # 1889",
-      "url": "https://geeknewscentral.com/2026/11/29/betting-on-everything-1889/",
-      "domain": "geeknewscentral.com",
-      "seenDate": "20261129T103000Z",
-      "image": "https://geeknewscentral.com/wp-content/uploads/2026/11/ep1889_podcast.jpg"
-    },
-    {
-      "title": "Νίκος Γκάλης : Ο θρύλος του ελληνικού μπάσκετ κυκλοφορεί βιβλίο",
-      "url": "https://www.philenews.com/athlitika/article/1802206/nikos-gkalis-o-thrilos-tou-ellinikou-basket-anigi-to-vivlio-tis-zois-tou-icha-iposchethi-ston-eafto-mou-oti-tha-kataktiso-ti-chora/",
-      "domain": "philenews.com",
-      "seenDate": "20261129T103000Z",
-      "image": "https://www.philenews.com/wp-content/uploads/2026/11/nikos-gkalis.jpg"
-    },
-    {
-      "title": "On - line casino - Bet Real cash In the Hard rock Choice Boxing News - Boxing , UFC and MMA News , Fight Results , Schedule , Rankings , Videos and More",
-      "url": "https://www.15rounds.com/2026/11/29/on-line-casino-bet-real-cash-in-the-hard-rock-choice/",
-      "domain": "15rounds.com",
-      "seenDate": "20261129T101500Z",
-      "image": "https://media-173f0.kxcdn.com/assets/images/games/netent/b-blackjack/game-picture.jpg"
-    },
-    {
-      "title": "TV picks : What youll want to watch this week - Pittsburgh Post - Gazette",
-      "url": "https://www.post-gazette.com/culture/film-tv-radio/tv-picks-streaming-nov-29-dec-5-CCAGLO5ELBEHTKVXHI3EIJMKHQ/",
-      "domain": "post-gazette.com",
-      "seenDate": "20261129T094500Z",
-      "image": "https://www.post-gazette.com/resizer/v2/W26RHPXL5E3I6YHLYXWJXFFO5M.jpg?auth=ce3cb286660bfbb5c3725453830952348fba9e4750f4db008fc932d4521ac890&smart=true&quality=85"
-    },
-    {
-      "title": "Η εξομολόγηση του Νίκου Γκάλη για τη ζωή του και το μπάσκετ : « Υποσχέθηκα ότι θα κατακτήσω αυτήν τη χώρα » ",
-      "url": "https://www.voria.gr/article/o-nikos-gkalis-paroysiazei-biblio-toy-sto-megaro-moysikis-thessalonikis-minyma-gia-tis",
-      "domain": "voria.gr",
-      "seenDate": "20261129T083000Z",
-      "image": "https://assets.voria.gr/cdn/ff/-6a0otEkpfuJziC8uGgpJaPnrFvKH9xdKUbXXrrrTCk/1793353375/public/2026-10/gkalis-aftoviografia.jpg"
-    },
-    {
-      "title": "Texas Kenyans Pledge Sh300 Million for Sifuna 2027 Presidential Bid",
-      "url": "https://www.ghafla.co.ke/texas-kenyans-pledge-sh300-million-for-sifunas-2027-presidential-bid/",
-      "domain": "ghafla.co.ke",
-      "seenDate": "20261129T071500Z",
-      "image": null
-    },
-    {
-      "title": "The world is Nordia Hunt stage | Entertainment",
-      "url": "https://jamaica-gleaner.com/article/entertainment/20261129/world-nordia-hunts-stage",
-      "domain": "jamaica-gleaner.com",
-      "seenDate": "20261129T063000Z",
-      "image": "http://jamaica-gleaner.com/sites/default/files/styles/1_1_large/public/media/article_images/2026/11/29/3528658/8558289.jpg?ce5&itok=Y-78EohW"
-    },
-    {
-      "title": "Automakers poured billions into EVs . Now theyre racing to build hybrids . ",
-      "url": "https://www.livemint.com/industry/automakers-poured-billions-into-evs-now-they-re-racing-to-build-hybrids-11795916874331.html",
-      "domain": "livemint.com",
-      "seenDate": "20261129T054500Z",
-      "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/US-TRANSPORTATION-AUTO-SHOW-30_1795916965066_QHKY_1795916973701_dm0V_0f246ea1-c8db-4bad-93df-4706cebf6c51_pD4N.jpg"
-    },
-    {
-      "title": "Trump Received A different Strange Prize , And you will Critics Try Aghast - HuffPost Most recent Development Boxing News - Boxing , UFC and MMA News , Fight Results , Schedule , Rankings , Videos and More",
-      "url": "https://www.15rounds.com/2026/11/28/trump-received-a-different-strange-prize-and-you-will-critics-try-aghast-huffpost-most-recent-development/",
-      "domain": "15rounds.com",
-      "seenDate": "20261129T051500Z",
-      "image": "https://justsimplereviews.files.wordpress.com/2018/03/mfg4120-cl-e1527343135333.jpg?&crop=1"
-    },
-    {
-      "title": "WWE Elimination Chamber 2027 Has a Leading Internal Date Report",
-      "url": "https://www.wrestlezone.com/news/1675521-wwe-elimination-chamber-2027-february-27-date",
-      "domain": "wrestlezone.com",
-      "seenDate": "20261129T023000Z",
-      "image": "https://www.wrestlezone.com/wp-content/uploads/sites/8/2025/11/wwe-elimination-chamber-2026.jpg"
-    },
-    {
-      "title": "Jersey Shore star Jenni  JWoww  Farley erupts in foulmouthed rant over  insane  airline prices",
-      "url": "https://www.dailymail.com/tvshowbiz/article-16329781/Jersey-Shore-star-Jenni-JWoww-Farley-rant-airline-prices.html",
-      "domain": "dailymail.com",
-      "seenDate": "20261129T023000Z",
-      "image": "https://i.dailymail.com/1s/2026/11/28/23/112787151-0-image-m-43_1795909010941.jpg"
-    }
-  ],
+  "news": [],
   "statuses": {
     "weather": "available",
     "incidents": "available: 10 records",
-    "construction": "available: 155 records",
-    "news": "available: 20 records"
+    "construction": "available: 156 records",
+    "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
