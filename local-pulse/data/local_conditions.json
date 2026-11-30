@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:19:21.100108+00:00",
+  "generatedAt": "2026-11-30T00:40:17.074414+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,56 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-11-29T14:00:00-05:00",
-        "temperature": 57,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-11-29T15:00:00-05:00",
-        "temperature": 56,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-11-29T16:00:00-05:00",
-        "temperature": 54,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-11-29T17:00:00-05:00",
-        "temperature": 52,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-11-29T18:00:00-05:00",
-        "temperature": 49,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "startTime": "2026-11-29T19:00:00-05:00",
         "temperature": 48,
@@ -127,6 +77,56 @@
         "shortForecast": "Rain Likely",
         "probabilityOfPrecipitation": 68,
         "icon": "https://api.weather.gov/icons/land/night/rain,70?size=small"
+      },
+      {
+        "startTime": "2026-11-30T02:00:00-05:00",
+        "temperature": 50,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain",
+        "probabilityOfPrecipitation": 89,
+        "icon": "https://api.weather.gov/icons/land/night/rain,90?size=small"
+      },
+      {
+        "startTime": "2026-11-30T03:00:00-05:00",
+        "temperature": 50,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain",
+        "probabilityOfPrecipitation": 100,
+        "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
+      },
+      {
+        "startTime": "2026-11-30T04:00:00-05:00",
+        "temperature": 51,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain",
+        "probabilityOfPrecipitation": 100,
+        "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
+      },
+      {
+        "startTime": "2026-11-30T05:00:00-05:00",
+        "temperature": 52,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain",
+        "probabilityOfPrecipitation": 100,
+        "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
+      },
+      {
+        "startTime": "2026-11-30T06:00:00-05:00",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain",
+        "probabilityOfPrecipitation": 99,
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
       }
     ]
   },
@@ -134,72 +134,99 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "I-287 - Cross Westchester Expwy eastbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-287 - Cross Westchester Expwy eastbound at Before Exit 6 (I-287) - Broadway (Rte 22) starting 2:16 PM, 11/29/2026 [CARS CAD-263330163]",
-      "published": "Sun, 29 Nov 2026 14:16:16 -0500",
+      "title": "New Jersey Turnpike/I-95 northbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike/I-95 northbound South of US 46 (Ridgefield) right shoulder blocked",
+      "published": "Sun, 29 Nov 2026 19:39:18 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.045887,
-      "longitude": -73.769661
+      "latitude": 40.8328675997,
+      "longitude": -74.021721813
     },
     {
       "type": "incident",
-      "title": "Taconic State Parkway northbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway northbound at Exit 16 - Franklin D. Roosevelt Drive State Park Road (Yorktown) right shoulder of 3 lanes blocked MM 16.4 CAD#99321080",
-      "published": "Sun, 29 Nov 2026 14:11:32 -0500",
+      "title": "I-84 westbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on I-84 westbound at Exit 68A/B (I-84) - Pawling - White Plains (I-684) (Southeast) right shoulder of 2 lanes blocked MM 68.0 CAD#99341080",
+      "published": "Sun, 29 Nov 2026 19:34:55 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.2836,
-      "longitude": -73.8198
+      "latitude": 41.3942,
+      "longitude": -73.6002
     },
     {
       "type": "incident",
-      "title": "US 30 both directions : Downed wires",
-      "description": "NJ DOT - TOC South: Downed Wires on US 30 Both Directions West of CR 719/Vineyard Rd (Waterford Twp), All lanes closed eastbound; All lanes closed westbound",
-      "published": "Sun, 29 Nov 2026 14:10:45 -0500",
+      "title": "I-81 northbound : Crash",
+      "description": "NYSDOT - Region 9: Crash on I-81 northbound area of exit 29 (Barker) left lane blocked Broome 911 called about a two car MVC, blocking the left lane. DOT supervisor sent out",
+      "published": "Sun, 29 Nov 2026 19:27:28 -0500",
       "link": "https://511nj.org/",
-      "latitude": 39.7568664550781,
-      "longitude": -74.8828430175781
+      "latitude": 42.302826100439,
+      "longitude": -75.9368113080444
     },
     {
       "type": "incident",
-      "title": "I-684 southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on I-684 southbound south of Exit 9 E/W - I-84 - Danbury - Newburgh (Southeast) right shoulder of 3 lanes blocked MM 27.1 CAD#99320080",
-      "published": "Sun, 29 Nov 2026 14:04:54 -0500",
+      "title": "Garden State Parkway southbound : Disabled vehicle",
+      "description": "NJ Turnpike Auth.: Disabled vehicle on Garden State Parkway southbound North of Exit 142 - I-78 (Irvington Twp) 1 Right lane of 5 lanes blocked",
+      "published": "Sun, 29 Nov 2026 19:19:20 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.3752,
-      "longitude": -73.6079
+      "latitude": 40.7141101001115,
+      "longitude": -74.2428020185217
     },
     {
       "type": "incident",
-      "title": "US 9 northbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on US 9 northbound at Merritt Boulevard (Fishkill) right shoulder of 2 lanes blocked CAD #99316080",
-      "published": "Sun, 29 Nov 2026 14:02:20 -0500",
+      "title": "New Jersey Turnpike - Hudson County Extension eastbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike - Hudson County Extension eastbound East of Interchange 14 - I-78 (Newark) right shoulder blocked",
+      "published": "Sun, 29 Nov 2026 19:29:23 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.5298396633001,
-      "longitude": -73.8937075588446
+      "latitude": 40.7080708447,
+      "longitude": -74.156012745
+    },
+    {
+      "type": "incident",
+      "title": "I-87 - NYS Thruway southbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at Before Exit 14A (I-87) - Garden State Parkway Connection NJ starting 7:06 PM, 11/29/2026 [CARS CAD-263330266]",
+      "published": "Sun, 29 Nov 2026 19:06:31 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.097695,
+      "longitude": -74.040355
+    },
+    {
+      "type": "incident",
+      "title": "NY 25A both directions : Crash",
+      "description": "NYSDOT - Region 10: Crash and Pedestrian accident on NY 25A both directions at Radio Avenue (Brookhaven) All lanes closed",
+      "published": "Sun, 29 Nov 2026 18:49:43 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.9443718651363,
+      "longitude": -72.9664961979914
     },
     {
       "type": "incident",
       "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash ,right lane blocked on I-90 - NYS Thruway westbound at After Exit 47 (I-90) - Rochester - LeRoy (I-490 - Rte 19) starting 2:04 PM, 11/29/2026 [CARS CAD-263330151]",
-      "published": "Sun, 29 Nov 2026 14:04:23 -0500",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 46 (I-90) - Rochester - Corning (I-390) starting 6:16 PM, 11/29/2026 [CARS CAD-263330252]",
+      "published": "Sun, 29 Nov 2026 18:16:13 -0500",
       "link": "https://511nj.org/",
-      "latitude": 43.029526,
-      "longitude": -77.985102
+      "latitude": 43.047344,
+      "longitude": -77.609385
     },
     {
       "type": "incident",
-      "title": "I-495 westbound : Crash",
-      "description": "NYSDOT - Region 11: Crash on I-495 outer roadway westbound at Exit 20 - Junction Boulevard / Queens Boulevard (New York) 1 Center lane of 4 lanes blocked",
-      "published": "Sun, 29 Nov 2026 13:29:37 -0500",
+      "title": "I-84 eastbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on I-84 eastbound west of Exit 68A/B (I-84) - Pawling - White Plains (I-684) (Southeast) right shoulder of 2 lanes blocked MM 67.6 CAD#99335080",
+      "published": "Sun, 29 Nov 2026 17:42:04 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7340732095898,
-      "longitude": -73.864425096324
+      "latitude": 41.399,
+      "longitude": -73.6014
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Crash",
+      "description": "ConnDOT: DURHAM (CT-17, Both Directions) CLOSED between Parmelee Hill Road & CT-77 because of Crash (Overturned Motor Vehicle). Reported Sunday, November 29 at 4:18 pm.",
+      "published": "Sun, 29 Nov 2026 18:32:55 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.459321,
+      "longitude": -72.689275
     },
     {
       "type": "incident",
       "title": "NJ 140 both directions : Downed pole",
-      "description": "NJ DOT - STMC: Downed Pole/Wires on NJ 140 Both Directions At US 130/Shell Rd (Carneys Point Twp), All lanes closed eastbound; All lanes closed westbound",
-      "published": "Sun, 29 Nov 2026 11:00:11 -0500",
+      "description": "NJ DOT - TOC South: Downed Pole/Wires on NJ 140 Both Directions At US 130/Shell Rd (Carneys Point Twp), All lanes closed eastbound; All lanes closed westbound",
+      "published": "Sun, 29 Nov 2026 18:49:35 -0500",
       "link": "https://511nj.org/",
       "latitude": 39.6873397827148,
       "longitude": -75.4880065917969
@@ -221,204 +248,6 @@
       "link": "https://511nj.org/",
       "latitude": 40.8567846997699,
       "longitude": -73.9734259635123
-    },
-    {
-      "type": "construction",
-      "title": "US 130 southbound : Electrical Repairs",
-      "description": "NJ DOT - TOC South: Electrical Repairs on US 130 Southbound North of NJ 90 (Pennsauken Twp), 1 right lane of 3 lanes, right shoulder closed",
-      "published": "Sun, 29 Nov 2026 14:09:55 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 39.9774360656738,
-      "longitude": -75.0295715332031
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , installation of fiber optics on NY 14 both directions West Broad Street (Horseheads) to Town of Veteran; Town of Catlin Line (Catlin) All lanes of 2 lanes open until 3:00 PM 2 lanes reduced to 1",
-      "published": "Sun, 29 Nov 2026 09:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.1650665922639,
-      "longitude": -76.8400798324124
-    },
-    {
-      "type": "construction",
-      "title": "IRVING AVE both directions : Construction",
-      "description": "NYSDOT - Region 3: Construction , longterm construction on IRVING AVE both directions between E ADAMS ST (Syracuse) and E FAYETTE ST (Syracuse) All lanes of 1 lane open until 3:00 PM ; Alternating one-way traffic with flaggers",
-      "published": "Sun, 29 Nov 2026 09:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0427520182119,
-      "longitude": -76.1378729532482
-    },
-    {
-      "type": "construction",
-      "title": "NY 15A southbound : Construction",
-      "description": "NYSDOT - Region 4: Construction , utility work on NY 15A southbound at 1555 E Henrietta Rd (Henrietta) All lanes of 3 lanes open until 3:00 PM",
-      "published": "Sun, 29 Nov 2026 09:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0898838307506,
-      "longitude": -77.6102898922994
-    },
-    {
-      "type": "construction",
-      "title": "NY 7 both directions : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , line striping on NY 7 both directions between Brick Church Road; NY 278 (Brunswick) and BENNINGTON BYP at Vermont State Line (Hoosick) All lanes of 3 lanes open until 3:00 PM",
-      "published": "Sun, 29 Nov 2026 09:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.7616000409006,
-      "longitude": -73.596786119238
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , installation of fiber optics on NY 14 both directions Town of Veteran; Town of Montour Line; Schuyler - Chemung County Line (Veteran) to Clawson Boulevard; NY 224 (Montour) All lanes of 1 lane open until 3:30 PM 1 lane, 2 way, flagger control",
-      "published": "Sun, 29 Nov 2026 08:30:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.2925984622753,
-      "longitude": -76.8443169394748
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , installation of fiber optics on NY 14 both directions CR 59 (Veteran) to Town of Veteran; Town of Montour Line; Schuyler - Chemung County Line (Veteran) All lanes of 1 lane open until 3:30 PM 2 lanes reduced to 1",
-      "published": "Sun, 29 Nov 2026 08:30:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.2386789852231,
-      "longitude": -76.8394764059107
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , installation of fiber optics on NY 14 both directions West Broad Street (Horseheads) to CR 12; Johnson Hollow (Veteran) All lanes of 3 lanes open until 3:30 PM 1 Lane, 2 Way, Flagger Control",
-      "published": "Sun, 29 Nov 2026 08:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.164027,
-      "longitude": -76.83965
-    },
-    {
-      "type": "construction",
-      "title": "NY 8 both directions : Construction",
-      "description": "NYSDOT - Region 2: Construction, construction on NY 8 both directions at US 20 (Bridgewater) until 4:00 P.M. Motorists will encounter shoulder closures at the intersection",
-      "published": "Sun, 29 Nov 2026 07:00:14 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.8791007995605,
-      "longitude": -75.2511978149414
-    },
-    {
-      "type": "construction",
-      "title": "NY 14A both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , roadwork on NY 14A both directions Highland Drive (Starkey) to Highland Drive (Starkey) All lanes of 1 lane open until 3:30 PM 1 Lane, 2 Way, Flagger Control",
-      "published": "Sun, 29 Nov 2026 07:00:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.5166025287313,
-      "longitude": -76.9745329391384
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , drainage improvements on NY 14 both directions CR 64 (Horseheads) to Westinghouse Road (Horseheads) All lanes of 2 lanes open until 6:00 PM 2 lanes reduced to 1",
-      "published": "Sun, 29 Nov 2026 07:00:11 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.161089,
-      "longitude": -76.838532
-    },
-    {
-      "type": "construction",
-      "title": "I-86 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , roadwork on I-86 both directions (Elmira) All lanes of 2 lanes open until 5:30 PM 2 lanes reduced to 1",
-      "published": "Sun, 29 Nov 2026 07:00:11 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.1166747968101,
-      "longitude": -76.8001101798849
-    },
-    {
-      "type": "construction",
-      "title": "NY 15 both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , traffic signal repairs on NY 15 both directions from Jefferson Road; NY 252 (Henrietta) to Lehigh Station Road; NY 253 (Henrietta) All lanes and both shoulder closed intermittently until 3:00 PM",
-      "published": "Sun, 29 Nov 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0885491274652,
-      "longitude": -77.636060254438
-    },
-    {
-      "type": "construction",
-      "title": "NY 54 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , utility work on NY 54 both directions Liberty Street; End NY 415 overlap (Bath) to Liberty Street; End NY 415 overlap (Bath) All lanes and both shoulder of 1 lane open southbound; All lanes of 1 lane open northbound until 3:30 PM 2 lanes reduced to 1 lane.",
-      "published": "Sun, 29 Nov 2026 07:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.3370539098018,
-      "longitude": -77.317973379498
-    },
-    {
-      "type": "construction",
-      "title": "CR-92 eastbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , roadwork on CR-92 eastbound between BEACH RD (Halfmoon) and ROUTE 9 (Halfmoon) All lanes of 1 lane open until 3:00 PM pipe fusing",
-      "published": "Sun, 29 Nov 2026 07:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.8228470051322,
-      "longitude": -73.7427269538102
-    },
-    {
-      "type": "construction",
-      "title": "US 9 northbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , bridge work on US 9 northbound ramp to I-90 WB (Albany) All lanes of 2 lanes open until 5:00 PM Right and Left lane closures on ramp",
-      "published": "Sun, 29 Nov 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.67054,
-      "longitude": -73.752652
-    },
-    {
-      "type": "construction",
-      "title": "NY 14 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , bridge replacement on NY 14 both directions Chemung Street (Horseheads) to CR 64 (Horseheads) All lanes of 2 lanes open until 5:30 PM Lane Closure(Multilane HWY )",
-      "published": "Sun, 29 Nov 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.1544907272148,
-      "longitude": -76.8360934402304
-    },
-    {
-      "type": "construction",
-      "title": "NY 54 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , utility work on NY 54 both directions Liberty Street; End NY 415 overlap (Bath) to NY 415 at Liberty Street; NY 54 (Bath) All lanes of 1 lane open until 3:30 PM 2 lanes reduced to 1 lane",
-      "published": "Sun, 29 Nov 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.3390437134248,
-      "longitude": -77.3177012656751
-    },
-    {
-      "type": "construction",
-      "title": "NY 19 both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , utility work on NY 19 both directions from W Bergen Rd (Le Roy) to Mill St (Le Roy) right shoulder of 1 lane closed intermittently until 4:00 PM",
-      "published": "Sun, 29 Nov 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.9882101534995,
-      "longitude": -77.9904388665792
-    },
-    {
-      "type": "construction",
-      "title": "NY 259 northbound : Construction",
-      "description": "NYSDOT - Region 4: Construction , construction on NY 259 northbound between NY 531 (Ogden) and Nichols Street -NY-31 (Ogden) right shoulder of 3 lanes closed until 4:00 PM",
-      "published": "Sun, 29 Nov 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.1758801968334,
-      "longitude": -77.8045751372333
-    },
-    {
-      "type": "construction",
-      "title": "NY 275 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , drainage improvements on NY 275 both directions Town of Wirt; Town of Bolivar Line (Bolivar) to Town of Wirt; Town of Bolivar Line (Bolivar) All lanes of 1 lane open until 5:00 PM 1 Lane, 2 Way, temp signal or STOP sign",
-      "published": "Sun, 29 Nov 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.0801636832683,
-      "longitude": -78.1607521373568
-    },
-    {
-      "type": "construction",
-      "title": "NY 167 both directions : Construction",
-      "description": "NYSDOT - Region 2: Construction, construction on NY 167 both directions between NY 5 (Little Falls) and Village of Dolgeville; Brockett Road (Manheim) until 6:00 P.M. Motorists will encounter lane closures in both directions with flaggers in place",
-      "published": "Sun, 29 Nov 2026 06:01:05 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0475499143776,
-      "longitude": -74.8014434426747
     },
     {
       "type": "construction",
@@ -1052,24 +881,6 @@
     },
     {
       "type": "construction",
-      "title": "I-95 - New England Thruway southbound : Long term road construction",
-      "description": "NYSTA - Statewide Ops.: long term road construction on I-95 - New England Thruway southbound at Before Exit 16 (I-95) - New Rochelle - North Ave - Cedar St starting 7:22 PM, 10/01/2026 [CARS CAD-262740338]",
-      "published": "Fri, 06 Nov 2026 21:23:51 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.908989,
-      "longitude": -73.786871
-    },
-    {
-      "type": "construction",
-      "title": "I-87 - NYS Thruway northbound : Long term road construction",
-      "description": "NYSTA - Statewide Ops.: long term road construction on I-87 - NYS Thruway northbound from After Exit 13 (I-87) - Palisades Interstate Parkway to After Exit 13 (I-87) - Palisades Interstate Parkway starting 7:19 PM, 10/01/2026 [CARS CAD-262740334]",
-      "published": "Fri, 06 Nov 2026 21:23:52 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.102191,
-      "longitude": -73.995874
-    },
-    {
-      "type": "construction",
       "title": "NY 936E; I-81 NB Service Rd northbound : Construction",
       "description": "NYSDOT - Region 3: Construction , longterm construction on NY 936E; I-81 NB Service Rd northbound ramp to Exit 24A - NY 370; Onondaga Lake Pkwy (Syracuse) All lanes closed until 11:59 PM on December 31,2026 ; follow detour",
       "published": "Wed, 30 Sep 2026 14:54:08 -0400",
@@ -1630,8 +1441,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 10 records",
-    "construction": "available: 156 records",
+    "incidents": "available: 13 records",
+    "construction": "available: 132 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
