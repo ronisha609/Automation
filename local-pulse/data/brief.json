@@ -1,36 +1,42 @@
 {
-  "generatedAt": "2026-11-29T19:19:33.694647+00:00",
+  "generatedAt": "2026-12-01T00:07:40.898649+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. No crashes nearby right now, but 4 construction zones could slow you down. It's 57°F, Partly Sunny, up to 57°. Rain is likely around 1 AM, so bring an umbrella.",
+  "text": "Good morning, Central New Jersey. Watch for a crash or incident at US 9 both directions : Crash investigation (24.4 mi away). It's 48°F, Mostly Clear, up to 48°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "b40bc44ed8795653",
+  "fingerprint": "3316e347d1f904e3",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Sunday, November 29",
+    "date": "Tuesday, December 1",
     "special": "",
     "weather": {
-      "now": "57°F, Partly Sunny",
-      "low": 46,
-      "high": 57,
-      "maxRainChance": 68,
-      "wettestHour": "1 AM",
+      "now": "48°F, Mostly Clear",
+      "low": 34,
+      "high": 48,
+      "maxRainChance": 0,
+      "wettestHour": "6 PM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
     "roads": [
       {
-        "what": "construction",
-        "where": "US 130 southbound : Electrical Repairs",
-        "detail": "NJ DOT - TOC South: Electrical Repairs on US 130 Southbound North of NJ 90 (Pennsauken Twp), 1 right lane of 3 lanes, right shoulder closed",
-        "milesAway": 22.4
+        "what": "crash or incident",
+        "where": "US 9 both directions : Crash investigation",
+        "detail": "NJ DOT - TOC South: Crash on US 9 Both Directions South of Union Hill Rd (Marlboro Twp), All lanes closed northbound; All lanes closed southbound",
+        "milesAway": 24.4
       },
       {
         "what": "construction",
         "where": "US 202 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 23, 2026 12:00 AM thru Sunday November 29, 2026 11:59 PM, left shoulder",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Sunday December 6, 2026 11:59 PM, left shoulder",
         "milesAway": 22.9
+      },
+      {
+        "what": "construction",
+        "where": "US 202 southbound",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Thursday December 31, 2026 11:59 PM, left shoulder",
+        "milesAway": 23.2
       },
       {
         "what": "construction",
@@ -46,7 +52,7 @@
       }
     ],
     "roadCounts": {
-      "incidents": 0,
+      "incidents": 1,
       "construction": 4
     },
     "headlines": []

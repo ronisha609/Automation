@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:16:31.976685+00:00",
+  "generatedAt": "2026-12-01T00:07:27.007509+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -134,6 +134,33 @@
   "traffic": [
     {
       "type": "incident",
+      "title": "I-87 - NYS Thruway southbound : Construction",
+      "description": "NYSTA - Statewide Ops.: slow moving maintenance vehicle ,in on I-87 - NYS Thruway southbound from After Exit 18 (I-87) - New Paltz (Rte 299) to After Exit 18 (I-87) - New Paltz (Rte 299) until 10:30 PM, 11/30/2026 [CARS CAD-263340238]",
+      "published": "Mon, 30 Nov 2026 18:36:27 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.820706,
+      "longitude": -74.05681
+    },
+    {
+      "type": "incident",
+      "title": "New Jersey Turnpike - Eastern Spur northbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike - Eastern Spur northbound South of Interchange 15E - US 1&9 (Newark) 1 Left lane of 2 lanes blocked",
+      "published": "Mon, 30 Nov 2026 18:31:22 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7217671354828,
+      "longitude": -74.1336573870195
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway eastbound : Crash with Injuries",
+      "description": "NYSTA - Statewide Ops.: injury crash on I-90 - NYS Thruway eastbound at Before Exit 25 (I-90) - Schenectady (I-890) starting 6:35 PM, 11/30/2026 [CARS CAD-263340234]",
+      "published": "Mon, 30 Nov 2026 18:35:47 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.754087,
+      "longitude": -73.933525
+    },
+    {
+      "type": "incident",
       "title": "US 9 southbound : Crash with Property Damage",
       "description": "NYSDOT - Region 8: Crash with property damage on US 9 southbound at Joslen Blvd (Hudson) right shoulder of 1 lane blocked CAD#99442080",
       "published": "Mon, 30 Nov 2026 18:12:36 -0500",
@@ -143,111 +170,12 @@
     },
     {
       "type": "incident",
-      "title": "I-90 westbound : Crash",
-      "description": "NYSDOT TMC - Albany: Crash on I-90 westbound ramps to Exit 1N; I-87 Adirondack Northway (Albany) 1 Left lane of 2 lanes closed",
-      "published": "Mon, 30 Nov 2026 18:01:42 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.6970863023585,
-      "longitude": -73.8426001206663
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 48 (I-90) - Batavia (Rte 98) starting 5:59 PM, 11/30/2026 [CARS CAD-263340226]",
-      "published": "Mon, 30 Nov 2026 17:59:03 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.016404,
-      "longitude": -78.088229
-    },
-    {
-      "type": "incident",
-      "title": "US 9 northbound : Disabled vehicle",
-      "description": "NJ DOT - TOC South: Disabled Vehicle on US 9 Northbound At Ryan Rd/Symmes Rd (Manalapan Twp), 1 center lane of 3 lanes closed",
-      "published": "Mon, 30 Nov 2026 17:59:16 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.2926597595215,
-      "longitude": -74.2981185913086
-    },
-    {
-      "type": "incident",
-      "title": "US 130 southbound : Crash",
-      "description": "NJ DOT - TOC South: Crash on US 130 Southbound At I-76 (Gloucester City), 1 right lane of 3 lanes closed",
-      "published": "Mon, 30 Nov 2026 17:57:55 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 39.8881874084473,
-      "longitude": -75.1044311523438
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at Before Exit 21B (I-87) - Coxsackie (Rte 9W - Rte 81) starting 5:55 PM, 11/30/2026 [CARS CAD-263340225]",
-      "published": "Mon, 30 Nov 2026 17:55:54 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.38167,
-      "longitude": -73.835641
-    },
-    {
-      "type": "incident",
-      "title": "Northern State Parkway eastbound : Crash",
-      "description": "NYSDOT - Region 10: Crash on Northern State Parkway eastbound at Exit 33 - Wantagh State Parkway (North Hempstead) 1 Left lane of 3 lanes closed",
-      "published": "Mon, 30 Nov 2026 17:54:31 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7673402741619,
-      "longitude": -73.5724765162014
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway eastbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 52 (I-90) - Buffalo- Walden Ave starting 5:51 PM, 11/30/2026 [CARS CAD-263340222]",
-      "published": "Mon, 30 Nov 2026 17:51:46 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.920594,
-      "longitude": -78.766376
-    },
-    {
-      "type": "incident",
-      "title": "US 9 northbound : Crash investigation",
-      "description": "NJ DOT - TOC South: Crash on US 9 Northbound South of Union Hill Rd (Marlboro Twp), All lanes closed",
-      "published": "Mon, 30 Nov 2026 18:02:31 -0500",
+      "title": "US 9 both directions : Crash investigation",
+      "description": "NJ DOT - TOC South: Crash on US 9 Both Directions South of Union Hill Rd (Marlboro Twp), All lanes closed northbound; All lanes closed southbound",
+      "published": "Mon, 30 Nov 2026 19:04:38 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.3373603820801,
       "longitude": -74.3070220947266
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at After Exit 43 (I-90) - Manchester (Rte 21) starting 5:50 PM, 11/30/2026 [CARS CAD-263340220]",
-      "published": "Mon, 30 Nov 2026 17:50:21 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.983513,
-      "longitude": -77.287936
-    },
-    {
-      "type": "incident",
-      "title": "US 1&9 southbound : Disabled truck",
-      "description": "NJ DOT - STMC: Disabled Truck on US 1&9 Southbound At Wood Av (Linden), 1 left lane of 3 lanes closed",
-      "published": "Mon, 30 Nov 2026 17:49:28 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.6271095275879,
-      "longitude": -74.242790222168
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 52 (I-90) - Buffalo- Walden Ave starting 5:37 PM, 11/30/2026 [CARS CAD-263340218]",
-      "published": "Mon, 30 Nov 2026 17:37:16 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.909298,
-      "longitude": -78.766817
-    },
-    {
-      "type": "incident",
-      "title": "I-490 westbound : Crash",
-      "description": "NYSDOT - Region 4: Crash on I-490 westbound at Mount Read Boulevard (Rochester) 2 Right lanes and shoulder of 3 lanes closed",
-      "published": "Mon, 30 Nov 2026 17:35:39 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.1572426077314,
-      "longitude": -77.6577578134915
     },
     {
       "type": "incident",
@@ -270,20 +198,11 @@
     {
       "type": "incident",
       "title": "NY 12 both directions : Disabled tractor trailer",
-      "description": "NYSDOT - Region 2: Disabled tractor trailer on NY 12 both directions between Tibbitts Road (Oneida) and Calvin Place all lanes blocked",
-      "published": "Mon, 30 Nov 2026 17:15:11 -0500",
+      "description": "NYSDOT - Region 2: Disabled tractor trailer on NY 12 both directions between Tibbitts Road (Kirkland) and Red Hill Road all lanes blocked",
+      "published": "Mon, 30 Nov 2026 18:33:04 -0500",
       "link": "https://511nj.org/",
       "latitude": 43.0430640393351,
       "longitude": -75.3186846311035
-    },
-    {
-      "type": "incident",
-      "title": "Garden State Parkway northbound : Disabled vehicle",
-      "description": "NJ Turnpike Auth.: Disabled vehicle on Garden State Parkway northbound Exit 143B - Maplewood (Irvington Twp) right shoulder blocked",
-      "published": "Mon, 30 Nov 2026 17:03:55 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7228374301,
-      "longitude": -74.2306918927
     },
     {
       "type": "incident",
@@ -332,6 +251,78 @@
     },
     {
       "type": "construction",
+      "title": "CT 2 eastbound : Roadwork",
+      "description": "ConnDOT: Road Work on RT 2 Eastbound between Exits 23 and 26 (2.3 miles) in effect today until Tuesday, December 1 at 6:00 am. The right shoulder is closed. Reported Monday, November 30 at 7:00 pm.",
+      "published": "Mon, 30 Nov 2026 19:00:41 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.569793,
+      "longitude": -72.337877
+    },
+    {
+      "type": "construction",
+      "title": "I-84W_X29_OFF unknown : Roadwork",
+      "description": "ConnDOT: I-84 Westbound Exit 29 OFFRAMP CLOSED because of Road Work. Reported Monday, November 30 at 7:00 pm.",
+      "published": "Mon, 30 Nov 2026 19:00:56 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.576124,
+      "longitude": -72.900714
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, bridge rehabilitation on Taconic State Parkway northbound between Exit 11 - NY 134 (Yorktown) and Exit 13 - Underhill Avenue - CR 131 (Yorktown) various lane closures until 5:00 A.M. D265160/B5502170/NIGHT/32645709 - This work is weather permitting. Plan travel accordingly; delays may exist",
+      "published": "Mon, 30 Nov 2026 19:00:35 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.2276486379407,
+      "longitude": -73.807240737208
+    },
+    {
+      "type": "construction",
+      "title": "I-684 southbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, culvert repairs on I-684 southbound between Exit 8 - Hardscrabble Road (North Salem) and Exit 6 - NY 35 (Bedford) various lane closures until 5:00 A.M. D265186/NIGHT/B1077550/32881209 - This work is weather permitting, Plan travel accordingly; delays may exist",
+      "published": "Mon, 30 Nov 2026 19:00:36 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.3429294678028,
+      "longitude": -73.6551067795619
+    },
+    {
+      "type": "construction",
+      "title": "NY 13 southbound : Construction",
+      "description": "NYSDOT - Region 3: Construction , roadwork on NY 13 southbound between 3rd St (Ithaca) and Elmira Rd (Ithaca) All lanes of 2 lanes open until 6:00 PM ; Alternating lane closures",
+      "published": "Mon, 30 Nov 2026 19:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.4483769178808,
+      "longitude": -76.5067408483657
+    },
+    {
+      "type": "construction",
+      "title": "US 20 westbound : Construction",
+      "description": "NYSDOT TMC - Albany: Construction , roadwork on US 20 westbound between Johnston Road; CR 203; Rapp Road (Guilderland) and Crossgates Mall Road (Guilderland) 1 Right lane of 2 lanes closed until 7:00 AM Costco site improvements",
+      "published": "Mon, 30 Nov 2026 19:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.6880845542409,
+      "longitude": -73.8594586131938
+    },
+    {
+      "type": "construction",
+      "title": "I-87 Northway northbound : Construction",
+      "description": "NYSDOT TMC - Albany: Construction , overhead sign repair on I-87 Northway northbound between Exit 2E; NY 5 eastbound; Wolf Road (Colonie) and Exit 13N; US 9 north (Malta) 1 Left lane of 4 lanes closed until 10:00 AM replacement",
+      "published": "Mon, 30 Nov 2026 19:00:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.706394,
+      "longitude": -73.830796
+    },
+    {
+      "type": "construction",
+      "title": "CT 15 northbound : Roadwork",
+      "description": "ConnDOT: Road Work on RT 15 Northbound between Exits 42B and 46 (3.7 miles) in effect today until Tuesday, December 1 at 6:00 am. The right lane is closed. Reported Monday, November 30 at 5:54 pm.",
+      "published": "Mon, 30 Nov 2026 18:51:46 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.30663,
+      "longitude": -73.033564
+    },
+    {
+      "type": "construction",
       "title": "CT 15S_X52_S8 unknown : Roadwork",
       "description": "ConnDOT: RT 15 Southbound Exit 34 to RT 8 Southbound CLOSED because of Road Work. Reported Monday, November 30 at 6:00 pm.",
       "published": "Mon, 30 Nov 2026 18:02:26 -0500",
@@ -356,42 +347,6 @@
       "link": "https://511nj.org/",
       "latitude": 40.8593215942383,
       "longitude": -74.3777618408203
-    },
-    {
-      "type": "construction",
-      "title": "I-684 southbound : Construction",
-      "description": "NYSDOT - Region 8: Construction, sign work on I-684 southbound between Exit 8 - Hardscrabble Road - CR 138 - Croton Falls (North Salem) and Exit 6 - NY 35 - Katonah - Cross River (Bedford) right lane closure until 7:00 P.M. D265342/DAY/32765609 - This work is weather permitting. Plan travel accordingly; delays may exist",
-      "published": "Mon, 30 Nov 2026 10:02:05 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.3456993103027,
-      "longitude": -73.6518020629883
-    },
-    {
-      "type": "construction",
-      "title": "I-481 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-481 southbound Exit 89B - Kirkville Road; CR 53 (De Witt) to Exit 88 - I-690 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Mon, 30 Nov 2026 09:01:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.083364,
-      "longitude": -76.053714
-    },
-    {
-      "type": "construction",
-      "title": "I-481 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 southbound between Exit 86 (Old Exit 3W) - NY 5; NY 92 (De Witt) and I-481; I-81 (Onondaga) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Mon, 30 Nov 2026 07:00:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0376361561872,
-      "longitude": -76.0561814225072
-    },
-    {
-      "type": "construction",
-      "title": "I-481 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 northbound between START ROUTE I-481; I-81 (Syracuse) and Exit 86B (Old Exit 3W) - NY 5; NY 92 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Mon, 30 Nov 2026 07:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.007106707602,
-      "longitude": -76.1299400264631
     },
     {
       "type": "construction",
@@ -1477,8 +1432,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 22 records",
-    "construction": "available: 127 records",
+    "incidents": "available: 13 records",
+    "construction": "available: 131 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
