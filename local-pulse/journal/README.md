@@ -1,13 +1,14 @@
 # Local Pulse: 90-Day Log
 
-Started 2026-11-01. Day 31 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
+Started 2026-11-01. Day 32 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 30 | 16 | 7 | 7 | 6 | 0 |
+| 31 | 16 | 7 | 7 | 7 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2026-12-02 | Good morning, Central New Jersey. No crashes nearby right now, but 14 construction zones could slow you down. It's 30°F, Partly Cloudy, up to 51°. Watch for frost or slick spots early. | construction, cold or frost | [view](screens/2026-12-02.jpg) |
 | 2026-11-30 | Good morning, Central New Jersey. Watch for a crash or incident at US 9 both directions : Crash investigation (24.4 mi away). It's 48°F, Mostly Clear, up to 48°. Watch for frost or slick spots early. | crash or closure, construction, cold or frost | [view](screens/2026-11-30.jpg) |
 | 2026-11-29 | Good morning, Central New Jersey. No crashes nearby right now, but 4 construction zones could slow you down. It's 57°F, Partly Sunny, up to 57°. Rain is likely around 1 AM, so bring an umbrella. | construction, rain | [view](screens/2026-11-29.jpg) |
 | 2026-11-28 | Good morning, Central New Jersey. No crashes nearby right now, but 3 construction zones could slow you down. It's 50°F, Mostly Cloudy, up to 51°. | construction | [view](screens/2026-11-28.jpg) |

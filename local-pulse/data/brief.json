@@ -1,61 +1,72 @@
 {
-  "generatedAt": "2026-12-01T00:07:40.898649+00:00",
+  "generatedAt": "2026-12-02T09:05:06.620750+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a crash or incident at US 9 both directions : Crash investigation (24.4 mi away). It's 48°F, Mostly Clear, up to 48°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. No crashes nearby right now, but 14 construction zones could slow you down. It's 30°F, Partly Cloudy, up to 51°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "3316e347d1f904e3",
+  "fingerprint": "84bc6f2cbcc28a67",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Tuesday, December 1",
+    "date": "Wednesday, December 2",
     "special": "",
     "weather": {
-      "now": "48°F, Mostly Clear",
-      "low": 34,
-      "high": 48,
+      "now": "30°F, Partly Cloudy",
+      "low": 28,
+      "high": 51,
       "maxRainChance": 0,
-      "wettestHour": "6 PM",
+      "wettestHour": "4 AM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
     "roads": [
       {
-        "what": "crash or incident",
-        "where": "US 9 both directions : Crash investigation",
-        "detail": "NJ DOT - TOC South: Crash on US 9 Both Directions South of Union Hill Rd (Marlboro Twp), All lanes closed northbound; All lanes closed southbound",
-        "milesAway": 24.4
+        "what": "construction",
+        "where": "I-295 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound between North of Exit 64 - CR 535/East State Street Extension (Hamilton Twp) and north of Exit 71 - Federal City Rd (Hopewell Twp), Tuesday December 1, ",
+        "milesAway": 3.2
       },
       {
         "what": "construction",
-        "where": "US 202 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Sunday December 6, 2026 11:59 PM, left shoulder",
-        "milesAway": 22.9
+        "where": "I-295 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound between North of Exit 64 - CR 535/East State Street Extension (Hamilton Twp) and north of Exit 71 - Federal City Rd (Hopewell Twp), Tuesday December 1, ",
+        "milesAway": 3.2
       },
       {
         "what": "construction",
-        "where": "US 202 southbound",
-        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Thursday December 31, 2026 11:59 PM, left shoulder",
-        "milesAway": 23.2
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between north of Exit 71 - Federal City Rd (Hopewell Twp) and North of Exit 64 - CR 535/East State Street Extension (Hamilton Twp), Tuesday December 1, ",
+        "milesAway": 5.0
       },
       {
         "what": "construction",
-        "where": "US 202 southbound",
-        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Whiton Rd (Branchburg Twp), Continuous Thursday November 12, 2026 12:00 AM thru Monday November 30, 2026 11:59 PM, left shoulder",
-        "milesAway": 23.2
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between north of Exit 71 - Federal City Rd (Hopewell Twp) and North of Exit 64 - CR 535/East State Street Extension (Hamilton Twp), Tuesday December 1, ",
+        "milesAway": 5.0
       },
       {
         "what": "construction",
-        "where": "NJ 18 northbound",
-        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound at CR 606/Milltown Rd (East Brunswick Twp) Continuous Friday September 11, 2026 11:00 PM thru Friday May 12, 2028 05:00 AM, ramp",
-        "milesAway": 24.0
+        "where": "US 206 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on US 206 near CR 604/Elm Rd (Princeton Twp), Tuesday December 1, 2026 09:00 PM thru Wednesday December 2, 2026 05:00 AM, right shoulder",
+        "milesAway": 9.5
+      },
+      {
+        "what": "construction",
+        "where": "New Jersey Turnpike southbound : Roadwork",
+        "detail": "NJ Turnpike Auth.: Roadwork on New Jersey Turnpike outer roadway Southbound between South of Interchange 8A - NJ 32 (Cranbury Twp) and North of Interchange 8 - NJ 33 (East Windsor Twp) 1 left lane clo",
+        "milesAway": 15.3
       }
     ],
     "roadCounts": {
-      "incidents": 1,
-      "construction": 4
+      "incidents": 0,
+      "construction": 14
     },
-    "headlines": []
+    "headlines": [
+      "  האתרים שלנו חשובים כמו הכותל : שבט אינדיאני נגד המשפחה שניסתה לרכוש את מכבי ת  א",
+      "Paterson man charged after loaded gun arrest at Montclair State",
+      "Korean drugmakers step up global search for next novel medicines",
+      "Former WWE & WCW Star Announces Wrestling Hiatus Ahead of Surgery"
+    ]
   },
   "ntfyTopic": "local-pulse-nj"
 }
