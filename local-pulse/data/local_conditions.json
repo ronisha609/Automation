@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:31:33.580028+00:00",
+  "generatedAt": "2026-12-03T13:46:06.341978+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -134,21 +134,48 @@
   "traffic": [
     {
       "type": "incident",
+      "title": "Garden State Parkway northbound : Disabled vehicle",
+      "description": "NJ Turnpike Auth.: Disabled vehicle on Garden State Parkway northbound Exit ramp Exit 135 - Central Ave (Clark Twp) partial ramp blocked",
+      "published": "Thu, 03 Dec 2026 08:43:15 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6258446843,
+      "longitude": -74.3056221937
+    },
+    {
+      "type": "incident",
+      "title": "NJ 21 southbound : Crash",
+      "description": "NJ DOT - STMC: Crash on NJ 21 Southbound At Division St (Newark), 1 left lane of 6 lanes closed",
+      "published": "Thu, 03 Dec 2026 08:42:21 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7458877563477,
+      "longitude": -74.1670761108398
+    },
+    {
+      "type": "incident",
+      "title": "NJ 3 westbound : Crash",
+      "description": "NJ DOT - STMC: Crash on NJ 3 Westbound East of Bloomfield Ave (Clifton), 1 right lane of 3 lanes closed",
+      "published": "Thu, 03 Dec 2026 08:40:45 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8389625549316,
+      "longitude": -74.1578369140625
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway westbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 50 (I-90) - Williamsville (I-290) starting 8:31 AM, 12/03/2026 [CARS CAD-263370092]",
+      "published": "Thu, 03 Dec 2026 08:31:41 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.949807,
+      "longitude": -78.763066
+    },
+    {
+      "type": "incident",
       "title": "NY 35 eastbound : Crash with Property Damage",
       "description": "NYSDOT - Region 8: Crash with property damage on NY 35 eastbound between Spring Street South (Lewisboro) right shoulder of 1 lane blocked CAD 99644080",
       "published": "Thu, 03 Dec 2026 08:19:20 -0500",
       "link": "https://511nj.org/",
       "latitude": 41.2736,
       "longitude": -73.5605
-    },
-    {
-      "type": "incident",
-      "title": "Taconic State Parkway southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway southbound north of Exit 16 - Franklin D. Roosevelt Drive State Park Road (Yorktown) left lane of 3 lanes blocked MM 16.4 CAD#99645080",
-      "published": "Thu, 03 Dec 2026 08:20:23 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.2836,
-      "longitude": -73.8198
     },
     {
       "type": "incident",
@@ -162,38 +189,11 @@
     {
       "type": "incident",
       "title": "I-490 eastbound : Crash",
-      "description": "NYSDOT - Region 4: Crash on I-490 eastbound Penfield Road; CR 269 (Brighton) 3 Right lanes of 4 lanes closed",
-      "published": "Thu, 03 Dec 2026 08:12:07 -0500",
+      "description": "NYSDOT - Region 4: Crash on I-490 eastbound Penfield Road; CR 269 (Brighton) right shoulder closed",
+      "published": "Thu, 03 Dec 2026 08:31:04 -0500",
       "link": "https://511nj.org/",
       "latitude": 43.1379268369407,
       "longitude": -77.5366880714981
-    },
-    {
-      "type": "incident",
-      "title": "Bronx-Whitestone Bridge northbound : Crash",
-      "description": "MTA Bridges & Tunnels: Crash on Bronx-Whitestone Bridge northbound Queens Side (New York) 1 Right lane of 3 lanes blocked",
-      "published": "Thu, 03 Dec 2026 08:20:03 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7957918832648,
-      "longitude": -73.8256550647058
-    },
-    {
-      "type": "incident",
-      "title": "ADIRONDACK NORTHWAY northbound : Crash",
-      "description": "NYSDOT TMC - Albany: Crash on ADIRONDACK NORTHWAY northbound area of Exit 1W (Albany) left shoulder closed",
-      "published": "Thu, 03 Dec 2026 08:03:33 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.6978980971925,
-      "longitude": -73.8368131017207
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at Before Exit 10 (I-87) - South Nyack (US 9W) starting 8:02 AM, 12/03/2026 [CARS CAD-263370082]",
-      "published": "Thu, 03 Dec 2026 08:02:26 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.070203,
-      "longitude": -73.899369
     },
     {
       "type": "incident",
@@ -275,6 +275,60 @@
       "link": "https://511nj.org/",
       "latitude": 40.8567846997699,
       "longitude": -73.9734259635123
+    },
+    {
+      "type": "construction",
+      "title": "I-84 westbound : Roadwork",
+      "description": "ConnDOT: Road Work on I-84 Westbound between Exits 66 and 65 (1.2 miles) in effect today until 10:00 am. Expect lane closures. Reported Thursday, December 3 at 8:39 am.",
+      "published": "Thu, 03 Dec 2026 08:39:27 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.835053,
+      "longitude": -72.461839
+    },
+    {
+      "type": "construction",
+      "title": "New Jersey Turnpike - Eastern Spur southbound : Roadwork",
+      "description": "NJ Turnpike Auth.: Roadwork on New Jersey Turnpike - Eastern Spur Southbound exiting at Interchange 17E - NJ 3/Lincoln Tunnel (Secaucus) partial ramp closure until 3:00 P.M.",
+      "published": "Thu, 03 Dec 2026 08:40:00 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.77675085,
+      "longitude": -74.05859363
+    },
+    {
+      "type": "construction",
+      "title": "New Jersey Turnpike northbound : Roadwork",
+      "description": "NJ Turnpike Auth.: Roadwork on New Jersey Turnpike inner roadway Northbound at Interchange 7A - I-195 (Robbinsville) ramp closed until 3:00 P.M.",
+      "published": "Thu, 03 Dec 2026 08:36:00 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.18759385,
+      "longitude": -74.61110879
+    },
+    {
+      "type": "construction",
+      "title": "I-90 - NYS Thruway westbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,right lane closed on I-90 - NYS Thruway westbound from After Exit 45 (I-90) - Rochester - Victor (I-490) to After Exit 45 (I-90) - Rochester - Victor (I-490) until 2:30 PM, 12/03/2026 [CARS CAD-263370096]",
+      "published": "Thu, 03 Dec 2026 08:33:36 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.019756,
+      "longitude": -77.491648
+    },
+    {
+      "type": "construction",
+      "title": "I-678 southbound : Construction",
+      "description": "Port Authority NY/NJ: Construction, construction on I-678 southbound Exit A (New York) 1 Right lane of 3 lanes closed",
+      "published": "Thu, 03 Dec 2026 08:34:33 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6460771638855,
+      "longitude": -73.8009020762035
+    },
+    {
+      "type": "construction",
+      "title": "I-84 westbound : Roadwork",
+      "description": "ConnDOT: Road Work on I-84 Westbound between Exits 65 and 63 (2.4 miles) in effect today until 3:30 pm. The right shoulder is closed. Reported Thursday, December 3 at 8:30 am.",
+      "published": "Thu, 03 Dec 2026 08:31:01 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.827882,
+      "longitude": -72.481959
     },
     {
       "type": "construction",
@@ -2801,7 +2855,7 @@
   "statuses": {
     "weather": "available",
     "incidents": "available: 16 records",
-    "construction": "available: 280 records",
+    "construction": "available: 286 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
