@@ -1,65 +1,65 @@
 {
-  "generatedAt": "2026-12-03T13:31:49.004599+00:00",
+  "generatedAt": "2026-12-04T19:44:50.559821+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a crash or incident at NJ 70 eastbound : Disabled vehicle (24.8 mi away). It's 36°F, Partly Sunny, up to 57°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. Watch for a closure at US 130 southbound : Downed pole (8.3 mi away). It's 62°F, Mostly Cloudy, up to 62°. Rain is likely around 1 AM, so bring an umbrella.",
   "source": "rules",
-  "fingerprint": "2e154ca4831f812a",
+  "fingerprint": "61b0fab125a12c58",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Thursday, December 3",
+    "date": "Friday, December 4",
     "special": "",
     "weather": {
-      "now": "36°F, Partly Sunny",
-      "low": 36,
-      "high": 57,
-      "maxRainChance": 0,
-      "wettestHour": "8 AM",
+      "now": "62°F, Mostly Cloudy",
+      "low": 51,
+      "high": 62,
+      "maxRainChance": 98,
+      "wettestHour": "1 AM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
     "roads": [
       {
-        "what": "crash or incident",
-        "where": "NJ 70 eastbound : Disabled vehicle",
-        "detail": "NJ DOT - TOC South: Disabled Vehicle on NJ 70 Eastbound Ramp To I-295 (Cherry Hill Twp), All lanes open",
-        "milesAway": 24.8
-      },
-      {
-        "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 57 - US 130 (Bordentown Twp) and South of Exit 40 - NJ 38 (Mount Laurel Twp), Thursday December 3, 2026 07:00 AM thru 03:00 PM, le",
-        "milesAway": 5.5
-      },
-      {
-        "what": "construction",
-        "where": "New Jersey Turnpike northbound : Roadwork",
-        "detail": "NJ Turnpike Auth.: Roadwork on New Jersey Turnpike Northbound North of Interchange 5 - CR 541 (Springfield Twp) 1 right lane closed until 4:00 P.M.",
-        "milesAway": 11.8
-      },
-      {
-        "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 43 - CR 838/Creek Rd (Westampton Twp) and North of Exit 40 - NJ 38 (Mount Laurel Twp), Thursday December 3, 2026 08:00 AM thru 03:",
-        "milesAway": 16.5
+        "what": "closure",
+        "where": "US 130 southbound : Downed pole",
+        "detail": "NJ DOT - TOC South: Downed Pole/Wires on US 130 Southbound South of New Jersey Turnpike - Pennsylvania Ext. (Florence Twp), All lanes closed",
+        "milesAway": 8.3
       },
       {
         "what": "construction",
         "where": "I-295 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound between South of Exit 40 - NJ 38 (Mount Laurel Twp) and North of Exit 57 - US 130 (Bordentown Twp), Thursday December 3, 2026 07:00 AM thru 03:00 PM, le",
-        "milesAway": 20.9
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound near south of Exit 69 - US 206 (Lawrence Twp), Friday December 4, 2026 10:00 AM thru 03:00 PM, left lane closed",
+        "milesAway": 4.8
       },
       {
         "what": "construction",
-        "where": "US 206 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 206 between North of CR 514/Amwell Rd (Hillsborough Twp) and South of Brooks Blvd (Hillsborough Twp), Thursday December 3, 2026 07:00 AM thru 03:00 PM, right shoulder",
-        "milesAway": 21.3
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 57 - US 130 (Bordentown Twp) and South of Exit 40 - NJ 38 (Mount Laurel Twp), Friday December 4, 2026 07:00 AM thru 03:00 PM, left",
+        "milesAway": 5.5
+      },
+      {
+        "what": "construction",
+        "where": "US 1 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on US 1 Northbound between South of Washington Rd (West Windsor Twp) and South of Sandhill Rd/Major Rd (South Brunswick Twp), Friday December 4, 2026 10:00 AM thru 03:00 PM",
+        "milesAway": 9.6
+      },
+      {
+        "what": "construction",
+        "where": "US 1 northbound",
+        "detail": "NJDOT - STMC: Roadwork on US 1 Northbound between New Rd (South Brunswick Twp) and Commerce Blvd (North Brunswick Twp), Friday December 4, 2026 10:00 AM thru 03:00 PM, right shoulder",
+        "milesAway": 15.8
+      },
+      {
+        "what": "construction",
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 43 - CR 838/Creek Rd (Westampton Twp) and North of Exit 40 - NJ 38 (Mount Laurel Twp), Friday December 4, 2026 08:00 AM thru 03:00",
+        "milesAway": 16.5
       }
     ],
     "roadCounts": {
       "incidents": 1,
-      "construction": 13
+      "construction": 18
     },
     "headlines": []
   },
