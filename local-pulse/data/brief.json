@@ -1,65 +1,53 @@
 {
-  "generatedAt": "2026-12-04T19:44:50.559821+00:00",
+  "generatedAt": "2026-12-05T19:19:17.002475+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a closure at US 130 southbound : Downed pole (8.3 mi away). It's 62°F, Mostly Cloudy, up to 62°. Rain is likely around 1 AM, so bring an umbrella.",
+  "text": "Good morning, Central New Jersey. No crashes nearby right now, but 4 construction zones could slow you down. It's 67°F, Mostly Sunny, up to 67°.",
   "source": "rules",
-  "fingerprint": "61b0fab125a12c58",
+  "fingerprint": "ab844931ad883313",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Friday, December 4",
+    "date": "Saturday, December 5",
     "special": "",
     "weather": {
-      "now": "62°F, Mostly Cloudy",
-      "low": 51,
-      "high": 62,
-      "maxRainChance": 98,
-      "wettestHour": "1 AM",
+      "now": "67°F, Mostly Sunny",
+      "low": 48,
+      "high": 67,
+      "maxRainChance": 1,
+      "wettestHour": "2 PM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
     "roads": [
       {
-        "what": "closure",
-        "where": "US 130 southbound : Downed pole",
-        "detail": "NJ DOT - TOC South: Downed Pole/Wires on US 130 Southbound South of New Jersey Turnpike - Pennsylvania Ext. (Florence Twp), All lanes closed",
-        "milesAway": 8.3
+        "what": "construction",
+        "where": "US 130 both directions : Emergency maintenance",
+        "detail": "NJ DOT - STMC: Emergency Maintenance on US 130 Both Directions North of New Jersey Turnpike - Pennsylvania Ext. (Florence Twp), 1 right lane of 2 lanes, right shoulder closed southbound; right shoulde",
+        "milesAway": 8.2
       },
       {
         "what": "construction",
-        "where": "I-295 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound near south of Exit 69 - US 206 (Lawrence Twp), Friday December 4, 2026 10:00 AM thru 03:00 PM, left lane closed",
-        "milesAway": 4.8
+        "where": "US 202 northbound",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Sunday December 6, 2026 11:59 PM, left shoulder",
+        "milesAway": 22.9
       },
       {
         "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 57 - US 130 (Bordentown Twp) and South of Exit 40 - NJ 38 (Mount Laurel Twp), Friday December 4, 2026 07:00 AM thru 03:00 PM, left",
-        "milesAway": 5.5
+        "where": "US 202 southbound",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Thursday December 31, 2026 11:59 PM, left shoulder",
+        "milesAway": 23.2
       },
       {
         "what": "construction",
-        "where": "US 1 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on US 1 Northbound between South of Washington Rd (West Windsor Twp) and South of Sandhill Rd/Major Rd (South Brunswick Twp), Friday December 4, 2026 10:00 AM thru 03:00 PM",
-        "milesAway": 9.6
-      },
-      {
-        "what": "construction",
-        "where": "US 1 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 1 Northbound between New Rd (South Brunswick Twp) and Commerce Blvd (North Brunswick Twp), Friday December 4, 2026 10:00 AM thru 03:00 PM, right shoulder",
-        "milesAway": 15.8
-      },
-      {
-        "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 43 - CR 838/Creek Rd (Westampton Twp) and North of Exit 40 - NJ 38 (Mount Laurel Twp), Friday December 4, 2026 08:00 AM thru 03:00",
-        "milesAway": 16.5
+        "where": "NJ 18 northbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound at CR 606/Milltown Rd (East Brunswick Twp) Continuous Friday September 11, 2026 11:00 PM thru Friday May 12, 2028 05:00 AM, ramp",
+        "milesAway": 24.0
       }
     ],
     "roadCounts": {
-      "incidents": 1,
-      "construction": 18
+      "incidents": 0,
+      "construction": 4
     },
     "headlines": []
   },
