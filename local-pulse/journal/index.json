@@ -2,24 +2,51 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 35,
-    "briefsSent": 34,
+    "dayNumber": 36,
+    "briefsSent": 35,
     "writtenByAI": 0,
     "daysWith": {
       "crash or closure": 18,
-      "weather alert": 7,
+      "weather alert": 8,
       "flooding": 7,
-      "rain": 8,
+      "rain": 9,
       "cold or frost": 8,
-      "construction": 34,
+      "construction": 35,
       "quiet day": 0
     },
-    "screenshots": 34,
+    "screenshots": 35,
     "townRequests": 0,
     "areasCovered": 68,
-    "areaMessagesLastRun": 67
+    "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-06",
+      "sentAt": "2026-12-06T19:19:25.437801+00:00",
+      "message": "Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 2 construction zones could slow you down. It's 50°F, Cloudy, up to 58°. Rain is likely around 1 AM, so bring an umbrella.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "weather alert",
+        "construction",
+        "rain"
+      ],
+      "nearbyIncidents": 0,
+      "nearbyConstruction": 2,
+      "weatherAlerts": [
+        "Wind Advisory",
+        "Wind Advisory"
+      ],
+      "weather": {
+        "now": "50°F, Cloudy",
+        "low": 49,
+        "high": 58,
+        "maxRainChance": 99,
+        "wettestHour": "1 AM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-06.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-05",
       "sentAt": "2026-12-05T19:19:17.002475+00:00",

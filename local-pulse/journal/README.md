@@ -1,13 +1,14 @@
 # Local Pulse: 90-Day Log
 
-Started 2026-11-01. Day 35 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
+Started 2026-11-01. Day 36 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 34 | 18 | 7 | 8 | 8 | 0 |
+| 35 | 18 | 8 | 9 | 8 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2026-12-06 | Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 2 construction zones could slow you down. It's 50°F, Cloudy, up to 58°. Rain is likely around 1 AM, so bring an umbrella. | weather alert, construction, rain | [view](screens/2026-12-06.jpg) |
 | 2026-12-05 | Good morning, Central New Jersey. No crashes nearby right now, but 4 construction zones could slow you down. It's 67°F, Mostly Sunny, up to 67°. | construction | [view](screens/2026-12-05.jpg) |
 | 2026-12-04 | Good morning, Central New Jersey. Watch for a closure at US 130 southbound : Downed pole (8.3 mi away). It's 62°F, Mostly Cloudy, up to 62°. Rain is likely around 1 AM, so bring an umbrella. | crash or closure, construction, rain | [view](screens/2026-12-04.jpg) |
 | 2026-12-03 | Good morning, Central New Jersey. Watch for a crash or incident at NJ 70 eastbound : Disabled vehicle (24.8 mi away). It's 36°F, Partly Sunny, up to 57°. Watch for frost or slick spots early. | crash or closure, construction, cold or frost | [view](screens/2026-12-03.jpg) |
