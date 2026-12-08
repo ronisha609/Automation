@@ -2,24 +2,48 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 36,
-    "briefsSent": 35,
+    "dayNumber": 38,
+    "briefsSent": 36,
     "writtenByAI": 0,
     "daysWith": {
-      "crash or closure": 18,
+      "crash or closure": 19,
       "weather alert": 8,
       "flooding": 7,
       "rain": 9,
-      "cold or frost": 8,
-      "construction": 35,
+      "cold or frost": 9,
+      "construction": 36,
       "quiet day": 0
     },
-    "screenshots": 35,
+    "screenshots": 36,
     "townRequests": 0,
     "areasCovered": 68,
     "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-07",
+      "sentAt": "2026-12-08T00:33:36.203693+00:00",
+      "message": "Good morning, Central New Jersey. Watch for a crash or incident at I-295 northbound : Crash with Property Damage (6.4 mi away) and 2 more nearby. It's 45°F, Clear, up to 45°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "crash or closure",
+        "construction",
+        "cold or frost"
+      ],
+      "nearbyIncidents": 3,
+      "nearbyConstruction": 3,
+      "weatherAlerts": [],
+      "weather": {
+        "now": "45°F, Clear",
+        "low": 34,
+        "high": 45,
+        "maxRainChance": 0,
+        "wettestHour": "7 PM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-07.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-06",
       "sentAt": "2026-12-06T19:19:25.437801+00:00",

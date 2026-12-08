@@ -1,38 +1,49 @@
 {
-  "generatedAt": "2026-12-06T19:19:25.437801+00:00",
+  "generatedAt": "2026-12-08T00:33:36.203693+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 2 construction zones could slow you down. It's 50°F, Cloudy, up to 58°. Rain is likely around 1 AM, so bring an umbrella.",
+  "text": "Good morning, Central New Jersey. Watch for a crash or incident at I-295 northbound : Crash with Property Damage (6.4 mi away) and 2 more nearby. It's 45°F, Clear, up to 45°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "3f3737dea998fe5b",
+  "fingerprint": "35b9f0a79d21f303",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Sunday, December 6",
+    "date": "Tuesday, December 8",
     "special": "",
     "weather": {
-      "now": "50°F, Cloudy",
-      "low": 49,
-      "high": 58,
-      "maxRainChance": 99,
-      "wettestHour": "1 AM",
+      "now": "45°F, Clear",
+      "low": 34,
+      "high": 45,
+      "maxRainChance": 0,
+      "wettestHour": "7 PM",
       "hoursCovered": 12
     },
-    "weatherAlerts": [
+    "weatherAlerts": [],
+    "roads": [
       {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 6 at 1:41PM EST until December 7 at 7:00PM EST by NWS Upton NY",
-        "severity": "Moderate",
-        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
+        "what": "crash or incident",
+        "where": "I-295 northbound : Crash with Property Damage",
+        "detail": "NJ DOT - TOC South: Crash on I-295 Northbound Ramp To Exit 56 - US 206 (Bordentown Twp), right shoulder closed",
+        "milesAway": 6.4
       },
       {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 6 at 1:32PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
-        "severity": "Moderate",
-        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution."
-      }
-    ],
-    "roads": [
+        "what": "closure",
+        "where": "US 1 southbound : Downed pole",
+        "detail": "NJ DOT - STMC: Downed Pole on US 1 Southbound North of Scudders Mill Rd (Plainsboro Twp), 3 right lanes of 4 lanes closed",
+        "milesAway": 11.1
+      },
+      {
+        "what": "closure",
+        "where": "NJ 27 both directions : Downed pole",
+        "detail": "NJ DOT - STMC: Downed Pole/Wires on NJ 27 Both Directions At CR 682/Finnegan Ln (Franklin Twp), All lanes closed southbound; 1 left lane of 2 lanes closed northbound",
+        "milesAway": 19.1
+      },
+      {
+        "what": "construction",
+        "where": "US 202 northbound",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday December 7, 2026 12:00 AM thru Saturday December 19, 2026 11:59 PM, left shoulder",
+        "milesAway": 22.9
+      },
       {
         "what": "construction",
         "where": "US 202 southbound",
@@ -47,10 +58,12 @@
       }
     ],
     "roadCounts": {
-      "incidents": 0,
-      "construction": 2
+      "incidents": 3,
+      "construction": 3
     },
-    "headlines": []
+    "headlines": [
+      "Trump Admin Purchase of Delaney Hall Sparks Oversight Concerns"
+    ]
   },
   "ntfyTopic": "local-pulse-nj"
 }
