@@ -4,10 +4,11 @@ Started 2026-11-01. Day 38 of 90. Covering 68 areas, with 0 town requests so far
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 36 | 19 | 8 | 9 | 9 | 0 |
+| 37 | 20 | 8 | 9 | 10 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2026-12-08 | Good morning, Central New Jersey. Watch for a closure at NJ 38 westbound : Vehicle fire (20.5 mi away). It's 45°F, Sunny, up to 45°. Watch for frost or slick spots early. | crash or closure, construction, cold or frost | [view](screens/2026-12-08.jpg) |
 | 2026-12-07 | Good morning, Central New Jersey. Watch for a crash or incident at I-295 northbound : Crash with Property Damage (6.4 mi away) and 2 more nearby. It's 45°F, Clear, up to 45°. Watch for frost or slick spots early. | crash or closure, construction, cold or frost | [view](screens/2026-12-07.jpg) |
 | 2026-12-06 | Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 2 construction zones could slow you down. It's 50°F, Cloudy, up to 58°. Rain is likely around 1 AM, so bring an umbrella. | weather alert, construction, rain | [view](screens/2026-12-06.jpg) |
 | 2026-12-05 | Good morning, Central New Jersey. No crashes nearby right now, but 4 construction zones could slow you down. It's 67°F, Mostly Sunny, up to 67°. | construction | [view](screens/2026-12-05.jpg) |

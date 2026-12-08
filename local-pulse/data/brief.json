@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T00:33:36.203693+00:00",
+  "generatedAt": "2026-12-08T22:26:21.440277+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a crash or incident at I-295 northbound : Crash with Property Damage (6.4 mi away) and 2 more nearby. It's 45°F, Clear, up to 45°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. Watch for a closure at NJ 38 westbound : Vehicle fire (20.5 mi away). It's 45°F, Sunny, up to 45°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "35b9f0a79d21f303",
+  "fingerprint": "5150939d0bd188db",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
@@ -11,32 +11,20 @@
     "date": "Tuesday, December 8",
     "special": "",
     "weather": {
-      "now": "45°F, Clear",
-      "low": 34,
+      "now": "45°F, Sunny",
+      "low": 32,
       "high": 45,
       "maxRainChance": 0,
-      "wettestHour": "7 PM",
+      "wettestHour": "5 PM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
     "roads": [
       {
-        "what": "crash or incident",
-        "where": "I-295 northbound : Crash with Property Damage",
-        "detail": "NJ DOT - TOC South: Crash on I-295 Northbound Ramp To Exit 56 - US 206 (Bordentown Twp), right shoulder closed",
-        "milesAway": 6.4
-      },
-      {
         "what": "closure",
-        "where": "US 1 southbound : Downed pole",
-        "detail": "NJ DOT - STMC: Downed Pole on US 1 Southbound North of Scudders Mill Rd (Plainsboro Twp), 3 right lanes of 4 lanes closed",
-        "milesAway": 11.1
-      },
-      {
-        "what": "closure",
-        "where": "NJ 27 both directions : Downed pole",
-        "detail": "NJ DOT - STMC: Downed Pole/Wires on NJ 27 Both Directions At CR 682/Finnegan Ln (Franklin Twp), All lanes closed southbound; 1 left lane of 2 lanes closed northbound",
-        "milesAway": 19.1
+        "where": "NJ 38 westbound : Vehicle fire",
+        "detail": "NJ DOT - TOC South: Vehicle Fire on NJ 38 Westbound West of CR 603/Mt. Laurel Rd (Moorestown Twp), 1 right lane of 2 lanes, right shoulder closed",
+        "milesAway": 20.5
       },
       {
         "what": "construction",
@@ -58,12 +46,10 @@
       }
     ],
     "roadCounts": {
-      "incidents": 3,
+      "incidents": 1,
       "construction": 3
     },
-    "headlines": [
-      "Trump Admin Purchase of Delaney Hall Sparks Oversight Concerns"
-    ]
+    "headlines": []
   },
   "ntfyTopic": "local-pulse-nj"
 }
