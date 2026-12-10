@@ -1,53 +1,65 @@
 {
-  "generatedAt": "2026-12-08T22:26:21.440277+00:00",
+  "generatedAt": "2026-12-10T01:32:31.836247+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a closure at NJ 38 westbound : Vehicle fire (20.5 mi away). It's 45°F, Sunny, up to 45°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. No crashes nearby right now, but 11 construction zones could slow you down. It's 38°F, Partly Cloudy, up to 39°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "5150939d0bd188db",
+  "fingerprint": "79348622221eb918",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Tuesday, December 8",
+    "date": "Thursday, December 10",
     "special": "",
     "weather": {
-      "now": "45°F, Sunny",
-      "low": 32,
-      "high": 45,
-      "maxRainChance": 0,
-      "wettestHour": "5 PM",
+      "now": "38°F, Partly Cloudy",
+      "low": 33,
+      "high": 39,
+      "maxRainChance": 2,
+      "wettestHour": "7 AM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
     "roads": [
       {
-        "what": "closure",
-        "where": "NJ 38 westbound : Vehicle fire",
-        "detail": "NJ DOT - TOC South: Vehicle Fire on NJ 38 Westbound West of CR 603/Mt. Laurel Rd (Moorestown Twp), 1 right lane of 2 lanes, right shoulder closed",
-        "milesAway": 20.5
+        "what": "construction",
+        "where": "US 206 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on US 206 near CR 604/Elm Rd (Princeton Twp), Wednesday December 9, 2026 08:00 PM thru Thursday December 10, 2026 06:00 AM, right shoulder",
+        "milesAway": 9.5
+      },
+      {
+        "what": "construction",
+        "where": "New Jersey Turnpike southbound : Roadwork",
+        "detail": "NJ Turnpike Auth.: Roadwork on New Jersey Turnpike outer roadway Southbound between South of Interchange 8A - NJ 32 (Cranbury Twp) and South of Interchange 8 - NJ 33 (East Windsor Twp) 1 left lane clo",
+        "milesAway": 15.3
+      },
+      {
+        "what": "construction",
+        "where": "New Jersey Turnpike southbound : Roadwork",
+        "detail": "NJ Turnpike Auth.: Roadwork, roadwork on New Jersey Turnpike outer roadway southbound South of Interchange 8A - NJ 32 (Cranbury Twp) to South of Interchange 8 - NJ 33 (East Windsor Twp) 2 Left Lanes c",
+        "milesAway": 15.3
+      },
+      {
+        "what": "construction",
+        "where": "NJ 29 northbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 29 Northbound between South of Brookville Hollow Rd (Delaware Twp) and North of CR 519/Kingwood-Stockton Rd (Delaware Twp), Wednesday December 9, 2026 08:00 PM thru Thursd",
+        "milesAway": 16.9
       },
       {
         "what": "construction",
         "where": "US 202 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday December 7, 2026 12:00 AM thru Saturday December 19, 2026 11:59 PM, left shoulder",
-        "milesAway": 22.9
+        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Hampton Corner Rd (Raritan Twp), Wednesday December 9, 2026 08:00 PM thru Thursday December 10, 2026 06:00 AM, right lane closed",
+        "milesAway": 19.4
       },
       {
         "what": "construction",
         "where": "US 202 southbound",
-        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Thursday December 31, 2026 11:59 PM, left shoulder",
-        "milesAway": 23.2
-      },
-      {
-        "what": "construction",
-        "where": "NJ 18 northbound",
-        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound at CR 606/Milltown Rd (East Brunswick Twp) Continuous Friday September 11, 2026 11:00 PM thru Friday May 12, 2028 05:00 AM, ramp",
-        "milesAway": 24.0
+        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Hampton Corner Rd (Raritan Twp), Wednesday December 9, 2026 08:00 PM thru Thursday December 10, 2026 06:00 AM, right lane closed",
+        "milesAway": 19.5
       }
     ],
     "roadCounts": {
-      "incidents": 1,
-      "construction": 3
+      "incidents": 0,
+      "construction": 11
     },
     "headlines": []
   },
