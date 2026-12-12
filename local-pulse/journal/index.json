@@ -2,24 +2,47 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 41,
-    "briefsSent": 39,
+    "dayNumber": 42,
+    "briefsSent": 40,
     "writtenByAI": 0,
     "daysWith": {
       "crash or closure": 20,
       "weather alert": 8,
       "flooding": 7,
       "rain": 9,
-      "cold or frost": 11,
-      "construction": 39,
+      "cold or frost": 12,
+      "construction": 40,
       "quiet day": 0
     },
-    "screenshots": 39,
+    "screenshots": 40,
     "townRequests": 0,
     "areasCovered": 68,
     "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-11",
+      "sentAt": "2026-12-12T04:15:52.273282+00:00",
+      "message": "Good morning, Central New Jersey. No crashes nearby right now, but 14 construction zones could slow you down. It's 39°F, Mostly Clear, up to 42°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "construction",
+        "cold or frost"
+      ],
+      "nearbyIncidents": 0,
+      "nearbyConstruction": 14,
+      "weatherAlerts": [],
+      "weather": {
+        "now": "39°F, Mostly Clear",
+        "low": 31,
+        "high": 42,
+        "maxRainChance": 1,
+        "wettestHour": "11 PM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-11.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-10",
       "sentAt": "2026-12-11T04:27:25.725281+00:00",

@@ -1,13 +1,14 @@
 # Local Pulse: 90-Day Log
 
-Started 2026-11-01. Day 41 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
+Started 2026-11-01. Day 42 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 39 | 20 | 8 | 9 | 11 | 0 |
+| 40 | 20 | 8 | 9 | 12 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2026-12-11 | Good morning, Central New Jersey. No crashes nearby right now, but 14 construction zones could slow you down. It's 39°F, Mostly Clear, up to 42°. Watch for frost or slick spots early. | construction, cold or frost | [view](screens/2026-12-11.jpg) |
 | 2026-12-10 | Good morning, Central New Jersey. No crashes nearby right now, but 17 construction zones could slow you down. It's 43°F, Scattered Rain Showers, up to 44°. | construction | [view](screens/2026-12-10.jpg) |
 | 2026-12-09 | Good morning, Central New Jersey. No crashes nearby right now, but 11 construction zones could slow you down. It's 38°F, Partly Cloudy, up to 39°. Watch for frost or slick spots early. | construction, cold or frost | [view](screens/2026-12-09.jpg) |
 | 2026-12-08 | Good morning, Central New Jersey. Watch for a closure at NJ 38 westbound : Vehicle fire (20.5 mi away). It's 45°F, Sunny, up to 45°. Watch for frost or slick spots early. | crash or closure, construction, cold or frost | [view](screens/2026-12-08.jpg) |
