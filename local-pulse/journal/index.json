@@ -2,24 +2,48 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 42,
-    "briefsSent": 40,
+    "dayNumber": 43,
+    "briefsSent": 41,
     "writtenByAI": 0,
     "daysWith": {
-      "crash or closure": 20,
+      "crash or closure": 21,
       "weather alert": 8,
       "flooding": 7,
       "rain": 9,
-      "cold or frost": 12,
-      "construction": 40,
+      "cold or frost": 13,
+      "construction": 41,
       "quiet day": 0
     },
-    "screenshots": 40,
+    "screenshots": 41,
     "townRequests": 0,
     "areasCovered": 68,
-    "areaMessagesLastRun": 68
+    "areaMessagesLastRun": 67
   },
   "entries": [
+    {
+      "date": "2026-12-12",
+      "sentAt": "2026-12-13T02:58:37.575802+00:00",
+      "message": "Good morning, Central New Jersey. Watch for a closure at US 206 both directions : Utility Pole Down (22.7 mi away). It's 35°F, Partly Cloudy, up to 35°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "crash or closure",
+        "construction",
+        "cold or frost"
+      ],
+      "nearbyIncidents": 1,
+      "nearbyConstruction": 5,
+      "weatherAlerts": [],
+      "weather": {
+        "now": "35°F, Partly Cloudy",
+        "low": 29,
+        "high": 35,
+        "maxRainChance": 2,
+        "wettestHour": "7 AM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-12.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-11",
       "sentAt": "2026-12-12T04:15:52.273282+00:00",
