@@ -1,36 +1,37 @@
 {
-  "generatedAt": "2026-12-13T02:58:37.575802+00:00",
+  "generatedAt": "2026-12-14T02:30:52.995190+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a closure at US 206 both directions : Utility Pole Down (22.7 mi away). It's 35°F, Partly Cloudy, up to 35°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 4 construction zones could slow you down. It's 44°F, Mostly Cloudy, up to 50°.",
   "source": "rules",
-  "fingerprint": "544f845b0fd46754",
+  "fingerprint": "66b5eb573cdbf581",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Sunday, December 13",
+    "date": "Monday, December 14",
     "special": "",
     "weather": {
-      "now": "35°F, Partly Cloudy",
-      "low": 29,
-      "high": 35,
-      "maxRainChance": 2,
-      "wettestHour": "7 AM",
+      "now": "44°F, Mostly Cloudy",
+      "low": 44,
+      "high": 50,
+      "maxRainChance": 23,
+      "wettestHour": "8 AM",
       "hoursCovered": 12
     },
-    "weatherAlerts": [],
+    "weatherAlerts": [
+      {
+        "event": "Wind Advisory",
+        "headline": "Wind Advisory issued December 13 at 3:39PM EST until December 15 at 12:00AM EST by NWS Mount Holly NJ",
+        "severity": "Moderate",
+        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
+      }
+    ],
     "roads": [
       {
-        "what": "closure",
-        "where": "US 206 both directions : Utility Pole Down",
-        "detail": "NJ DOT - STMC: Utility Pole Down on US 206 Both Directions South of Brooks Blvd (Hillsborough Twp), All lanes closed northbound; All lanes closed southbound",
-        "milesAway": 22.7
-      },
-      {
-        "what": "construction",
-        "where": "US 130 southbound : Electrical Repairs",
-        "detail": "NJ DOT - STMC: Electrical Repairs on US 130 Southbound South of NJ 413/Keim Blvd (Burlington Twp), 1 right lane of 3 lanes closed",
-        "milesAway": 12.0
+        "what": "road event",
+        "where": "New Jersey Turnpike northbound : EMS activity",
+        "detail": "NJ Turnpike Auth.: EMS activity and Police department activity on New Jersey Turnpike northbound Joyce Kilmer Service Area (East Brunswick Twp) all lanes open",
+        "milesAway": 21.0
       },
       {
         "what": "construction",
@@ -46,20 +47,20 @@
       },
       {
         "what": "construction",
-        "where": "NJ 18 northbound",
-        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound at CR 606/Milltown Rd (East Brunswick Twp) Continuous Friday September 11, 2026 11:00 PM thru Friday May 12, 2028 05:00 AM, ramp",
+        "where": "NJ 18 southbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 18 Southbound near CR 615/Main St (East Brunswick Twp), Sunday December 13, 2026 09:00 PM thru Monday December 14, 2026 05:00 AM, right shoulder, moving operation",
         "milesAway": 24.0
       },
       {
         "what": "construction",
-        "where": "NJ 70 eastbound",
-        "detail": "NJDOT - TOC South: Roadwork on NJ 70 Eastbound between West of I-295 (Cherry Hill Twp) and CR 673/Springdale Rd (Cherry Hill Twp), Saturday December 12, 2026 08:00 PM thru Sunday December 13, 2026 06:",
-        "milesAway": 24.9
+        "where": "NJ 18 northbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound at CR 606/Milltown Rd (East Brunswick Twp) Continuous Friday September 11, 2026 11:00 PM thru Friday May 12, 2028 05:00 AM, ramp",
+        "milesAway": 24.0
       }
     ],
     "roadCounts": {
-      "incidents": 1,
-      "construction": 5
+      "incidents": 0,
+      "construction": 4
     },
     "headlines": []
   },

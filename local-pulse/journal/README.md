@@ -1,13 +1,14 @@
 # Local Pulse: 90-Day Log
 
-Started 2026-11-01. Day 43 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
+Started 2026-11-01. Day 44 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 41 | 21 | 8 | 9 | 13 | 0 |
+| 42 | 21 | 9 | 9 | 13 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2026-12-13 | Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 4 construction zones could slow you down. It's 44°F, Mostly Cloudy, up to 50°. | weather alert, construction | [view](screens/2026-12-13.jpg) |
 | 2026-12-12 | Good morning, Central New Jersey. Watch for a closure at US 206 both directions : Utility Pole Down (22.7 mi away). It's 35°F, Partly Cloudy, up to 35°. Watch for frost or slick spots early. | crash or closure, construction, cold or frost | [view](screens/2026-12-12.jpg) |
 | 2026-12-11 | Good morning, Central New Jersey. No crashes nearby right now, but 14 construction zones could slow you down. It's 39°F, Mostly Clear, up to 42°. Watch for frost or slick spots early. | construction, cold or frost | [view](screens/2026-12-11.jpg) |
 | 2026-12-10 | Good morning, Central New Jersey. No crashes nearby right now, but 17 construction zones could slow you down. It's 43°F, Scattered Rain Showers, up to 44°. | construction | [view](screens/2026-12-10.jpg) |

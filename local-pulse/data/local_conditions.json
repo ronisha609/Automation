@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:44:31.936928+00:00",
+  "generatedAt": "2026-12-14T02:30:33.490024+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,16 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-12-13T20:00:00-05:00",
-        "temperature": 46,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "startTime": "2026-12-13T21:00:00-05:00",
         "temperature": 44,
@@ -127,6 +117,16 @@
         "shortForecast": "Mostly Cloudy",
         "probabilityOfPrecipitation": 14,
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2026-12-14T08:00:00-05:00",
+        "temperature": 50,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "E",
+        "shortForecast": "Slight Chance Light Rain",
+        "probabilityOfPrecipitation": 23,
+        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
       }
     ]
   },
@@ -174,30 +174,21 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "NY 9G northbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on NY 9G northbound at Middle Road (Greenport) right shoulder of 1 lane blocked CAD #100606080",
-      "published": "Sun, 13 Dec 2026 20:38:26 -0500",
+      "title": "US 9 northbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on US 9 northbound at CR 93; Myers Corners Road (Wappinger) right shoulder of 2 lanes blocked CAD#100612080",
+      "published": "Sun, 13 Dec 2026 21:25:39 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.2307,
-      "longitude": -73.8158
+      "latitude": 41.5888,
+      "longitude": -73.9076
     },
     {
       "type": "incident",
-      "title": "I-90 - NYS Thruway eastbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at After Exit 46 (I-90) - Rochester - Corning (I-390) starting 8:34 PM, 12/13/2026 [CARS CAD-263470233]",
-      "published": "Sun, 13 Dec 2026 20:34:52 -0500",
+      "title": "New Jersey Turnpike northbound : EMS activity",
+      "description": "NJ Turnpike Auth.: EMS activity and Police department activity on New Jersey Turnpike northbound Joyce Kilmer Service Area (East Brunswick Twp) all lanes open",
+      "published": "Sun, 13 Dec 2026 20:54:17 -0500",
       "link": "https://511nj.org/",
-      "latitude": 43.040918,
-      "longitude": -77.798777
-    },
-    {
-      "type": "incident",
-      "title": "I-678Whitestone Expressway southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 11: Disabled vehicle on I-678Whitestone Expressway southbound approaching I-678/ Van Wyck Expressway (New York) 1 Right lane of 4 lanes blocked",
-      "published": "Sun, 13 Dec 2026 20:26:49 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7677909538126,
-      "longitude": -73.8380692051562
+      "latitude": 40.41875,
+      "longitude": -74.44376
     },
     {
       "type": "incident",
@@ -261,6 +252,132 @@
       "link": "https://511nj.org/",
       "latitude": 40.8567846997699,
       "longitude": -73.9734259635123
+    },
+    {
+      "type": "construction",
+      "title": "I-287 - Cross Westchester Expwy westbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,right lane closed on I-287 - Cross Westchester Expwy westbound from Before Exit 4 (I-287) - Knollwood Rd (Rte 100A) to After Exit 3 (I-287) - Sprain Brook Parkway until 6:30 AM, 12/14/2026 [CARS CAD-263470252]",
+      "published": "Sun, 13 Dec 2026 21:22:10 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.047113,
+      "longitude": -73.80332
+    },
+    {
+      "type": "construction",
+      "title": "I-91 southbound : Roadwork",
+      "description": "ConnDOT: Road Work on I-91 Southbound between Exits 25S and 24 (2.2 miles) in effect today until Monday, December 14 at 6:00 am. The right lane is closed. Reported Sunday, December 13 at 9:16 pm.",
+      "published": "Sun, 13 Dec 2026 21:17:37 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.710298,
+      "longitude": -72.646231
+    },
+    {
+      "type": "construction",
+      "title": "I-287 - Cross Westchester Expwy westbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations on I-287 - Cross Westchester Expwy westbound at Before Exit 3 (I-287) - Sprain Brook Parkway until 6:30 AM, 12/14/2026 [CARS CAD-263470253]",
+      "published": "Sun, 13 Dec 2026 21:18:13 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.055167,
+      "longitude": -73.810198
+    },
+    {
+      "type": "construction",
+      "title": "I-95 northbound : Roadwork",
+      "description": "ConnDOT: Road Work on I-95 Northbound between Exits 43 and 44 (1.1 miles) in effect today until Monday, December 14 at 6:00 am. The left lane is closed. Reported Sunday, December 13 at 9:07 pm.",
+      "published": "Sun, 13 Dec 2026 21:08:38 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.280414,
+      "longitude": -72.958479
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway both directions : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway both directions between Sprain Brook State Pkwy Merge (Mount Pleasant) and Exit 4 - NY 117 (Mount Pleasant) various lane until 5:00 A.M. D265686/NIGHT/32826009 - This work is weather permitting, Plan travel accordingly; delays may exist",
+      "published": "Sun, 13 Dec 2026 21:00:48 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.1028682480902,
+      "longitude": -73.7963221486206
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway northbound ramp to Exit 3 - Saw Mill River Parkway (Mount Pleasant) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32871009 - This work is weather permitting. Plan travel accordingly; delays may exist",
+      "published": "Sun, 13 Dec 2026 21:00:56 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.1081720769456,
+      "longitude": -73.7996360055519
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway northbound ramp from Bronx River Parkway (North Castle) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32830809 - RAMP CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Sun, 13 Dec 2026 21:00:52 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0699200264544,
+      "longitude": -73.7694218542129
+    },
+    {
+      "type": "construction",
+      "title": "Sprain Brook State Pkwy northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Sprain Brook State Pkwy northbound ramps to/from Grasslands Road - NY 100C (Greenburgh) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32826609 - RAMPS CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Sun, 13 Dec 2026 21:00:49 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.071699988575,
+      "longitude": -73.8022640483538
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway northbound ramp to Exit 2 - NY 141 (Mount Pleasant) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32732509 - This work is weather permitting. Plan travel accordingly; delays may exist",
+      "published": "Sun, 13 Dec 2026 21:00:46 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.1054864635345,
+      "longitude": -73.7970965526843
+    },
+    {
+      "type": "construction",
+      "title": "Sprain Brook State Pkwy both directions : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Sprain Brook State Pkwy both directions between Exit - I-287 (Greenburgh) and Taconic State Parkway (Mount Pleasant) various lane closures until 5:00 A.M. D265686/NIGHT/32803809 - This work is weather permitting. Plan travel accordingly; delays may exist",
+      "published": "Sun, 13 Dec 2026 21:00:57 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0669821239547,
+      "longitude": -73.805663744872
+    },
+    {
+      "type": "construction",
+      "title": "Sprain Brook State Pkwy northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Sprain Brook State Pkwy northbound ramp from Bradhurst Avenue - NY 100 (Mount Pleasant) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32752809 - RAMP CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Sun, 13 Dec 2026 21:00:54 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0939309633095,
+      "longitude": -73.8029002695071
+    },
+    {
+      "type": "construction",
+      "title": "Sprain Brook State Pkwy northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Sprain Brook State Pkwy northbound ramps to/from W/B I-287 (Greenburgh) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32803909 - RAMPS CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Sun, 13 Dec 2026 21:00:51 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0512010246158,
+      "longitude": -73.8095335067932
+    },
+    {
+      "type": "construction",
+      "title": "NJ 18 southbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on NJ 18 Southbound near CR 615/Main St (East Brunswick Twp), Sunday December 13, 2026 09:00 PM thru Monday December 14, 2026 05:00 AM, right shoulder, moving operation",
+      "published": "Sun, 13 Dec 2026 21:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.4139709472656,
+      "longitude": -74.3679885864258
+    },
+    {
+      "type": "construction",
+      "title": "NJ 27 northbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on NJ 27 Northbound between South of Talmadge Rd (Edison Twp) and South of Vineyard Rd (Edison Twp), Sunday December 13, 2026 09:00 PM thru Monday December 14, 2026 05:00 AM, right lane closed, moving operation",
+      "published": "Sun, 13 Dec 2026 21:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.5204238891602,
+      "longitude": -74.3951721191406
     },
     {
       "type": "construction",
@@ -468,15 +585,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.760653,
       "longitude": -72.699091
-    },
-    {
-      "type": "construction",
-      "title": "TOWN LINE RD both directions : Construction",
-      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , construction on TOWN LINE RD both directions between BROOKSIDE DR (Southington) and RED STONE HL at CHIMNEY CREST LN (Bristol) All lanes of 1 lane open until 9:00 PM There may be lane and shoulder closures on Town Line Road and Red Stone Hill Road",
-      "published": "Sun, 13 Dec 2026 06:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.6497127490642,
-      "longitude": -72.8818944527624
     },
     {
       "type": "construction",
@@ -1481,8 +1589,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 10 records",
-    "construction": "available: 135 records",
+    "incidents": "available: 9 records",
+    "construction": "available: 148 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }

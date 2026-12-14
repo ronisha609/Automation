@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "sentAt": "2026-12-14T02:30:52.995190+00:00",
+  "message": "Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 4 construction zones could slow you down. It's 44°F, Mostly Cloudy, up to 50°.",
+  "writtenBy": "built-in rules",
+  "flags": [
+    "weather alert",
+    "construction"
+  ],
+  "nearbyIncidents": 0,
+  "nearbyConstruction": 4,
+  "weatherAlerts": [
+    "Wind Advisory"
+  ],
+  "weather": {
+    "now": "44°F, Mostly Cloudy",
+    "low": 44,
+    "high": 50,
+    "maxRainChance": 23,
+    "wettestHour": "8 AM",
+    "hoursCovered": 12
+  },
+  "screenshot": "screens/2026-12-13.jpg"
+}
