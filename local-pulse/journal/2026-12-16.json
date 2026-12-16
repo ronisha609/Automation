@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "sentAt": "2026-12-16T05:03:22.966429+00:00",
+  "message": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 21 construction zones could slow you down. It's 53°F, Light Rain Likely, up to 53°. Rain is likely around 12 AM, so bring an umbrella.",
+  "writtenBy": "built-in rules",
+  "flags": [
+    "weather alert",
+    "flooding",
+    "construction",
+    "rain"
+  ],
+  "nearbyIncidents": 0,
+  "nearbyConstruction": 21,
+  "weatherAlerts": [
+    "Flood Warning"
+  ],
+  "weather": {
+    "now": "53°F, Light Rain Likely",
+    "low": 39,
+    "high": 53,
+    "maxRainChance": 55,
+    "wettestHour": "12 AM",
+    "hoursCovered": 12
+  },
+  "screenshot": "screens/2026-12-16.jpg"
+}

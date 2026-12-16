@@ -1,72 +1,74 @@
 {
-  "generatedAt": "2026-12-15T08:42:48.048349+00:00",
+  "generatedAt": "2026-12-16T05:03:22.966429+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a crash or incident at US 130 northbound : Crash investigation (8.6 mi away). It's 63°F, Patchy Fog, up to 66°. Rain is likely around 10 AM, so bring an umbrella.",
+  "text": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 21 construction zones could slow you down. It's 53°F, Light Rain Likely, up to 53°. Rain is likely around 12 AM, so bring an umbrella.",
   "source": "rules",
-  "fingerprint": "5e0dcd9bd1ee4318",
+  "fingerprint": "a713745789efbef3",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Tuesday, December 15",
+    "date": "Wednesday, December 16",
     "special": "",
     "weather": {
-      "now": "63°F, Patchy Fog",
-      "low": 61,
-      "high": 66,
-      "maxRainChance": 80,
-      "wettestHour": "10 AM",
+      "now": "53°F, Light Rain Likely",
+      "low": 39,
+      "high": 53,
+      "maxRainChance": 55,
+      "wettestHour": "12 AM",
       "hoursCovered": 12
     },
-    "weatherAlerts": [],
+    "weatherAlerts": [
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 15 at 10:57PM EST until December 16 at 1:30AM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding."
+      }
+    ],
     "roads": [
       {
-        "what": "crash or incident",
-        "where": "US 130 northbound : Crash investigation",
-        "detail": "NJ DOT - STMC: Crash on US 130 Northbound South of New Jersey Turnpike - Pennsylvania Ext. (Florence Twp), All lanes closed",
-        "milesAway": 8.6
-      },
-      {
         "what": "construction",
         "where": "NJ 29 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on NJ 29 Southbound between North of Warren St (Trenton) and South Warren St (Trenton), Monday December 14, 2026 08:00 PM thru Tuesday December 15, 2026 05:00 AM, at least ",
-        "milesAway": 1.6
-      },
-      {
-        "what": "construction",
-        "where": "NJ 29 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on NJ 29 Southbound between North of CR 653/Calhoun St (Trenton) and South Warren St (Trenton), Monday December 14, 2026 08:00 PM thru Tuesday December 15, 2026 05:00 AM, a",
+        "detail": "NJDOT - TOC South: Roadwork on NJ 29 Southbound between North of CR 653/Calhoun St (Trenton) and South Warren St (Trenton), Tuesday December 15, 2026 08:00 PM thru Wednesday December 16, 2026 05:00 AM",
         "milesAway": 1.8
       },
       {
         "what": "construction",
         "where": "I-195 eastbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-195 Eastbound between I-295 (Hamilton Twp) and West of Exit 16 - CR 537/Great Adventure (Millstone Twp), Monday December 14, 2026 08:00 PM thru Tuesday December 15, 20",
+        "detail": "NJDOT - TOC South: Roadwork on I-195 Eastbound between I-295 (Hamilton Twp) and West of Exit 16 - CR 537/Great Adventure (Millstone Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday December 16,",
         "milesAway": 2.5
       },
       {
         "what": "construction",
         "where": "I-195 eastbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-195 Eastbound between I-295 (Hamilton Twp) and West of Exit 16 - CR 537/Great Adventure (Millstone Twp), Monday December 14, 2026 08:00 PM thru Tuesday December 15, 20",
+        "detail": "NJDOT - TOC South: Roadwork on I-195 Eastbound between I-295 (Hamilton Twp) and West of Exit 16 - CR 537/Great Adventure (Millstone Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday December 16,",
         "milesAway": 2.5
       },
       {
         "what": "construction",
-        "where": "US 130 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on US 130 Northbound between North of I-295 (Bordentown Twp) and North of US 206 (Bordentown Twp), Monday December 14, 2026 08:00 PM thru Tuesday December 15, 2026 06:00 AM",
-        "milesAway": 5.7
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound near south of Exit 71 - Federal City Rd (Lawrence Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday December 16, 2026 06:00 AM, right lane closed",
+        "milesAway": 4.8
+      },
+      {
+        "what": "construction",
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between South of Exit 67 - US 1 (Lawrence Twp) and North of Exit 60 - I-195/NJ 129 (Hamilton Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday Dec",
+        "milesAway": 5.2
+      },
+      {
+        "what": "construction",
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between South of Exit 67 - US 1 (Lawrence Twp) and North of Exit 60 - I-195/NJ 129 (Hamilton Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday Dec",
+        "milesAway": 5.2
       }
     ],
     "roadCounts": {
-      "incidents": 1,
-      "construction": 17
+      "incidents": 0,
+      "construction": 21
     },
-    "headlines": [
-      "The Best Scenic Short Hike in Every State - Is Your Favorite on the List ? ",
-      "Super El Nino - Powered Storm To Affect Millions",
-      "Super El Nino - Powered Storm To Affect Millions",
-      "Atlantic Coast United Radio Association Opens Weekly Net to all Amateur Radio Operators Around the World"
-    ]
+    "headlines": []
   },
   "ntfyTopic": "local-pulse-nj"
 }

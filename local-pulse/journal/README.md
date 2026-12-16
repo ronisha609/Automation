@@ -1,13 +1,14 @@
 # Local Pulse: 90-Day Log
 
-Started 2026-11-01. Day 45 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
+Started 2026-11-01. Day 46 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 43 | 22 | 9 | 10 | 13 | 0 |
+| 44 | 22 | 10 | 11 | 13 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2026-12-16 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 21 construction zones could slow you down. It's 53°F, Light Rain Likely, up to 53°. Rain is likely around 12 AM, so bring an umbrella. | weather alert, flooding, construction, rain | [view](screens/2026-12-16.jpg) |
 | 2026-12-15 | Good morning, Central New Jersey. Watch for a crash or incident at US 130 northbound : Crash investigation (8.6 mi away). It's 63°F, Patchy Fog, up to 66°. Rain is likely around 10 AM, so bring an umbrella. | crash or closure, construction, rain | [view](screens/2026-12-15.jpg) |
 | 2026-12-13 | Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 4 construction zones could slow you down. It's 44°F, Mostly Cloudy, up to 50°. | weather alert, construction | [view](screens/2026-12-13.jpg) |
 | 2026-12-12 | Good morning, Central New Jersey. Watch for a closure at US 206 both directions : Utility Pole Down (22.7 mi away). It's 35°F, Partly Cloudy, up to 35°. Watch for frost or slick spots early. | crash or closure, construction, cold or frost | [view](screens/2026-12-12.jpg) |
