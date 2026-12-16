@@ -1,211 +1,222 @@
 {
- "generatedAt": "2026-12-16T05:11:45.249935+00:00",
+ "generatedAt": "2026-12-16T20:35:21.489163+00:00",
  "areaCount": 68,
- "sent": 67,
+ "sent": 66,
  "failed": 0,
  "briefs": {
   "nj-atlantic": {
    "label": "Atlantic County, NJ",
    "topic": "local-pulse-nj-atlantic",
-   "text": "Good morning, Atlantic County, NJ. Watch for a crash or incident at Garden State Parkway southbound (10.3 mi away). It's 54°F, Chance Light Rain, up to 54°.",
+   "text": "Good morning, Atlantic County, NJ. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 2 construction zones could slow you down. It's 43°F, Mostly Cloudy, up to 43°. Watch for frost or slick spots early.",
    "flags": [
-    "crash or closure",
-    "construction"
+    "weather alert",
+    "construction",
+    "cold or frost"
    ]
   },
   "nj-bergen": {
    "label": "Bergen County, NJ",
    "topic": "local-pulse-nj-bergen",
-   "text": "Good morning, Bergen County, NJ. Watch for a crash or incident at Cross County Parkway westbound : Crash with Injuries (11.6 mi away) and 4 more nearby. It's 57°F, Rain Showers, up to 57°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Bergen County, NJ. Watch for a closure at Port Street both directions : Truck restrictions (13.7 mi away). It's 39°F, Partly Sunny, up to 39°. Watch for frost or slick spots early.",
    "flags": [
     "crash or closure",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-burlington": {
    "label": "Burlington County, NJ",
    "topic": "local-pulse-nj-burlington",
-   "text": "Good morning, Burlington County, NJ. No crashes nearby right now, but 7 construction zones could slow you down. It's 53°F, Chance Light Rain, up to 53°.",
+   "text": "Good morning, Burlington County, NJ. No crashes nearby right now, but 1 construction zone could slow you down. It's 43°F, Mostly Cloudy, up to 43°. Watch for frost or slick spots early.",
    "flags": [
-    "construction"
+    "construction",
+    "cold or frost"
    ]
   },
   "nj-camden": {
    "label": "Camden County, NJ",
    "topic": "local-pulse-nj-camden",
-   "text": "Good morning, Camden County, NJ. No crashes nearby right now, but 14 construction zones could slow you down. It's 52°F, Chance Light Rain, up to 52°.",
+   "text": "Good morning, Camden County, NJ. No crashes nearby right now, but 6 construction zones could slow you down. It's 44°F, Partly Sunny, up to 44°. Watch for frost or slick spots early.",
    "flags": [
-    "construction"
+    "construction",
+    "cold or frost"
    ]
   },
   "nj-cape-may": {
    "label": "Cape May County, NJ",
    "topic": "local-pulse-nj-cape-may",
-   "text": "Good morning, Cape May County, NJ. Roads nearby look clear right now. It's 52°F, Chance Light Rain, up to 52°.",
+   "text": "Good morning, Cape May County, NJ. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 2 construction zones could slow you down. It's 45°F, Partly Sunny, up to 45°. Watch for frost or slick spots early.",
    "flags": [
-    "quiet day"
+    "weather alert",
+    "construction",
+    "cold or frost"
    ]
   },
   "nj-cumberland": {
    "label": "Cumberland County, NJ",
    "topic": "local-pulse-nj-cumberland",
-   "text": "Good morning, Cumberland County, NJ. No crashes nearby right now, but 1 construction zone could slow you down. It's 50°F, Chance Light Rain, up to 50°.",
+   "text": "Good morning, Cumberland County, NJ. Roads nearby look clear right now. It's 43°F, Slight Chance Rain And Snow Showers, up to 43°. Watch for frost or slick spots early.",
    "flags": [
-    "construction"
+    "cold or frost"
    ]
   },
   "nj-essex": {
    "label": "Essex County, NJ",
    "topic": "local-pulse-nj-essex",
-   "text": "Good morning, Essex County, NJ. Watch for a closure at Port Street both directions : Truck restrictions (2.1 mi away) and 1 more nearby. It's 56°F, Rain Showers, up to 56°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Essex County, NJ. Watch for a closure at Port Street both directions : Truck restrictions (2.1 mi away) and 2 more nearby. It's 38°F, Partly Sunny, up to 39°. Watch for frost or slick spots early.",
    "flags": [
     "crash or closure",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-gloucester": {
    "label": "Gloucester County, NJ",
    "topic": "local-pulse-nj-gloucester",
-   "text": "Good morning, Gloucester County, NJ. No crashes nearby right now, but 15 construction zones could slow you down. It's 52°F, Chance Light Rain, up to 52°.",
+   "text": "Good morning, Gloucester County, NJ. Watch for a closure at NJ 47 northbound : Sewer main break (9.9 mi away). It's 44°F, Partly Sunny, up to 44°. Watch for frost or slick spots early.",
    "flags": [
-    "construction"
+    "crash or closure",
+    "construction",
+    "cold or frost"
    ]
   },
   "nj-hudson": {
    "label": "Hudson County, NJ",
    "topic": "local-pulse-nj-hudson",
-   "text": "Good morning, Hudson County, NJ. Watch for a closure at Port Street both directions : Truck restrictions (4.4 mi away) and 1 more nearby. It's 58°F, Rain Showers, up to 58°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Hudson County, NJ. Watch for a closure at Port Street both directions : Truck restrictions (4.4 mi away) and 2 more nearby. It's 40°F, Mostly Cloudy, up to 41°.",
    "flags": [
     "crash or closure",
-    "construction",
-    "rain"
+    "construction"
    ]
   },
   "nj-hunterdon": {
    "label": "Hunterdon County, NJ",
    "topic": "local-pulse-nj-hunterdon",
-   "text": "Good morning, Hunterdon County, NJ. No crashes nearby right now, but 6 construction zones could slow you down. It's 52°F, Light Rain Likely, up to 52°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Hunterdon County, NJ. Watch for a closure at US 206 southbound : Traffic Signal Down (12.3 mi away). It's 41°F, Chance Rain And Snow Showers, up to 41°. Watch for frost or slick spots early.",
    "flags": [
+    "crash or closure",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-mercer": {
    "label": "Mercer County, NJ",
    "topic": "local-pulse-nj-mercer",
-   "text": "Good morning, Mercer County, NJ. No crashes nearby right now, but 7 construction zones could slow you down. It's 53°F, Light Rain Likely, up to 53°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Mercer County, NJ. No crashes nearby right now, but 3 construction zones could slow you down. It's 43°F, Slight Chance Rain And Snow Showers, up to 43°. Watch for frost or slick spots early.",
    "flags": [
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-middlesex": {
    "label": "Middlesex County, NJ",
    "topic": "local-pulse-nj-middlesex",
-   "text": "Good morning, Middlesex County, NJ. No crashes nearby right now, but 12 construction zones could slow you down. It's 55°F, Light Rain Likely, up to 55°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Middlesex County, NJ. Watch for a closure at US 206 southbound : Traffic Signal Down (9.6 mi away). It's 43°F, Slight Chance Rain And Snow Showers, up to 43°. Watch for frost or slick spots early.",
    "flags": [
+    "crash or closure",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-monmouth": {
    "label": "Monmouth County, NJ",
    "topic": "local-pulse-nj-monmouth",
-   "text": "Good morning, Monmouth County, NJ. No crashes nearby right now, but 8 construction zones could slow you down. It's 55°F, Light Rain Likely, up to 55°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Monmouth County, NJ. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 3 construction zones could slow you down. It's 42°F, Mostly Cloudy, up to 42°. Watch for frost or slick spots early.",
    "flags": [
+    "weather alert",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-morris": {
    "label": "Morris County, NJ",
    "topic": "local-pulse-nj-morris",
-   "text": "Good morning, Morris County, NJ. No crashes nearby right now, but 4 construction zones could slow you down. It's 52°F, Light Rain Likely, up to 52°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Morris County, NJ. Watch for a crash or incident at I-80 eastbound : Overturned vehicle (8.9 mi away). It's 41°F, Chance Rain And Snow Showers, up to 41°. Watch for frost or slick spots early.",
    "flags": [
+    "crash or closure",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-ocean": {
    "label": "Ocean County, NJ",
    "topic": "local-pulse-nj-ocean",
-   "text": "Good morning, Ocean County, NJ. No crashes nearby right now, but 3 construction zones could slow you down. It's 55°F, Light Rain Likely, up to 55°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Ocean County, NJ. The weather service has a Wind Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 2 construction zones could slow you down. It's 43°F, Mostly Cloudy, up to 43°. Watch for frost or slick spots early.",
    "flags": [
+    "weather alert",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-passaic": {
    "label": "Passaic County, NJ",
    "topic": "local-pulse-nj-passaic",
-   "text": "Good morning, Passaic County, NJ. Watch for a closure at New Jersey Turnpike - Eastern Spur southbound : Vehicle off the roadway (10.2 mi away) and 1 more nearby. It's 56°F, Rain Showers, up to 56°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Passaic County, NJ. Watch for a closure at NJ 23 northbound : Debris spill (13.3 mi away) and 1 more nearby. It's 38°F, Mostly Cloudy, up to 39°. Watch for frost or slick spots early.",
    "flags": [
     "crash or closure",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-salem": {
    "label": "Salem County, NJ",
    "topic": "local-pulse-nj-salem",
-   "text": "Good morning, Salem County, NJ. No crashes nearby right now, but 1 construction zone could slow you down. It's 49°F, Chance Light Rain, up to 49°.",
+   "text": "Good morning, Salem County, NJ. No crashes nearby right now, but 3 construction zones could slow you down. It's 43°F, Slight Chance Rain And Snow Showers, up to 43°. Watch for frost or slick spots early.",
    "flags": [
-    "construction"
+    "construction",
+    "cold or frost"
    ]
   },
   "nj-somerset": {
    "label": "Somerset County, NJ",
    "topic": "local-pulse-nj-somerset",
-   "text": "Good morning, Somerset County, NJ. No crashes nearby right now, but 5 construction zones could slow you down. It's 53°F, Light Rain Likely, up to 53°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Somerset County, NJ. Watch for a closure at US 206 southbound : Traffic Signal Down (3.3 mi away). It's 42°F, Chance Rain And Snow Showers, up to 42°. Watch for frost or slick spots early.",
    "flags": [
+    "crash or closure",
     "construction",
-    "rain"
+    "cold or frost"
    ]
   },
   "nj-sussex": {
    "label": "Sussex County, NJ",
    "topic": "local-pulse-nj-sussex",
-   "text": "Good morning, Sussex County, NJ. No crashes nearby right now, but 5 construction zones could slow you down. It's 48°F, Light Rain Likely, up to 48°. Rain is likely around 1 AM, so bring an umbrella.",
+   "text": "Good morning, Sussex County, NJ. Watch for a crash or incident at I-80 eastbound : Overturned vehicle (14.2 mi away). It's 39°F, Chance Snow Showers, up to 39°. Watch for frost or slick spots early.",
    "flags": [
+    "crash or closure",
     "construction",
-    "rain",
     "cold or frost"
    ]
   },
   "nj-union": {
    "label": "Union County, NJ",
    "topic": "local-pulse-nj-union",
-   "text": "Good morning, Union County, NJ. Watch for a closure at Port Street both directions : Truck restrictions (4.1 mi away) and 1 more nearby. It's 57°F, Rain Showers, up to 57°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Union County, NJ. Watch for a closure at New Jersey Turnpike westbound : Missing Sewer Grate (1.4 mi away) and 2 more nearby. It's 40°F, Partly Sunny, up to 40°.",
    "flags": [
     "crash or closure",
-    "construction",
-    "rain"
+    "construction"
    ]
   },
   "nj-warren": {
    "label": "Warren County, NJ",
    "topic": "local-pulse-nj-warren",
-   "text": "Good morning, Warren County, NJ. No crashes nearby right now, but 1 construction zone could slow you down. It's 50°F, Light Rain Likely, up to 50°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Warren County, NJ. No crashes nearby right now, but 1 construction zone could slow you down. It's 40°F, Chance Rain And Snow Showers, up to 40°. Watch for frost or slick spots early.",
    "flags": [
     "construction",
-    "rain",
     "cold or frost"
    ]
   },
   "ny-new-york": {
    "label": "New York, NY",
    "topic": "local-pulse-ny-new-york",
-   "text": "Good morning, New York, NY. It's 60°F, Rain Showers, up to 60°. Rain is likely around 11 PM, so bring an umbrella.",
+   "text": "Good morning, New York, NY. It's 40°F, Mostly Cloudy, up to 45°.",
    "flags": [
-    "rain"
+    "quiet day"
    ]
   },
   "ca-los-angeles": {
    "label": "Los Angeles, CA",
    "topic": "local-pulse-ca-los-angeles",
-   "text": "Good morning, Los Angeles, CA. It's 60°F, Mostly Clear, up to 60°.",
+   "text": "Good morning, Los Angeles, CA. It's 74°F, Sunny, up to 77°.",
    "flags": [
     "quiet day"
    ]
@@ -213,7 +224,7 @@
   "il-chicago": {
    "label": "Chicago, IL",
    "topic": "local-pulse-il-chicago",
-   "text": "Good morning, Chicago, IL. It's 27°F, Clear, up to 27°. Watch for frost or slick spots early.",
+   "text": "Good morning, Chicago, IL. It's 31°F, Partly Sunny, up to 33°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -221,15 +232,15 @@
   "tx-houston": {
    "label": "Houston, TX",
    "topic": "local-pulse-tx-houston",
-   "text": "Good morning, Houston, TX. It's 41°F, Clear, up to 53°. Watch for frost or slick spots early.",
+   "text": "Good morning, Houston, TX. It's 64°F, Sunny, up to 64°.",
    "flags": [
-    "cold or frost"
+    "quiet day"
    ]
   },
   "az-phoenix": {
    "label": "Phoenix, AZ",
    "topic": "local-pulse-az-phoenix",
-   "text": "Good morning, Phoenix, AZ. It's 53°F, Clear, up to 53°.",
+   "text": "Good morning, Phoenix, AZ. It's 61°F, Sunny, up to 68°.",
    "flags": [
     "quiet day"
    ]
@@ -237,23 +248,23 @@
   "pa-philadelphia": {
    "label": "Philadelphia, PA",
    "topic": "local-pulse-pa-philadelphia",
-   "text": "Good morning, Philadelphia, PA. It's 53°F, Rain Likely, up to 53°. Rain is likely around 11 PM, so bring an umbrella.",
+   "text": "Good morning, Philadelphia, PA. It's 44°F, Partly Sunny, up to 44°. Watch for frost or slick spots early.",
    "flags": [
-    "rain"
+    "cold or frost"
    ]
   },
   "tx-san-antonio": {
    "label": "San Antonio, TX",
    "topic": "local-pulse-tx-san-antonio",
-   "text": "Good morning, San Antonio, TX. It's 44°F, Clear, up to 49°. Watch for frost or slick spots early.",
+   "text": "Good morning, San Antonio, TX. It's 67°F, Sunny, up to 68°.",
    "flags": [
-    "cold or frost"
+    "quiet day"
    ]
   },
   "ca-san-diego": {
    "label": "San Diego, CA",
    "topic": "local-pulse-ca-san-diego",
-   "text": "Good morning, San Diego, CA. It's 63°F, Mostly Clear, up to 63°.",
+   "text": "Good morning, San Diego, CA. It's 72°F, Sunny, up to 74°.",
    "flags": [
     "quiet day"
    ]
@@ -261,7 +272,7 @@
   "tx-dallas": {
    "label": "Dallas, TX",
    "topic": "local-pulse-tx-dallas",
-   "text": "Good morning, Dallas, TX. It's 44°F, Clear, up to 45°.",
+   "text": "Good morning, Dallas, TX. It's 63°F, Sunny, up to 66°.",
    "flags": [
     "quiet day"
    ]
@@ -269,7 +280,7 @@
   "fl-jacksonville": {
    "label": "Jacksonville, FL",
    "topic": "local-pulse-fl-jacksonville",
-   "text": "Good morning, Jacksonville, FL. The weather service has a Frost Advisory for parts of the area, so check it before you head out. It's 46°F, Mostly Cloudy, up to 49°.",
+   "text": "Good morning, Jacksonville, FL. The weather service has a Frost Advisory for parts of the area, so check it before you head out. It's 56°F, Sunny, up to 56°.",
    "flags": [
     "weather alert"
    ]
@@ -277,15 +288,15 @@
   "tx-austin": {
    "label": "Austin, TX",
    "topic": "local-pulse-tx-austin",
-   "text": "Good morning, Austin, TX. It's 39°F, Clear, up to 44°. Watch for frost or slick spots early.",
+   "text": "Good morning, Austin, TX. It's 65°F, Sunny, up to 68°.",
    "flags": [
-    "cold or frost"
+    "quiet day"
    ]
   },
   "tx-fort-worth": {
    "label": "Fort Worth, TX",
    "topic": "local-pulse-tx-fort-worth",
-   "text": "Good morning, Fort Worth, TX. It's 42°F, Clear, up to 50°.",
+   "text": "Good morning, Fort Worth, TX. It's 63°F, Sunny, up to 65°.",
    "flags": [
     "quiet day"
    ]
@@ -293,7 +304,7 @@
   "ca-san-jose": {
    "label": "San Jose, CA",
    "topic": "local-pulse-ca-san-jose",
-   "text": "Good morning, San Jose, CA. The weather service has a Cold Weather Advisory for parts of the area, so check it before you head out. It's 46°F, Mostly Clear, up to 46°.",
+   "text": "Good morning, San Jose, CA. The weather service has a Cold Weather Advisory for parts of the area, so check it before you head out. It's 60°F, Mostly Sunny, up to 63°.",
    "flags": [
     "weather alert"
    ]
@@ -301,7 +312,7 @@
   "oh-columbus": {
    "label": "Columbus, OH",
    "topic": "local-pulse-oh-columbus",
-   "text": "Good morning, Columbus, OH. It's 29°F, Mostly Cloudy, up to 32°. Watch for frost or slick spots early.",
+   "text": "Good morning, Columbus, OH. It's 35°F, Partly Sunny, up to 35°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -309,7 +320,7 @@
   "nc-charlotte": {
    "label": "Charlotte, NC",
    "topic": "local-pulse-nc-charlotte",
-   "text": "Good morning, Charlotte, NC. It's 36°F, Clear, up to 41°. Watch for frost or slick spots early.",
+   "text": "Good morning, Charlotte, NC. It's 45°F, Sunny, up to 45°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -317,7 +328,7 @@
   "in-indianapolis": {
    "label": "Indianapolis, IN",
    "topic": "local-pulse-in-indianapolis",
-   "text": "Good morning, Indianapolis, IN. It's 28°F, Slight Chance Snow Showers, up to 28°. Watch for frost or slick spots early.",
+   "text": "Good morning, Indianapolis, IN. It's 33°F, Sunny, up to 33°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -325,7 +336,7 @@
   "ca-san-francisco": {
    "label": "San Francisco, CA",
    "topic": "local-pulse-ca-san-francisco",
-   "text": "Good morning, San Francisco, CA. The weather service has a Beach Hazards Statement for parts of the area, so check it before you head out. It's 51°F, Clear, up to 51°.",
+   "text": "Good morning, San Francisco, CA. The weather service has a High Surf Advisory for parts of the area, so check it before you head out. It's 55°F, Sunny, up to 58°.",
    "flags": [
     "weather alert"
    ]
@@ -333,15 +344,15 @@
   "wa-seattle": {
    "label": "Seattle, WA",
    "topic": "local-pulse-wa-seattle",
-   "text": "Good morning, Seattle, WA. It's 43°F, Mostly Cloudy, up to 43°.",
+   "text": "Good morning, Seattle, WA. It's 43°F, Light Rain, up to 45°. Rain is likely around 12 PM, so bring an umbrella.",
    "flags": [
-    "quiet day"
+    "rain"
    ]
   },
   "co-denver": {
    "label": "Denver, CO",
    "topic": "local-pulse-co-denver",
-   "text": "Good morning, Denver, CO. It's 32°F, Partly Cloudy, up to 33°. Watch for frost or slick spots early.",
+   "text": "Good morning, Denver, CO. It's 41°F, Sunny, up to 42°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -349,39 +360,39 @@
   "ok-oklahoma-city": {
    "label": "Oklahoma City, OK",
    "topic": "local-pulse-ok-oklahoma-city",
-   "text": "Good morning, Oklahoma City, OK. It's 41°F, Clear, up to 41°. Watch for frost or slick spots early.",
+   "text": "Good morning, Oklahoma City, OK. It's 53°F, Sunny, up to 53°.",
    "flags": [
-    "cold or frost"
+    "quiet day"
    ]
   },
   "tn-nashville": {
    "label": "Nashville, TN",
    "topic": "local-pulse-tn-nashville",
-   "text": "Good morning, Nashville, TN. It's 34°F, Partly Cloudy, up to 34°. Watch for frost or slick spots early.",
+   "text": "Good morning, Nashville, TN. It's 47°F, Sunny, up to 48°.",
    "flags": [
-    "cold or frost"
+    "quiet day"
    ]
   },
   "dc-washington": {
    "label": "Washington, DC",
    "topic": "local-pulse-dc-washington",
-   "text": "Good morning, Washington, DC. It's 46°F, Chance Rain Showers, up to 46°.",
+   "text": "Good morning, Washington, DC. It's 43°F, Sunny, up to 43°. Watch for frost or slick spots early.",
    "flags": [
-    "quiet day"
+    "cold or frost"
    ]
   },
   "tx-el-paso": {
    "label": "El Paso, TX",
    "topic": "local-pulse-tx-el-paso",
-   "text": "Good morning, El Paso, TX. It's 39°F, Clear, up to 40°. Watch for frost or slick spots early.",
+   "text": "Good morning, El Paso, TX. It's 54°F, Sunny, up to 57°.",
    "flags": [
-    "cold or frost"
+    "quiet day"
    ]
   },
   "nv-las-vegas": {
    "label": "Las Vegas, NV",
    "topic": "local-pulse-nv-las-vegas",
-   "text": "Good morning, Las Vegas, NV. It's 48°F, Clear, up to 48°.",
+   "text": "Good morning, Las Vegas, NV. It's 58°F, Sunny, up to 61°.",
    "flags": [
     "quiet day"
    ]
@@ -389,31 +400,29 @@
   "ma-boston": {
    "label": "Boston, MA",
    "topic": "local-pulse-ma-boston",
-   "text": "Good morning, Boston, MA. It's 58°F, Rain, up to 58°. Rain is likely around 1 AM, so bring an umbrella.",
+   "text": "Good morning, Boston, MA. The weather service has a Wind Advisory for parts of the area, so check it before you head out. It's 44°F, Light Rain, up to 44°. Rain is likely around 4 PM, so bring an umbrella.",
    "flags": [
-    "rain"
+    "weather alert",
+    "rain",
+    "cold or frost"
    ]
   },
   "mi-detroit": {
    "label": "Detroit, MI",
    "topic": "local-pulse-mi-detroit",
-   "text": "Good morning, Detroit, MI. It's 28°F, Mostly Cloudy, up to 30°. Watch for frost or slick spots early.",
+   "text": "Good morning, Detroit, MI. It's 32°F, Sunny, up to 32°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
   },
   "or-portland": {
    "label": "Portland, OR",
-   "topic": "local-pulse-or-portland",
-   "text": "Good morning, Portland, OR. It's 41°F, Mostly Cloudy, up to 41°. Watch for frost or slick spots early.",
-   "flags": [
-    "cold or frost"
-   ]
+   "error": "weather unavailable: HTTP Error 503: Service Unavailable"
   },
   "ky-louisville": {
    "label": "Louisville, KY",
    "topic": "local-pulse-ky-louisville",
-   "text": "Good morning, Louisville, KY. The weather service has a Winter Weather Advisory for parts of the area, so check it before you head out. It's 31°F, Chance Snow Showers, up to 35°. Watch for frost or slick spots early.",
+   "text": "Good morning, Louisville, KY. The weather service has a Special Weather Statement for parts of the area, so check it before you head out. It's 38°F, Sunny, up to 38°. Watch for frost or slick spots early.",
    "flags": [
     "weather alert",
     "cold or frost"
@@ -421,20 +430,20 @@
   },
   "tn-memphis": {
    "label": "Memphis, TN",
-   "topic": "local-pulse-tn-memphis",
-   "text": "Good morning, Memphis, TN. It's 30°F, Clear, up to 43°. Watch for frost or slick spots early.",
+   "error": "weather unavailable: HTTP Error 503: Service Unavailable"
+  },
+  "md-baltimore": {
+   "label": "Baltimore, MD",
+   "topic": "local-pulse-md-baltimore",
+   "text": "Good morning, Baltimore, MD. It's 44°F, Mostly Sunny, up to 44°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
   },
-  "md-baltimore": {
-   "label": "Baltimore, MD",
-   "error": "weather unavailable: Remote end closed connection without response"
-  },
   "wi-milwaukee": {
    "label": "Milwaukee, WI",
    "topic": "local-pulse-wi-milwaukee",
-   "text": "Good morning, Milwaukee, WI. It's 23°F, Clear, up to 26°. Watch for frost or slick spots early.",
+   "text": "Good morning, Milwaukee, WI. It's 33°F, Mostly Sunny, up to 33°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -442,7 +451,7 @@
   "nm-albuquerque": {
    "label": "Albuquerque, NM",
    "topic": "local-pulse-nm-albuquerque",
-   "text": "Good morning, Albuquerque, NM. It's 28°F, Clear, up to 33°. Watch for frost or slick spots early.",
+   "text": "Good morning, Albuquerque, NM. It's 47°F, Sunny, up to 48°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -450,7 +459,7 @@
   "ga-atlanta": {
    "label": "Atlanta, GA",
    "topic": "local-pulse-ga-atlanta",
-   "text": "Good morning, Atlanta, GA. It's 37°F, Partly Cloudy, up to 37°. Watch for frost or slick spots early.",
+   "text": "Good morning, Atlanta, GA. It's 47°F, Sunny, up to 47°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -458,23 +467,24 @@
   "mo-kansas-city": {
    "label": "Kansas City, MO",
    "topic": "local-pulse-mo-kansas-city",
-   "text": "Good morning, Kansas City, MO. It's 27°F, Clear, up to 36°. Watch for frost or slick spots early.",
+   "text": "Good morning, Kansas City, MO. It's 46°F, Mostly Cloudy, up to 46°. Rain is likely around 9 PM, so bring an umbrella.",
    "flags": [
+    "rain",
     "cold or frost"
    ]
   },
   "fl-miami": {
    "label": "Miami, FL",
    "topic": "local-pulse-fl-miami",
-   "text": "Good morning, Miami, FL. It's 72°F, Showers And Thunderstorms Likely, up to 72°. Rain is likely around 2 AM, so bring an umbrella.",
+   "text": "Good morning, Miami, FL. The weather service has a Rip Current Statement for parts of the area, so check it before you head out. It's 69°F, Mostly Cloudy, up to 73°.",
    "flags": [
-    "rain"
+    "weather alert"
    ]
   },
   "la-new-orleans": {
    "label": "New Orleans, LA",
    "topic": "local-pulse-la-new-orleans",
-   "text": "Good morning, New Orleans, LA. It's 44°F, Clear, up to 47°.",
+   "text": "Good morning, New Orleans, LA. It's 56°F, Sunny, up to 56°.",
    "flags": [
     "quiet day"
    ]
@@ -482,15 +492,16 @@
   "mn-minneapolis": {
    "label": "Minneapolis, MN",
    "topic": "local-pulse-mn-minneapolis",
-   "text": "Good morning, Minneapolis, MN. It's 13°F, Clear, up to 19°. Watch for frost or slick spots early.",
+   "text": "Good morning, Minneapolis, MN. It's 30°F, Light Snow, up to 31°. Rain is likely around 3 PM, so bring an umbrella.",
    "flags": [
+    "rain",
     "cold or frost"
    ]
   },
   "fl-tampa": {
    "label": "Tampa, FL",
    "topic": "local-pulse-fl-tampa",
-   "text": "Good morning, Tampa, FL. The weather service has a Rip Current Statement for parts of the area, so check it before you head out. It's 57°F, Mostly Cloudy, up to 57°.",
+   "text": "Good morning, Tampa, FL. The weather service has a Rip Current Statement for parts of the area, so check it before you head out. It's 59°F, Sunny, up to 59°.",
    "flags": [
     "weather alert"
    ]
@@ -498,7 +509,7 @@
   "nc-raleigh": {
    "label": "Raleigh, NC",
    "topic": "local-pulse-nc-raleigh",
-   "text": "Good morning, Raleigh, NC. It's 44°F, Mostly Cloudy, up to 46°. Watch for frost or slick spots early.",
+   "text": "Good morning, Raleigh, NC. It's 47°F, Sunny, up to 47°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -506,15 +517,15 @@
   "va-richmond": {
    "label": "Richmond, VA",
    "topic": "local-pulse-va-richmond",
-   "text": "Good morning, Richmond, VA. It's 49°F, Cloudy, up to 49°.",
+   "text": "Good morning, Richmond, VA. It's 45°F, Sunny, up to 45°. Watch for frost or slick spots early.",
    "flags": [
-    "quiet day"
+    "cold or frost"
    ]
   },
   "va-virginia-beach": {
    "label": "Virginia Beach, VA",
    "topic": "local-pulse-va-virginia-beach",
-   "text": "Good morning, Virginia Beach, VA. It's 61°F, Chance Rain Showers, up to 61°.",
+   "text": "Good morning, Virginia Beach, VA. It's 46°F, Mostly Sunny, up to 46°.",
    "flags": [
     "quiet day"
    ]
@@ -522,34 +533,31 @@
   "pa-pittsburgh": {
    "label": "Pittsburgh, PA",
    "topic": "local-pulse-pa-pittsburgh",
-   "text": "Good morning, Pittsburgh, PA. It's 35°F, Rain And Snow Showers Likely, up to 35°. Rain is likely around 1 AM, so bring an umbrella.",
+   "text": "Good morning, Pittsburgh, PA. It's 37°F, Mostly Sunny, up to 37°. Watch for frost or slick spots early.",
    "flags": [
-    "rain",
     "cold or frost"
    ]
   },
   "oh-cleveland": {
    "label": "Cleveland, OH",
    "topic": "local-pulse-oh-cleveland",
-   "text": "Good morning, Cleveland, OH. The weather service has a Winter Weather Advisory for parts of the area, so check it before you head out. It's 34°F, Rain And Snow, up to 35°. Rain is likely around 12 AM, so bring an umbrella.",
+   "text": "Good morning, Cleveland, OH. It's 35°F, Mostly Sunny, up to 35°. Watch for frost or slick spots early.",
    "flags": [
-    "weather alert",
-    "rain",
     "cold or frost"
    ]
   },
   "mo-st-louis": {
    "label": "St. Louis, MO",
    "topic": "local-pulse-mo-st-louis",
-   "text": "Good morning, St. Louis, MO. It's 27°F, Clear, up to 33°. Watch for frost or slick spots early.",
+   "text": "Good morning, St. Louis, MO. It's 41°F, Sunny, up to 42°. Rain is likely around 1 AM, so bring an umbrella.",
    "flags": [
-    "cold or frost"
+    "rain"
    ]
   },
   "ut-salt-lake-city": {
    "label": "Salt Lake City, UT",
    "topic": "local-pulse-ut-salt-lake-city",
-   "text": "Good morning, Salt Lake City, UT. It's 31°F, Mostly Clear, up to 31°. Watch for frost or slick spots early.",
+   "text": "Good morning, Salt Lake City, UT. It's 35°F, Sunny, up to 37°. Watch for frost or slick spots early.",
    "flags": [
     "cold or frost"
    ]
@@ -557,7 +565,7 @@
   "hi-honolulu": {
    "label": "Honolulu, HI",
    "topic": "local-pulse-hi-honolulu",
-   "text": "Good morning, Honolulu, HI. It's 76°F, Mostly Clear, up to 76°.",
+   "text": "Good morning, Honolulu, HI. It's 77°F, Mostly Cloudy, up to 80°.",
    "flags": [
     "quiet day"
    ]
@@ -565,8 +573,9 @@
   "ak-anchorage": {
    "label": "Anchorage, AK",
    "topic": "local-pulse-ak-anchorage",
-   "text": "Good morning, Anchorage, AK. It's 8°F, Chance Light Snow, up to 10°. Watch for frost or slick spots early.",
+   "text": "Good morning, Anchorage, AK. It's 16°F, Mostly Cloudy, up to 20°. Rain is likely around 3 PM, so bring an umbrella.",
    "flags": [
+    "rain",
     "cold or frost"
    ]
   }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T05:03:22.966429+00:00",
+  "generatedAt": "2026-12-16T20:19:08.854329+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 21 construction zones could slow you down. It's 53°F, Light Rain Likely, up to 53°. Rain is likely around 12 AM, so bring an umbrella.",
+  "text": "Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. Watch for a closure at US 206 southbound : Traffic Signal Down (22.4 mi away). It's 43°F, Slight Chance Rain And Snow Showers, up to 43°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "a713745789efbef3",
+  "fingerprint": "34a3e91d2c16d36e",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
@@ -11,62 +11,68 @@
     "date": "Wednesday, December 16",
     "special": "",
     "weather": {
-      "now": "53°F, Light Rain Likely",
-      "low": 39,
-      "high": 53,
-      "maxRainChance": 55,
-      "wettestHour": "12 AM",
+      "now": "43°F, Slight Chance Rain And Snow Showers",
+      "low": 32,
+      "high": 43,
+      "maxRainChance": 15,
+      "wettestHour": "3 PM",
       "hoursCovered": 12
     },
     "weatherAlerts": [
       {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued December 15 at 10:57PM EST until December 16 at 1:30AM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding."
+        "event": "Wind Advisory",
+        "headline": "Wind Advisory issued December 16 at 1:38PM EST until December 16 at 7:00PM EST by NWS Mount Holly NJ",
+        "severity": "Moderate",
+        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
+      },
+      {
+        "event": "Wind Advisory",
+        "headline": "Wind Advisory issued December 16 at 1:38PM EST until December 16 at 10:00PM EST by NWS Mount Holly NJ",
+        "severity": "Moderate",
+        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
       }
     ],
     "roads": [
       {
-        "what": "construction",
-        "where": "NJ 29 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on NJ 29 Southbound between North of CR 653/Calhoun St (Trenton) and South Warren St (Trenton), Tuesday December 15, 2026 08:00 PM thru Wednesday December 16, 2026 05:00 AM",
-        "milesAway": 1.8
+        "what": "closure",
+        "where": "US 206 southbound : Traffic Signal Down",
+        "detail": "NJ DOT - STMC: Traffic Signal Down on US 206 Southbound South of Brooks Blvd (Hillsborough Twp), All lanes closed",
+        "milesAway": 22.4
       },
       {
         "what": "construction",
-        "where": "I-195 eastbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-195 Eastbound between I-295 (Hamilton Twp) and West of Exit 16 - CR 537/Great Adventure (Millstone Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday December 16,",
+        "where": "NJ 29 northbound : Emergency maintenance",
+        "detail": "NJ DOT - TOC South: Emergency Maintenance on NJ 29 Northbound North of I-295 (Hamilton Twp), 2 left lanes of 4 lanes closed",
         "milesAway": 2.5
       },
       {
         "what": "construction",
-        "where": "I-195 eastbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-195 Eastbound between I-295 (Hamilton Twp) and West of Exit 16 - CR 537/Great Adventure (Millstone Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday December 16,",
-        "milesAway": 2.5
+        "where": "New Jersey Turnpike northbound : Roadwork",
+        "detail": "NJ Turnpike Auth.: Roadwork on New Jersey Turnpike northbound ramps from Woodrow Wilson Service Area (Hamilton Twp) left lane closed for repairs until 12/16/26 6:00pm",
+        "milesAway": 6.5
       },
       {
         "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound near south of Exit 71 - Federal City Rd (Lawrence Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday December 16, 2026 06:00 AM, right lane closed",
-        "milesAway": 4.8
+        "where": "NJ 31 northbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 31 Northbound near North of CR 518/Lambertville Hopewell Tpke (East Amwell Twp), Wednesday December 16, 2026 09:00 AM thru 05:00 PM, right shoulder",
+        "milesAway": 12.8
       },
       {
         "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between South of Exit 67 - US 1 (Lawrence Twp) and North of Exit 60 - I-195/NJ 129 (Hamilton Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday Dec",
-        "milesAway": 5.2
+        "where": "NJ 179 southbound",
+        "detail": "NJ DOT - STMC: Roadwork on NJ 179 Southbound from South of US 206 (West Amwell Twp) to South of CR 579/John Ringo Rd (East Amwell Twp) Wednesday December 16, 2026 08:30 AM thru 05:00 PM, All lanes ope",
+        "milesAway": 15.3
       },
       {
         "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between South of Exit 67 - US 1 (Lawrence Twp) and North of Exit 60 - I-195/NJ 129 (Hamilton Twp), Tuesday December 15, 2026 08:00 PM thru Wednesday Dec",
-        "milesAway": 5.2
+        "where": "NJ 29 northbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 29 Northbound near North of CR 651/Byram Kingswood Rd (Kingwood Twp), Wednesday December 16, 2026 12:00 PM thru 04:00 PM, alternating traffic closed",
+        "milesAway": 22.7
       }
     ],
     "roadCounts": {
-      "incidents": 0,
-      "construction": 21
+      "incidents": 1,
+      "construction": 9
     },
     "headlines": []
   },

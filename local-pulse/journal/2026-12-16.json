@@ -1,25 +1,26 @@
 {
   "date": "2026-12-16",
-  "sentAt": "2026-12-16T05:03:22.966429+00:00",
-  "message": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 21 construction zones could slow you down. It's 53°F, Light Rain Likely, up to 53°. Rain is likely around 12 AM, so bring an umbrella.",
+  "sentAt": "2026-12-16T20:19:08.854329+00:00",
+  "message": "Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. Watch for a closure at US 206 southbound : Traffic Signal Down (22.4 mi away). It's 43°F, Slight Chance Rain And Snow Showers, up to 43°. Watch for frost or slick spots early.",
   "writtenBy": "built-in rules",
   "flags": [
     "weather alert",
-    "flooding",
+    "crash or closure",
     "construction",
-    "rain"
+    "cold or frost"
   ],
-  "nearbyIncidents": 0,
-  "nearbyConstruction": 21,
+  "nearbyIncidents": 1,
+  "nearbyConstruction": 9,
   "weatherAlerts": [
-    "Flood Warning"
+    "Wind Advisory",
+    "Wind Advisory"
   ],
   "weather": {
-    "now": "53°F, Light Rain Likely",
-    "low": 39,
-    "high": 53,
-    "maxRainChance": 55,
-    "wettestHour": "12 AM",
+    "now": "43°F, Slight Chance Rain And Snow Showers",
+    "low": 32,
+    "high": 43,
+    "maxRainChance": 15,
+    "wettestHour": "3 PM",
     "hoursCovered": 12
   },
   "screenshot": "screens/2026-12-16.jpg"
