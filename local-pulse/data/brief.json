@@ -1,78 +1,28 @@
 {
-  "generatedAt": "2026-12-16T20:19:08.854329+00:00",
+  "generatedAt": "2026-12-17T17:14:17.129072+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. The weather service has a Wind Advisory for parts of the area, so check it before you head out. Watch for a closure at US 206 southbound : Traffic Signal Down (22.4 mi away). It's 43°F, Slight Chance Rain And Snow Showers, up to 43°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. Roads nearby look clear right now. It's 42°F, Sunny, up to 43°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "34a3e91d2c16d36e",
+  "fingerprint": "c67b58a6112876b9",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Wednesday, December 16",
+    "date": "Thursday, December 17",
     "special": "",
     "weather": {
-      "now": "43°F, Slight Chance Rain And Snow Showers",
+      "now": "42°F, Sunny",
       "low": 32,
       "high": 43,
-      "maxRainChance": 15,
-      "wettestHour": "3 PM",
+      "maxRainChance": 2,
+      "wettestHour": "8 PM",
       "hoursCovered": 12
     },
-    "weatherAlerts": [
-      {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 16 at 1:38PM EST until December 16 at 7:00PM EST by NWS Mount Holly NJ",
-        "severity": "Moderate",
-        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
-      },
-      {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 16 at 1:38PM EST until December 16 at 10:00PM EST by NWS Mount Holly NJ",
-        "severity": "Moderate",
-        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
-      }
-    ],
-    "roads": [
-      {
-        "what": "closure",
-        "where": "US 206 southbound : Traffic Signal Down",
-        "detail": "NJ DOT - STMC: Traffic Signal Down on US 206 Southbound South of Brooks Blvd (Hillsborough Twp), All lanes closed",
-        "milesAway": 22.4
-      },
-      {
-        "what": "construction",
-        "where": "NJ 29 northbound : Emergency maintenance",
-        "detail": "NJ DOT - TOC South: Emergency Maintenance on NJ 29 Northbound North of I-295 (Hamilton Twp), 2 left lanes of 4 lanes closed",
-        "milesAway": 2.5
-      },
-      {
-        "what": "construction",
-        "where": "New Jersey Turnpike northbound : Roadwork",
-        "detail": "NJ Turnpike Auth.: Roadwork on New Jersey Turnpike northbound ramps from Woodrow Wilson Service Area (Hamilton Twp) left lane closed for repairs until 12/16/26 6:00pm",
-        "milesAway": 6.5
-      },
-      {
-        "what": "construction",
-        "where": "NJ 31 northbound",
-        "detail": "NJDOT - STMC: Roadwork on NJ 31 Northbound near North of CR 518/Lambertville Hopewell Tpke (East Amwell Twp), Wednesday December 16, 2026 09:00 AM thru 05:00 PM, right shoulder",
-        "milesAway": 12.8
-      },
-      {
-        "what": "construction",
-        "where": "NJ 179 southbound",
-        "detail": "NJ DOT - STMC: Roadwork on NJ 179 Southbound from South of US 206 (West Amwell Twp) to South of CR 579/John Ringo Rd (East Amwell Twp) Wednesday December 16, 2026 08:30 AM thru 05:00 PM, All lanes ope",
-        "milesAway": 15.3
-      },
-      {
-        "what": "construction",
-        "where": "NJ 29 northbound",
-        "detail": "NJDOT - STMC: Roadwork on NJ 29 Northbound near North of CR 651/Byram Kingswood Rd (Kingwood Twp), Wednesday December 16, 2026 12:00 PM thru 04:00 PM, alternating traffic closed",
-        "milesAway": 22.7
-      }
-    ],
+    "weatherAlerts": [],
+    "roads": [],
     "roadCounts": {
-      "incidents": 1,
-      "construction": 9
+      "incidents": 0,
+      "construction": 0
     },
     "headlines": []
   },
