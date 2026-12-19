@@ -2,24 +2,46 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 48,
-    "briefsSent": 46,
+    "dayNumber": 49,
+    "briefsSent": 47,
     "writtenByAI": 0,
     "daysWith": {
       "crash or closure": 23,
       "weather alert": 10,
       "flooding": 7,
       "rain": 10,
-      "cold or frost": 15,
+      "cold or frost": 16,
       "construction": 45,
       "quiet day": 0
     },
-    "screenshots": 46,
+    "screenshots": 47,
     "townRequests": 0,
     "areasCovered": 68,
     "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-19",
+      "sentAt": "2026-12-19T15:56:05.045188+00:00",
+      "message": "Good morning, Central New Jersey. Roads nearby look clear right now. It's 36°F, Partly Sunny, up to 41°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "cold or frost"
+      ],
+      "nearbyIncidents": 0,
+      "nearbyConstruction": 0,
+      "weatherAlerts": [],
+      "weather": {
+        "now": "36°F, Partly Sunny",
+        "low": 30,
+        "high": 41,
+        "maxRainChance": 0,
+        "wettestHour": "10 AM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-19.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-18",
       "sentAt": "2026-12-18T16:48:46.132640+00:00",
