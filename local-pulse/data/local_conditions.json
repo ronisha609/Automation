@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:28:45.028660+00:00",
+  "generatedAt": "2026-12-20T01:23:26.330280+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -9,44 +9,14 @@
     "location": "Trenton, NJ",
     "periods": [
       {
-        "startTime": "2026-12-19T17:00:00-05:00",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-19T18:00:00-05:00",
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-19T19:00:00-05:00",
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
         "startTime": "2026-12-19T20:00:00-05:00",
         "temperature": 31,
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
+        "shortForecast": "Partly Cloudy",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       },
       {
         "startTime": "2026-12-19T21:00:00-05:00",
@@ -54,9 +24,9 @@
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Mostly Cloudy",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       },
       {
         "startTime": "2026-12-19T22:00:00-05:00",
@@ -64,9 +34,9 @@
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Mostly Cloudy",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       },
       {
         "startTime": "2026-12-19T23:00:00-05:00",
@@ -74,9 +44,9 @@
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Mostly Cloudy",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       },
       {
         "startTime": "2026-12-20T00:00:00-05:00",
@@ -94,9 +64,9 @@
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       },
       {
         "startTime": "2026-12-20T02:00:00-05:00",
@@ -104,9 +74,9 @@
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       },
       {
         "startTime": "2026-12-20T03:00:00-05:00",
@@ -127,6 +97,36 @@
         "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0,
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-12-20T05:00:00-05:00",
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Mostly Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-12-20T06:00:00-05:00",
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "startTime": "2026-12-20T07:00:00-05:00",
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ]
   },
@@ -134,57 +134,48 @@
   "traffic": [
     {
       "type": "incident",
+      "title": "NY 23 westbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on NY 23 westbound east of Taconic State Parkway (Claverack) right shoulder of 1 lane blocked CAD#101172080",
+      "published": "Sat, 19 Dec 2026 20:14:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.2034,
+      "longitude": -73.6288
+    },
+    {
+      "type": "incident",
       "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at After Exit 54 (I-90) - West Seneca (Rte 16) starting 5:20 PM, 12/19/2026 [CARS CAD-263530257]",
-      "published": "Sat, 19 Dec 2026 17:20:23 -0500",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at After Exit 39 (I-90) - State Fair (I-690) starting 8:12 PM, 12/19/2026 [CARS CAD-263530293]",
+      "published": "Sat, 19 Dec 2026 20:12:13 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.849051,
-      "longitude": -78.790765
+      "latitude": 43.089715,
+      "longitude": -76.328317
     },
     {
       "type": "incident",
-      "title": "NY 104 westbound : Debris spill",
-      "description": "NYSDOT - Region 4: Debris spill on NY 104 westbound Seneca Avenue (Rochester) 1 Center lane of 4 lanes diverted",
-      "published": "Sat, 19 Dec 2026 17:15:25 -0500",
+      "title": "I-690 westbound : Disabled vehicle",
+      "description": "NYSDOT - Region 3: Disabled vehicle on I-690 westbound past I-81 Northbound (Syracuse) 1 Right lane of 2 lanes closed",
+      "published": "Sat, 19 Dec 2026 20:03:14 -0500",
       "link": "https://511nj.org/",
-      "latitude": 43.191538807205,
-      "longitude": -77.6097377191244
+      "latitude": 43.0533552744837,
+      "longitude": -76.151114146499
     },
     {
       "type": "incident",
-      "title": "I-495 eastbound : Disabled vehicle",
-      "description": "NYSDOT - Region 11: Disabled vehicle on I-495 eastbound just past 80th Street; I-495 (New York) 3 Right lanes of 4 lanes blocked",
-      "published": "Sat, 19 Dec 2026 17:13:56 -0500",
+      "title": "I-84 eastbound : Crash",
+      "description": "ConnDOT: Crash (Vehicle Fire) on I-84 Eastbound between Exits 2 and 3. 1 lane is open. Reported Saturday, December 19 at 7:33 pm.",
+      "published": "Sat, 19 Dec 2026 19:57:13 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7297386821874,
-      "longitude": -73.8776632945315
+      "latitude": 41.38791,
+      "longitude": -73.50015
     },
     {
       "type": "incident",
-      "title": "New Jersey Turnpike - Hudson County Extension eastbound : Disabled vehicle",
-      "description": "NJ Turnpike Auth.: Disabled vehicle on New Jersey Turnpike - Hudson County Extension eastbound East of Interchange 14 - I-78 (Newark) right shoulder blocked",
-      "published": "Sat, 19 Dec 2026 17:02:30 -0500",
+      "title": "NJ 27 both directions : Crash investigation",
+      "description": "NJ DOT - STMC: Crash on NJ 27 Both Directions South of CR 618/Old Rd (South Brunswick Twp), All lanes closed northbound; All lanes closed southbound",
+      "published": "Sat, 19 Dec 2026 20:10:08 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7049300232,
-      "longitude": -74.1472972987
-    },
-    {
-      "type": "incident",
-      "title": "Sprain Brook State Pkwy southbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on Sprain Brook State Pkwy southbound at City of Yonkers; Town of Greenburgh Line (Greenburgh) right shoulder of 3 lanes blocked mm 4.0 CAD #101158080",
-      "published": "Sat, 19 Dec 2026 16:59:58 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.9854,
-      "longitude": -73.8437
-    },
-    {
-      "type": "incident",
-      "title": "I-91 southbound : Crash",
-      "description": "ConnDOT: Crash (2 Vehicle) on I-91 Southbound between Exits 33 and 32. The right shoulder is closed. Reported Saturday, December 19 at 4:54 pm.",
-      "published": "Sat, 19 Dec 2026 17:20:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.786653,
-      "longitude": -72.658492
+      "latitude": 40.3909492492676,
+      "longitude": -74.5925598144531
     },
     {
       "type": "incident",
@@ -224,39 +215,21 @@
     },
     {
       "type": "construction",
-      "title": "I-481 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-481 southbound Exit 89B - Kirkville Road; CR 53 (De Witt) to Exit 88 - I-690 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 19 Dec 2026 09:01:07 -0500",
+      "title": "I-684 southbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, culvert repairs on I-684 southbound between Exit 8 - Hardscrabble Road (North Salem) and Exit 6 - NY 35 (Bedford) various lane closures until 5:00 A.M. D265186/NIGHT/B1077550/32881209 - This work is weather permitting, Plan travel accordingly; delays may exist",
+      "published": "Sat, 19 Dec 2026 19:00:53 -0500",
       "link": "https://511nj.org/",
-      "latitude": 43.083364,
-      "longitude": -76.053714
+      "latitude": 41.3033462230688,
+      "longitude": -73.6748171719422
     },
     {
       "type": "construction",
-      "title": "I-481 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 southbound between Exit 86 (Old Exit 3W) - NY 5; NY 92 (De Witt) and I-481; I-81 (Onondaga) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 19 Dec 2026 07:00:11 -0500",
+      "title": "NY 7 westbound : Construction",
+      "description": "NYSDOT TMC - Albany: Construction , utility work on NY 7 westbound Burdett Avenue (Troy) 1 Right lane of 2 lanes closed until 6:00 AM",
+      "published": "Sat, 19 Dec 2026 19:00:07 -0500",
       "link": "https://511nj.org/",
-      "latitude": 43.0376361561872,
-      "longitude": -76.0561814225072
-    },
-    {
-      "type": "construction",
-      "title": "I-481 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 northbound between START ROUTE I-481; I-81 (Syracuse) and Exit 86B (Old Exit 3W) - NY 5; NY 92 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Sat, 19 Dec 2026 07:00:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.007106707602,
-      "longitude": -76.1299400264631
-    },
-    {
-      "type": "construction",
-      "title": "NY 17 [Sullivan] both directions : Roadwork",
-      "description": "NYSDOT - Region 9: Roadwork on NY 17 [Sullivan] both directions between Exit 94 - Stewart Brook Road; NY 206 (Rockland) and Exit 96 - White Roe Lake Road (Rockland) alternate lanes blocked for Guiderail repair on 12/19/26 between 7am and 3pm. This work is weather dependent. IR# 12208091",
-      "published": "Sat, 19 Dec 2026 06:05:34 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.9327011108398,
-      "longitude": -74.9173965454102
+      "latitude": 42.7382795564126,
+      "longitude": -73.670116572279
     },
     {
       "type": "construction",
@@ -275,15 +248,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.5124173511619,
       "longitude": -72.7676550819812
-    },
-    {
-      "type": "construction",
-      "title": "NY 13 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on NY 13 southbound between 3rd St (Ithaca) and Elmira Rd (Ithaca) All lanes of 2 lanes open until 6:00 PM ; Alternating lane closures",
-      "published": "Fri, 18 Dec 2026 19:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.4483769178808,
-      "longitude": -76.5067408483657
     },
     {
       "type": "construction",
@@ -1153,8 +1117,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 10 records",
-    "construction": "available: 103 records",
-    "news": "unavailable: HTTP Error 429: Too Many Requests"
+    "incidents": "available: 9 records",
+    "construction": "available: 100 records",
+    "news": "available: 0 records"
   }
 }
