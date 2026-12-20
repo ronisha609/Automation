@@ -2,24 +2,47 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 49,
-    "briefsSent": 47,
+    "dayNumber": 50,
+    "briefsSent": 48,
     "writtenByAI": 0,
     "daysWith": {
-      "crash or closure": 23,
+      "crash or closure": 24,
       "weather alert": 10,
       "flooding": 7,
       "rain": 10,
       "cold or frost": 16,
-      "construction": 45,
+      "construction": 46,
       "quiet day": 0
     },
-    "screenshots": 47,
+    "screenshots": 48,
     "townRequests": 0,
     "areasCovered": 68,
     "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-20",
+      "sentAt": "2026-12-20T16:11:33.343380+00:00",
+      "message": "Good morning, Central New Jersey. Watch for a crash or incident at US 1 both directions : Crash investigation (14.2 mi away). It's 38°F, Mostly Sunny, up to 44°.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "crash or closure",
+        "construction"
+      ],
+      "nearbyIncidents": 1,
+      "nearbyConstruction": 2,
+      "weatherAlerts": [],
+      "weather": {
+        "now": "38°F, Mostly Sunny",
+        "low": 37,
+        "high": 44,
+        "maxRainChance": 7,
+        "wettestHour": "10 PM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-20.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-19",
       "sentAt": "2026-12-19T15:56:05.045188+00:00",

@@ -1,28 +1,47 @@
 {
-  "generatedAt": "2026-12-19T15:56:05.045188+00:00",
+  "generatedAt": "2026-12-20T16:11:33.343380+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Roads nearby look clear right now. It's 36°F, Partly Sunny, up to 41°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. Watch for a crash or incident at US 1 both directions : Crash investigation (14.2 mi away). It's 38°F, Mostly Sunny, up to 44°.",
   "source": "rules",
-  "fingerprint": "93c6725b6af49bbb",
+  "fingerprint": "b701410de05f89b3",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Saturday, December 19",
+    "date": "Sunday, December 20",
     "special": "",
     "weather": {
-      "now": "36°F, Partly Sunny",
-      "low": 30,
-      "high": 41,
-      "maxRainChance": 0,
-      "wettestHour": "10 AM",
+      "now": "38°F, Mostly Sunny",
+      "low": 37,
+      "high": 44,
+      "maxRainChance": 7,
+      "wettestHour": "10 PM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
-    "roads": [],
+    "roads": [
+      {
+        "what": "crash or incident",
+        "where": "US 1 both directions : Crash investigation",
+        "detail": "NJ DOT - STMC: Crash on US 1 Both Directions At Raymond Rd (South Brunswick Twp), All lanes closed northbound; All lanes closed southbound",
+        "milesAway": 14.2
+      },
+      {
+        "what": "construction",
+        "where": "US 202 southbound",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Thursday December 31, 2026 11:59 PM, left shoulder",
+        "milesAway": 23.2
+      },
+      {
+        "what": "construction",
+        "where": "NJ 18 northbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound at CR 606/Milltown Rd (East Brunswick Twp) Continuous Friday September 11, 2026 11:00 PM thru Friday May 12, 2028 05:00 AM, ramp",
+        "milesAway": 24.0
+      }
+    ],
     "roadCounts": {
-      "incidents": 0,
-      "construction": 0
+      "incidents": 1,
+      "construction": 2
     },
     "headlines": []
   },
