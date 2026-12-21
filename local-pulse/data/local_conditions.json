@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:23:32.741323+00:00",
+  "generatedAt": "2026-12-21T00:38:49.589610+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,36 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-12-20T16:00:00-05:00",
-        "temperature": 45,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
-      {
-        "startTime": "2026-12-20T17:00:00-05:00",
-        "temperature": 43,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
-      {
-        "startTime": "2026-12-20T18:00:00-05:00",
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Partly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "startTime": "2026-12-20T19:00:00-05:00",
         "temperature": 38,
@@ -127,6 +97,36 @@
         "shortForecast": "Partly Cloudy",
         "probabilityOfPrecipitation": 3,
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "startTime": "2026-12-21T04:00:00-05:00",
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "SW",
+        "shortForecast": "Partly Cloudy",
+        "probabilityOfPrecipitation": 3,
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "startTime": "2026-12-21T05:00:00-05:00",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "probabilityOfPrecipitation": 2,
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "startTime": "2026-12-21T06:00:00-05:00",
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Sunny",
+        "probabilityOfPrecipitation": 2,
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ]
   },
@@ -134,111 +134,57 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "Franklin D. Roosevelt Drive southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 11: Disabled vehicle on Franklin D. Roosevelt Drive southbound at Exit 14 - East 96th Street (New York) 1 Right lane of 3 lanes blocked",
-      "published": "Sun, 20 Dec 2026 16:21:10 -0500",
+      "title": "I-495 westbound : Crash",
+      "description": "NYSDOT - Region 10: Crash on I-495 westbound between Exit 50 - Bagatelle Road (Huntington) and Exit 49N - NY 110 (Huntington) 2 Right lanes of 4 lanes closed",
+      "published": "Sun, 20 Dec 2026 19:27:22 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7832666902788,
-      "longitude": -73.9437080954098
+      "latitude": 40.7879493831352,
+      "longitude": -73.3788069722699
     },
     {
       "type": "incident",
-      "title": "I-684 northbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on I-684 northbound north of Exit 3 S/N - NY 22 - Bedford - Armonk (North Castle) right shoulder of 3 lanes blocked MM 8.0 CAD#101239080",
-      "published": "Sun, 20 Dec 2026 16:19:27 -0500",
+      "title": "NJ 18 southbound : Debris",
+      "description": "NJ DOT - STMC: Debris on NJ 18 Southbound At NJ 27 (New Brunswick), ramp lane closed",
+      "published": "Sun, 20 Dec 2026 19:33:05 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.1283,
-      "longitude": -73.7038
+      "latitude": 40.4972267150879,
+      "longitude": -74.4400253295898
     },
     {
       "type": "incident",
-      "title": "NY 312 westbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on NY 312 westbound at Minor Rd (Southeast) right shoulder of 1 lane blocked CAD#101238080",
-      "published": "Sun, 20 Dec 2026 16:17:58 -0500",
+      "title": "I-95 southbound : Crash",
+      "description": "ConnDOT: Crash (2 Vehicle) on I-95 Southbound between Exits 14 and 13. The left lane is closed. Reported Sunday, December 20 at 7:11 pm.",
+      "published": "Sun, 20 Dec 2026 19:11:32 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.4268,
-      "longitude": -73.5901
+      "latitude": 41.092068,
+      "longitude": -73.448415
     },
     {
       "type": "incident",
-      "title": "NY 9A/Henr Hudson Parkway southbound : Crash",
-      "description": "NYSDOT - Region 11: Crash on NY 9A/Henr Hudson Parkway southbound just past La Salle Street (New York) 2 Right lanes of 3 lanes blocked",
-      "published": "Sun, 20 Dec 2026 16:13:56 -0500",
+      "title": "I-684 southbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on I-684 southbound north of Exit 3 S/N - NY 22 - Bedford - Armonk (North Castle) right shoulder of 3 lanes blocked MM 9.6 CAD #101247080",
+      "published": "Sun, 20 Dec 2026 18:57:04 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.8153016008279,
-      "longitude": -73.964203115223
+      "latitude": 41.1495,
+      "longitude": -73.6933
     },
     {
       "type": "incident",
-      "title": "I-87 - NYS Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at Before Woodbury Toll Barrier starting 4:07 PM, 12/20/2026 [CARS CAD-263540189]",
-      "published": "Sun, 20 Dec 2026 16:07:37 -0500",
+      "title": "I-90 - NYS Thruway eastbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at After Exit 45 (I-90) - Rochester - Victor (I-490) starting 6:38 PM, 12/20/2026 [CARS CAD-263540237]",
+      "published": "Sun, 20 Dec 2026 18:38:33 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.260754,
-      "longitude": -74.157684
+      "latitude": 43.013181,
+      "longitude": -77.453943
     },
     {
       "type": "incident",
-      "title": "I-84WBHOV westbound : Disabled vehicle",
-      "description": "ConnDOT: I-84 Westbound HOV CLOSED beyond Buckland St Entry because of Crash (Motor Vehicle). Reported Sunday, December 20 at 4:07 pm.",
-      "published": "Sun, 20 Dec 2026 16:07:14 -0500",
+      "title": "NY 23 both directions : Building fire",
+      "description": "NYSDOT - Region 9: Building fire on NY 23 both directions at 5075 (Norwich) all lanes closed CHenango 911 called about a building fire at the address of 5075, area of Cooley Lake RD, requesting DOT assistance. DOT supervisor sent out",
+      "published": "Sun, 20 Dec 2026 18:28:05 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.766324,
-      "longitude": -72.623373
-    },
-    {
-      "type": "incident",
-      "title": "I-190 - Niagara Thruway southbound : Disabled vehicle",
-      "description": "NYSTA - Statewide Ops.: disabled vehicle ,on the off ramp ,right lane blocked on I-190 - Niagara Thruway southbound at Before Exit N6 (I-190) - Elm St - Oak St starting 3:55 PM, 12/20/2026 [CARS NYSTA4-9371]",
-      "published": "Sun, 20 Dec 2026 15:55:20 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.874195,
-      "longitude": -78.859888
-    },
-    {
-      "type": "incident",
-      "title": "Taconic State Parkway southbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway southbound north of Exit 88 - NY 23; Town of Claverack (Claverack) right shoulder of 2 lanes blocked MM 89.1 CAD#101235080",
-      "published": "Sun, 20 Dec 2026 15:45:06 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.2267,
-      "longitude": -73.6303
-    },
-    {
-      "type": "incident",
-      "title": "New Jersey Turnpike northbound : Crash",
-      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike Inner Roadway northbound North of Interchange 9 - NJ 18 (New Brunswick) 1 Left lane of 3 lanes blocked",
-      "published": "Sun, 20 Dec 2026 15:33:48 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.4822040101074,
-      "longitude": -74.4019238209187
-    },
-    {
-      "type": "incident",
-      "title": "I-295 southbound : Crash with Injuries",
-      "description": "NJ DOT - STMC: Crash on I-295 Southbound At Exit 40 - NJ 38 (Mount Laurel Twp), 1 right lane of 4 lanes closed",
-      "published": "Sun, 20 Dec 2026 15:18:29 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 39.9680213928223,
-      "longitude": -74.9102401733398
-    },
-    {
-      "type": "incident",
-      "title": "US 202 southbound : Downed pole",
-      "description": "NJ DOT - STMC: Downed Pole/Wires on US 202 Southbound At CR 567/First Av (Raritan Boro), 1 right lane of 2 lanes, right shoulder closed",
-      "published": "Sun, 20 Dec 2026 12:23:38 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.5742835998535,
-      "longitude": -74.6414108276367
-    },
-    {
-      "type": "incident",
-      "title": "Korean Veterans Memorial Parkway southbound : Police department activity",
-      "description": "NYSDOT - Region 11: Police department activity on Korean Veterans Memorial Parkway southbound ramp from WAINWRIGHT AVE (New York) All lanes blocked",
-      "published": "Sun, 20 Dec 2026 04:40:27 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.5587617752421,
-      "longitude": -74.1732058417264
+      "latitude": 42.5501613074691,
+      "longitude": -75.4914950620137
     },
     {
       "type": "incident",
@@ -269,30 +215,21 @@
     },
     {
       "type": "construction",
-      "title": "US 20 both directions : Construction",
-      "description": "NYSDOT - Region 2: Construction, utility work on US 20 both directions between NY 26 (Eaton) and Lovejoy Road (Eaton) until 4:30 P.M. Motorists will encounter lane closures in both directions with flaggers in place",
-      "published": "Sun, 20 Dec 2026 07:30:28 -0500",
+      "title": "NY 13 southbound : Construction",
+      "description": "NYSDOT - Region 3: Construction , roadwork on NY 13 southbound between 3rd St (Ithaca) and Elmira Rd (Ithaca) All lanes of 2 lanes open until 6:00 PM ; Alternating lane closures",
+      "published": "Sun, 20 Dec 2026 19:00:09 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.9060091431542,
-      "longitude": -75.4870208144488
+      "latitude": 42.4483769178808,
+      "longitude": -76.5067408483657
     },
     {
       "type": "construction",
-      "title": "I-787 both directions : Construction",
-      "description": "NYSDOT TMC - Albany: Construction, bridge work on I-787 both directions Exit 7W; NY 378 westbound (Colonie) All lanes of 4 lanes open northbound 1 Right lane and shoulder of 4 lanes closed southbound until 5:00 PM",
-      "published": "Sun, 20 Dec 2026 10:00:11 -0500",
+      "title": "NY 7 westbound : Construction",
+      "description": "NYSDOT TMC - Albany: Construction , utility work on NY 7 westbound Burdett Avenue (Troy) 1 Right lane of 2 lanes closed until 6:00 AM",
+      "published": "Sun, 20 Dec 2026 19:00:09 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.7001069278678,
-      "longitude": -73.7080322624359
-    },
-    {
-      "type": "construction",
-      "title": "I-787 both directions : Construction",
-      "description": "NYSDOT TMC - Albany: Construction, bridge work on I-787 both directions Exit 9E; NY 7 eastbound (Colonie) All lanes of 2 lanes open northbound 1 Right lane and shoulder of 2 lanes closed southbound until 5:00 PM",
-      "published": "Sun, 20 Dec 2026 10:00:11 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.7385748515558,
-      "longitude": -73.6988234601169
+      "latitude": 42.7382795564126,
+      "longitude": -73.670116572279
     },
     {
       "type": "construction",
@@ -1162,8 +1099,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 15 records",
-    "construction": "available: 99 records",
+    "incidents": "available: 9 records",
+    "construction": "available: 98 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
