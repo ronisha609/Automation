@@ -1,30 +1,48 @@
 {
-  "generatedAt": "2026-12-20T16:11:33.343380+00:00",
+  "generatedAt": "2026-12-21T20:16:47.269901+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a crash or incident at US 1 both directions : Crash investigation (14.2 mi away). It's 38°F, Mostly Sunny, up to 44°.",
+  "text": "Good morning, Central New Jersey. Watch for a crash or incident at NJ 70 westbound (24.8 mi away) and 1 more nearby. It's 52°F, Sunny, up to 52°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "b701410de05f89b3",
+  "fingerprint": "733a60e0f1ee22f3",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Sunday, December 20",
+    "date": "Monday, December 21",
     "special": "",
     "weather": {
-      "now": "38°F, Mostly Sunny",
-      "low": 37,
-      "high": 44,
-      "maxRainChance": 7,
-      "wettestHour": "10 PM",
+      "now": "52°F, Sunny",
+      "low": 31,
+      "high": 52,
+      "maxRainChance": 0,
+      "wettestHour": "3 PM",
       "hoursCovered": 12
     },
     "weatherAlerts": [],
     "roads": [
       {
         "what": "crash or incident",
-        "where": "US 1 both directions : Crash investigation",
-        "detail": "NJ DOT - STMC: Crash on US 1 Both Directions At Raymond Rd (South Brunswick Twp), All lanes closed northbound; All lanes closed southbound",
-        "milesAway": 14.2
+        "where": "NJ 70 westbound",
+        "detail": "NJ DOT - TOC South: Crash on NJ 70 Westbound At I-295 (Cherry Hill Twp), right shoulder closed",
+        "milesAway": 24.8
+      },
+      {
+        "what": "closure",
+        "where": "US 130 northbound : Traffic Signal Down",
+        "detail": "NJ DOT - STMC: Traffic Signal Down on US 130 Northbound North of CR 679/Georges Rd (North Brunswick Twp), 1 right lane of 2 lanes, right shoulder closed",
+        "milesAway": 18.9
+      },
+      {
+        "what": "construction",
+        "where": "US 130 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on US 130 Northbound near North of I-295 (Bordentown Twp), Monday December 21, 2026 07:00 AM thru 04:00 PM, right shoulder",
+        "milesAway": 5.7
+      },
+      {
+        "what": "construction",
+        "where": "US 202 northbound",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday December 21, 2026 12:00 AM thru Sunday December 27, 2026 11:59 PM, left shoulder",
+        "milesAway": 22.9
       },
       {
         "what": "construction",
@@ -34,14 +52,14 @@
       },
       {
         "what": "construction",
-        "where": "NJ 18 northbound",
-        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound at CR 606/Milltown Rd (East Brunswick Twp) Continuous Friday September 11, 2026 11:00 PM thru Friday May 12, 2028 05:00 AM, ramp",
+        "where": "US 9 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on US 9 Southbound near North of Ryan Rd/Symmes Rd (Manalapan Twp), Monday December 21, 2026 07:00 AM thru 03:30 PM, right shoulder",
         "milesAway": 24.0
       }
     ],
     "roadCounts": {
-      "incidents": 1,
-      "construction": 2
+      "incidents": 2,
+      "construction": 6
     },
     "headlines": []
   },

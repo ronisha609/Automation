@@ -2,24 +2,48 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 50,
-    "briefsSent": 48,
+    "dayNumber": 51,
+    "briefsSent": 49,
     "writtenByAI": 0,
     "daysWith": {
-      "crash or closure": 24,
+      "crash or closure": 25,
       "weather alert": 10,
       "flooding": 7,
       "rain": 10,
-      "cold or frost": 16,
-      "construction": 46,
+      "cold or frost": 17,
+      "construction": 47,
       "quiet day": 0
     },
-    "screenshots": 48,
+    "screenshots": 49,
     "townRequests": 0,
     "areasCovered": 68,
     "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-21",
+      "sentAt": "2026-12-21T20:16:47.269901+00:00",
+      "message": "Good morning, Central New Jersey. Watch for a crash or incident at NJ 70 westbound (24.8 mi away) and 1 more nearby. It's 52°F, Sunny, up to 52°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "crash or closure",
+        "construction",
+        "cold or frost"
+      ],
+      "nearbyIncidents": 2,
+      "nearbyConstruction": 6,
+      "weatherAlerts": [],
+      "weather": {
+        "now": "52°F, Sunny",
+        "low": 31,
+        "high": 52,
+        "maxRainChance": 0,
+        "wettestHour": "3 PM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-21.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-20",
       "sentAt": "2026-12-20T16:11:33.343380+00:00",
