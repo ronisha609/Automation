@@ -1,65 +1,78 @@
 {
-  "generatedAt": "2026-12-21T20:16:47.269901+00:00",
+  "generatedAt": "2026-12-22T17:59:17.739133+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. Watch for a crash or incident at NJ 70 westbound (24.8 mi away) and 1 more nearby. It's 52°F, Sunny, up to 52°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. The weather service has a Flood Watch for parts of the area, so check it before you head out. Watch for a crash or incident at NJ 70 westbound (23.3 mi away). It's 46°F, Sunny, up to 48°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "733a60e0f1ee22f3",
+  "fingerprint": "5547d4e6c7ff3b3b",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Monday, December 21",
+    "date": "Tuesday, December 22",
     "special": "",
     "weather": {
-      "now": "52°F, Sunny",
-      "low": 31,
-      "high": 52,
-      "maxRainChance": 0,
-      "wettestHour": "3 PM",
+      "now": "46°F, Sunny",
+      "low": 34,
+      "high": 48,
+      "maxRainChance": 1,
+      "wettestHour": "12 PM",
       "hoursCovered": 12
     },
-    "weatherAlerts": [],
+    "weatherAlerts": [
+      {
+        "event": "Flood Watch",
+        "headline": "Flood Watch issued December 22 at 1:37AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
+      },
+      {
+        "event": "Flood Watch",
+        "headline": "Flood Watch issued December 22 at 1:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
+        "severity": "Severe",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
+      }
+    ],
     "roads": [
       {
         "what": "crash or incident",
         "where": "NJ 70 westbound",
-        "detail": "NJ DOT - TOC South: Crash on NJ 70 Westbound At I-295 (Cherry Hill Twp), right shoulder closed",
-        "milesAway": 24.8
+        "detail": "NJ DOT - TOC South: Crash on NJ 70 Westbound At Four Mile Circle (Southampton Twp), right shoulder closed",
+        "milesAway": 23.3
       },
       {
-        "what": "closure",
-        "where": "US 130 northbound : Traffic Signal Down",
-        "detail": "NJ DOT - STMC: Traffic Signal Down on US 130 Northbound North of CR 679/Georges Rd (North Brunswick Twp), 1 right lane of 2 lanes, right shoulder closed",
-        "milesAway": 18.9
+        "what": "construction",
+        "where": "NJ 129 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on NJ 129 near Third St (Trenton), Tuesday December 22, 2026 09:00 AM thru 02:00 PM, right lane closed",
+        "milesAway": 1.2
+      },
+      {
+        "what": "construction",
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound near north of Exit 69 - US 206 (Lawrence Twp), Tuesday December 22, 2026 10:00 AM thru 02:00 PM, right lane closed",
+        "milesAway": 4.8
+      },
+      {
+        "what": "construction",
+        "where": "I-295 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound near south of Exit 69 - US 206 (Lawrence Twp), Tuesday December 22, 2026 10:00 AM thru 03:00 PM, left lane closed",
+        "milesAway": 4.8
+      },
+      {
+        "what": "construction",
+        "where": "I-295 southbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 47 - CR 541/Burlington-Mount Holly Rd (Florence Twp) and North of Exit 19 - CR 656/Mantua-Grove Rd (West Deptford Twp), Tuesday De",
+        "milesAway": 10.9
       },
       {
         "what": "construction",
         "where": "US 130 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on US 130 Northbound near North of I-295 (Bordentown Twp), Monday December 21, 2026 07:00 AM thru 04:00 PM, right shoulder",
-        "milesAway": 5.7
-      },
-      {
-        "what": "construction",
-        "where": "US 202 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday December 21, 2026 12:00 AM thru Sunday December 27, 2026 11:59 PM, left shoulder",
-        "milesAway": 22.9
-      },
-      {
-        "what": "construction",
-        "where": "US 202 southbound",
-        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Thursday December 31, 2026 11:59 PM, left shoulder",
-        "milesAway": 23.2
-      },
-      {
-        "what": "construction",
-        "where": "US 9 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on US 9 Southbound near North of Ryan Rd/Symmes Rd (Manalapan Twp), Monday December 21, 2026 07:00 AM thru 03:30 PM, right shoulder",
-        "milesAway": 24.0
+        "detail": "NJDOT - STMC: Roadwork on US 130 Northbound between South of CR 522/Ridge Rd (South Brunswick Twp) and North of CR 522/Fresh Ponds Rd (South Brunswick Twp), Tuesday December 22, 2026 09:00 AM thru 03:",
+        "milesAway": 16.6
       }
     ],
     "roadCounts": {
-      "incidents": 2,
-      "construction": 6
+      "incidents": 1,
+      "construction": 15
     },
     "headlines": []
   },
