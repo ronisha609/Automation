@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:12:13.337314+00:00",
+  "generatedAt": "2026-12-23T07:44:55.646597+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,66 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-12-22T20:00:00-05:00",
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Partly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
-      {
-        "startTime": "2026-12-22T21:00:00-05:00",
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Clear",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
-      {
-        "startTime": "2026-12-22T22:00:00-05:00",
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Clear",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
-      {
-        "startTime": "2026-12-22T23:00:00-05:00",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Clear",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
-      {
-        "startTime": "2026-12-23T00:00:00-05:00",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Clear",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
-      {
-        "startTime": "2026-12-23T01:00:00-05:00",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Partly Cloudy",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "startTime": "2026-12-23T02:00:00-05:00",
         "temperature": 36,
@@ -127,10 +67,135 @@
         "shortForecast": "Mostly Cloudy",
         "probabilityOfPrecipitation": 4,
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2026-12-23T08:00:00-05:00",
+        "temperature": 48,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 6,
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2026-12-23T09:00:00-05:00",
+        "temperature": 52,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 8,
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2026-12-23T10:00:00-05:00",
+        "temperature": 56,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 10,
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2026-12-23T11:00:00-05:00",
+        "temperature": 59,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 11,
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2026-12-23T12:00:00-05:00",
+        "temperature": 62,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 14,
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2026-12-23T13:00:00-05:00",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "SE",
+        "shortForecast": "Cloudy",
+        "probabilityOfPrecipitation": 7,
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
       }
     ]
   },
   "alerts": [
+    {
+      "title": "Wind Advisory issued December 23 at 1:52AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+      "event": "Wind Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "area": "Middlesex",
+      "description": "* WHAT...South-southeast winds 20 to 30 mph with gusts up to 50 mph expected. * WHERE...Middlesex County. * WHEN...From 1 AM to 3 PM EST Thursday. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
+      "sent": "2026-12-23T01:52:00-05:00",
+      "expires": "2026-12-23T16:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Wind Advisory issued December 23 at 1:52AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+      "event": "Wind Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "area": "Inland Sussex; Delaware Beaches; Western Monmouth; Eastern Monmouth; Ocean; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington",
+      "description": "* WHAT...South-southeast winds 20 to 30 mph with gusts up to 50 mph expected. * WHERE...Portions of southern Delaware and central and southern New Jersey. * WHEN...From 1 AM to 3 PM EST Thursday. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
+      "sent": "2026-12-23T01:52:00-05:00",
+      "expires": "2026-12-23T16:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Flood Watch issued December 23 at 1:52AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of Delaware, including the following areas, Delaware Beaches, Inland Sussex, Kent and New Castle, northeast Maryland, including the following areas, Caroline, Kent MD, Queen Annes and Talbot, New Jersey, including the following areas, Atlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal Atlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester, Hunterdon, Mercer, Middlesex, Morris, Northwestern Burlington, Ocean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and Western Monmouth, and Pennsylvania, including the following areas, Berks, Carbon, Delaware, Eastern Chester, Eastern Montgomery, Lehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper Bucks, Western Chester and Western Montgomery. * WHEN...From this evening through Friday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. * ADDITIONAL DETAILS... - A strong frontal system will impact the region Wednesday evening into early Friday morning, bringing widespread rainfall of 2 to 4 inches with locally heavier amounts possible. - http://www.weather.gov/safety/flood",
+      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
+      "sent": "2026-12-23T01:52:00-05:00",
+      "expires": "2026-12-23T16:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Wind Advisory issued December 23 at 1:45AM EST until December 24 at 5:00PM EST by NWS Upton NY",
+      "event": "Wind Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "area": "Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union",
+      "description": "* WHAT...South winds 15 to 25 mph with gusts up to 50 mph expected. * WHERE...Eastern Bergen, Eastern Essex, Eastern Passaic, Eastern Union, Hudson, Western Bergen, Western Essex, and Western Union Counties. * WHEN...From 1 AM to 5 PM EST Thursday. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
+      "sent": "2026-12-23T01:45:00-05:00",
+      "expires": "2026-12-23T19:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Flood Watch issued December 23 at 1:42AM EST until December 25 at 7:00AM EST by NWS Upton NY",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Western Passaic; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Orange; Putnam; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey, including the following areas, Eastern Bergen, Eastern Essex, Eastern Passaic, Eastern Union, Hudson, Western Bergen, Western Essex, Western Passaic and Western Union, and southeast New York, including the following areas, Bronx, Kings (Brooklyn), New York (Manhattan), Northeast Suffolk, Northern Nassau, Northern Queens, Northern Westchester, Northwest Suffolk, Orange, Putnam, Richmond (Staten Island), Rockland, Southeast Suffolk, Southern Nassau, Southern Queens, Southern Westchester and Southwest Suffolk. * WHEN...From this evening through Friday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Area rivers, creeks, and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. * ADDITIONAL DETAILS... - A widespread 2 to 4 inches of rainfall, with localized amounts up to 6 inches, is expected to fall tonight through Christmas Day morning. This will bring the potential for both riverine flooding and flash flooding. - http://www.weather.gov/safety/flood",
+      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
+      "sent": "2026-12-23T01:42:00-05:00",
+      "expires": "2026-12-23T19:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
     {
       "title": "Coastal Flood Watch issued December 22 at 2:41PM EST until December 24 at 10:00AM EST by NWS Upton NY",
       "event": "Coastal Flood Watch",
@@ -169,146 +234,44 @@
       "expires": "2026-12-23T03:45:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": null
-    },
-    {
-      "title": "Flood Watch issued December 22 at 1:49PM EST until December 25 at 7:00AM EST by NWS Upton NY",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Western Passaic; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Orange; Putnam; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey, including the following areas, Eastern Bergen, Eastern Essex, Eastern Passaic, Eastern Union, Hudson, Western Bergen, Western Essex, Western Passaic and Western Union, and southeast New York, including the following areas, Bronx, Kings (Brooklyn), New York (Manhattan), Northeast Suffolk, Northern Nassau, Northern Queens, Northern Westchester, Northwest Suffolk, Orange, Putnam, Richmond (Staten Island), Rockland, Southeast Suffolk, Southern Nassau, Southern Queens, Southern Westchester and Southwest Suffolk. * WHEN...From Wednesday evening through Friday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Area rivers, creeks, and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. * ADDITIONAL DETAILS... - A widespread 2 to 4 inches of rainfall, with locally higher amounts, is expected to fall late Wednesday through Christmas Day morning. This will bring the potential for both riverine flooding and localized flash flooding. - http://www.weather.gov/safety/flood",
-      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
-      "sent": "2026-12-22T13:49:00-05:00",
-      "expires": "2026-12-23T04:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Wind Advisory issued December 22 at 1:48PM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-      "event": "Wind Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "area": "Inland Sussex; Delaware Beaches; Western Monmouth; Eastern Monmouth; Ocean; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington",
-      "description": "* WHAT...South-southeast winds 20 to 30 mph with gusts up to 50 mph expected. * WHERE...Portions of southern Delaware and central and southern New Jersey. * WHEN...From 1 AM to 3 PM EST Thursday. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
-      "sent": "2026-12-22T13:48:00-05:00",
-      "expires": "2026-12-23T04:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Flood Watch issued December 22 at 1:47PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of Delaware, including the following areas, Delaware Beaches, Inland Sussex, Kent and New Castle, northeast Maryland, including the following areas, Caroline, Kent MD, Queen Annes and Talbot, New Jersey, including the following areas, Atlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal Atlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester, Hunterdon, Mercer, Middlesex, Morris, Northwestern Burlington, Ocean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and Western Monmouth, and Pennsylvania, including the following areas, Berks, Carbon, Delaware, Eastern Chester, Eastern Montgomery, Lehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper Bucks, Western Chester and Western Montgomery. * WHEN...From Wednesday evening through Friday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. * ADDITIONAL DETAILS... - A strong frontal system will impact the region Wednesday evening into early Friday morning, bringing widespread rainfall of 2 to 4 inches with locally heavier amounts possible. - http://www.weather.gov/safety/flood",
-      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
-      "sent": "2026-12-22T13:47:00-05:00",
-      "expires": "2026-12-23T04:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
     }
   ],
   "traffic": [
     {
       "type": "incident",
-      "title": "I-495 westbound : Crash",
-      "description": "NYSDOT - Region 11: Crash on I-495 westbound at Exit 28 - Oceania Street / Francis Lewis Boulevard - WestBound Only (New York) 1 Left lane of 3 lanes blocked",
-      "published": "Tue, 22 Dec 2026 20:07:33 -0500",
+      "title": "I-295 northbound : Crash investigation",
+      "description": "NJ DOT - STMC: Crash on I-295 Northbound North of Exit 25 - NJ 47/Delsea Dr (Westville), 2 right lanes of 3 lanes closed",
+      "published": "Wed, 23 Dec 2026 01:50:38 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7463038062573,
-      "longitude": -73.7660948386306
+      "latitude": 39.8603286743164,
+      "longitude": -75.1186141967773
     },
     {
       "type": "incident",
-      "title": "CT 8S_X31_I84 unknown : Disabled vehicle",
-      "description": "ConnDOT: Crash on RT 8 Southbound Exit 30A To I-84 East Ramp. 1 lane is open. Reported Tuesday, December 22 at 8:04 pm.",
-      "published": "Tue, 22 Dec 2026 20:04:40 -0500",
+      "title": "NY 27 eastbound : Roving repairs",
+      "description": "NYSDOT - Region 10: Roving repairs on NY 27 eastbound between Hook Creek Boulevard (New York) and Grand Avenue (Hempstead) right shoulder blocked until 3:00 A.M.",
+      "published": "Wed, 23 Dec 2026 01:25:48 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.552255,
-      "longitude": -73.053757
-    },
-    {
-      "type": "incident",
-      "title": "Taconic State Parkway southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway southbound at Exit 4 - Bedford Road; NY 117 (Mount Pleasant) right shoulder of 3 lanes blocked MM 4.5 CAD #101422080",
-      "published": "Tue, 22 Dec 2026 19:54:52 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.1229,
-      "longitude": -73.8093
-    },
-    {
-      "type": "incident",
-      "title": "CT 15 northbound : Crash",
-      "description": "ConnDOT: RT 15 Northbound is congested between Exits 5 and 8 (2.8 miles) because of Crash (3 Vehicle) between Exits 8 and 9. The right lane is closed. Reported Tuesday, December 22 at 8:03 pm.",
-      "published": "Tue, 22 Dec 2026 20:03:35 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.100998,
-      "longitude": -73.57521
+      "latitude": 40.665351118412,
+      "longitude": -73.7298980260081
     },
     {
       "type": "incident",
       "title": "US 6 eastbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on US 6 eastbound at Branch Road (Southeast) right shoulder of 1 lane blocked CAD #101420080",
-      "published": "Tue, 22 Dec 2026 19:36:35 -0500",
+      "description": "NYSDOT - Region 8: Crash with property damage on US 6 eastbound at Baldwin Place Road (Somers) right shoulder of 2 lanes blocked NYS CAD: 101432080",
+      "published": "Wed, 23 Dec 2026 01:07:45 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.3851,
-      "longitude": -73.5746
+      "latitude": 41.3425,
+      "longitude": -73.7578
     },
     {
       "type": "incident",
-      "title": "I-87 - NYS Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at After Exit 15A (I-87) - Suffern (Rte 17N - Route 59) starting 7:35 PM, 12/22/2026 [CARS CAD-263560324]",
-      "published": "Tue, 22 Dec 2026 19:35:01 -0500",
+      "title": "NY 25A both directions : Watermain break",
+      "description": "NYSDOT - Region 10: Watermain break on NY 25A both directions at NEW ST (Huntington) 1 Center lane of 3 lanes closed until 5:30 A.M.",
+      "published": "Wed, 23 Dec 2026 02:34:54 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.134035,
-      "longitude": -74.168031
-    },
-    {
-      "type": "incident",
-      "title": "I-684 northbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on I-684 northbound south of Exit 9 E/W - I-84 - Danbury - Newburgh (Southeast) right shoulder of 3 lanes blocked MM 25.8 CAD # 101419080",
-      "published": "Tue, 22 Dec 2026 19:31:17 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.3648,
-      "longitude": -73.6279
-    },
-    {
-      "type": "incident",
-      "title": "New Jersey Turnpike northbound : Disabled tractor trailer",
-      "description": "NJ Turnpike Auth.: Disabled tractor trailer on New Jersey Turnpike Outer Roadway northbound North of Interchange 13 - I-278/Goethals Bridge (Elizabeth) 1 Right lane of 3 lanes blocked",
-      "published": "Tue, 22 Dec 2026 19:08:30 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.6484152005447,
-      "longitude": -74.2009624814786
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Crash with Injuries",
-      "description": "NYSTA - Statewide Ops.: injury crash on I-87 - NYS Thruway northbound at Before Exit 6A (I-87) - Ridge Hill Corporate Dr starting 6:55 PM, 12/22/2026 [CARS CAD-263560317]",
-      "published": "Tue, 22 Dec 2026 18:55:36 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.966959,
-      "longitude": -73.860738
-    },
-    {
-      "type": "incident",
-      "title": "NJ 208 northbound : Crash",
-      "description": "NJ DOT - STMC: Crash on NJ 208 Northbound At Maple Ave (Fair Lawn), All lanes closed",
-      "published": "Tue, 22 Dec 2026 17:27:19 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.9504013061523,
-      "longitude": -74.1373596191406
-    },
-    {
-      "type": "incident",
-      "title": "US 9 both directions : Crash",
-      "description": "NYSDOT TMC - Albany: Crash on US 9 both directions between Taddeo Rd (Malta) and Copper Ridge Road (Malta) All lanes closed",
-      "published": "Tue, 22 Dec 2026 19:37:48 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.9579030268188,
-      "longitude": -73.7903528385286
+      "latitude": 40.8710272027401,
+      "longitude": -73.4273696384521
     },
     {
       "type": "incident",
@@ -336,6 +299,735 @@
       "link": "https://511nj.org/",
       "latitude": 40.8567846997699,
       "longitude": -73.9734259635123
+    },
+    {
+      "type": "construction",
+      "title": "US 1 southbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on US 1 Southbound near Ford Av (Woodbridge Twp), Wednesday December 23, 2026 02:00 AM thru 03:30 AM, at least one lane closed, (2nd lane closed from 02:00 AM to 03:30 AM)",
+      "published": "Wed, 23 Dec 2026 02:00:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.5496139526367,
+      "longitude": -74.3227233886719
+    },
+    {
+      "type": "construction",
+      "title": "US 1 southbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on US 1 Southbound near Ford Av (Woodbridge Twp), Wednesday December 23, 2026 02:00 AM thru 03:30 AM, at least one lane closed",
+      "published": "Wed, 23 Dec 2026 02:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.5496139526367,
+      "longitude": -74.3227233886719
+    },
+    {
+      "type": "construction",
+      "title": "Queens Midtown Tunnel eastbound : Roadwork",
+      "description": "MTA Bridges & Tunnels: Roadwork, roadwork on Queens Midtown Tunnel South Tube eastbound Manhattan Side (Manhattan) to Queens Side (New York) 1 Left lane of 2 lanes closed",
+      "published": "Wed, 23 Dec 2026 00:54:26 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7475820131362,
+      "longitude": -73.9678202455754
+    },
+    {
+      "type": "construction",
+      "title": "I-678 northbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-678 northbound ramp to Exit 6 - Jamaica Avenue (New York) All lanes closed until 6:00 A.M.",
+      "published": "Wed, 23 Dec 2026 00:49:27 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6952308682527,
+      "longitude": -73.8122536227509
+    },
+    {
+      "type": "construction",
+      "title": "I-495 eastbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-495 Lower Level eastbound between 48th Street; Ramp (New York) and 58th Street (New York) 1 Right lane of 3 lanes closed until 6:00 A.M.",
+      "published": "Wed, 23 Dec 2026 00:38:35 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7320084997373,
+      "longitude": -73.9192418071929
+    },
+    {
+      "type": "construction",
+      "title": "I-90 - NYS Thruway eastbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,on the on ramp ,left lane closed on I-90 - NYS Thruway eastbound at Before Exit 46 (I-90) - Rochester - Corning (I-390) until 5:00 AM, 12/23/2026 [CARS CAD-263560389]",
+      "published": "Wed, 23 Dec 2026 00:14:27 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.047961,
+      "longitude": -77.651267
+    },
+    {
+      "type": "construction",
+      "title": "I-90 - NYS Thruway eastbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations on I-90 - NYS Thruway eastbound at Before Exit 46 (I-90) - Rochester - Corning (I-390) until 5:00 AM, 12/23/2026 [CARS CAD-263570003]",
+      "published": "Wed, 23 Dec 2026 00:13:31 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.047961,
+      "longitude": -77.651267
+    },
+    {
+      "type": "construction",
+      "title": "I-87 - NYS Thruway southbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,right lane closed on I-87 - NYS Thruway southbound from After Exit 16 (I-87) - Harriman (Rte 17N - US6) to Before Exit 16 (I-87) - Harriman (Rte 17N - US6) until 6:00 AM, 12/23/2026 [CARS CAD-263560387]",
+      "published": "Wed, 23 Dec 2026 00:09:11 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.315012,
+      "longitude": -74.116693
+    },
+    {
+      "type": "construction",
+      "title": "I-90 - NYS Thruway eastbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,left lane closed on I-90 - NYS Thruway eastbound from Before Exit 55 (I-90) - Orchard Pk (US 219) to After Exit 54 (I-90) - West Seneca (Rte 16) until 4:30 AM, 12/23/2026 [CARS CAD-263570002]",
+      "published": "Wed, 23 Dec 2026 00:09:37 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.83488,
+      "longitude": -78.793089
+    },
+    {
+      "type": "construction",
+      "title": "I-291 eastbound : Roadwork",
+      "description": "ConnDOT: Road Work on I-291 Eastbound before Exit 5 (5.0 miles) in effect today until 6:00 am. The right lane is closed. Reported Wednesday, December 23 at 12:07 am.",
+      "published": "Wed, 23 Dec 2026 00:07:27 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.818773,
+      "longitude": -72.666141
+    },
+    {
+      "type": "construction",
+      "title": "Queens Midtown Tunnel westbound : Roadwork",
+      "description": "MTA Bridges & Tunnels: Roadwork, roadwork on Queens Midtown Tunnel North Tube westbound Queens Side (New York) to Manhattan Side (Manhattan) 1 Left lane of 2 lanes closed",
+      "published": "Wed, 23 Dec 2026 00:04:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7415480504407,
+      "longitude": -73.9536645195902
+    },
+    {
+      "type": "construction",
+      "title": "I-190 - Niagara Thruway northbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,left lane closed on I-190 - Niagara Thruway northbound from Before Exit N12 (I-190) - Hamilton St - Amherst St to After Exit N14 (I-190) - Ontario St - Vulcan St until 6:00 AM, 12/23/2026 [CARS CAD-263560386]",
+      "published": "Tue, 22 Dec 2026 23:48:05 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.931707,
+      "longitude": -78.901136
+    },
+    {
+      "type": "construction",
+      "title": "Holland Tunnel westbound : Construction",
+      "description": "Port Authority NY/NJ: Construction , construction on Holland Tunnel North Tube westbound New York Side (New York) to New Jersey Side (Jersey City) 1 Left lane of 2 lanes closed until 5:30 AM",
+      "published": "Tue, 22 Dec 2026 23:42:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.726211,
+      "longitude": -74.011086
+    },
+    {
+      "type": "construction",
+      "title": "Verrazano-Narrows Bridge eastbound : Roadwork",
+      "description": "MTA Bridges & Tunnels: Roadwork, roadwork on Verrazano-Narrows Bridge eastbound ramp to Belt Pkwy Ramp Eastbound (New York) All lanes closed",
+      "published": "Tue, 22 Dec 2026 23:31:35 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.60892,
+      "longitude": -74.03437
+    },
+    {
+      "type": "construction",
+      "title": "Holland Tunnel eastbound : Construction",
+      "description": "Port Authority NY/NJ: Construction , construction on Holland Tunnel South Tube eastbound New Jersey Side (Jersey City) to New York Side (Manhattan) 1 Right lane of 2 lanes closed until 5:00 AM",
+      "published": "Tue, 22 Dec 2026 23:31:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.728725,
+      "longitude": -74.031617
+    },
+    {
+      "type": "construction",
+      "title": "NJ 4 eastbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on NJ 4 Eastbound between Hackensack Av (Hackensack) and River Rd (Teaneck Twp), Tuesday December 22, 2026 11:30 PM thru Wednesday December 23, 2026 05:00 AM, at least one lane closed",
+      "published": "Tue, 22 Dec 2026 23:30:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.905590057373,
+      "longitude": -74.0329055786133
+    },
+    {
+      "type": "construction",
+      "title": "NJ 4 eastbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on NJ 4 Eastbound near Hackensack Av (Hackensack), Tuesday December 22, 2026 11:30 PM thru Wednesday December 23, 2026 05:00 AM, at least one lane closed, (2nd lane closed from 11:30 PM to 05:00 AM)",
+      "published": "Tue, 22 Dec 2026 23:30:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.905590057373,
+      "longitude": -74.0329055786133
+    },
+    {
+      "type": "construction",
+      "title": "I-678 northbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-678 northbound between Exit 5 - 101st Avenue (New York) and Queens Boulevard; NY 25 (New York) 1 Right lane of 3 lanes closed until 6:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:27:15 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6951107902125,
+      "longitude": -73.8122729130656
+    },
+    {
+      "type": "construction",
+      "title": "I-678 southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-678 southbound between Roosevelt Avenue (New York) 2 Left lanes of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:24:35 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7572139627636,
+      "longitude": -73.838775265957
+    },
+    {
+      "type": "construction",
+      "title": "I-678 southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-678 southbound ramp from Exit 6 - Jamaica Avenue (New York) All lanes closed until 6:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:23:35 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6943806791468,
+      "longitude": -73.8122304527645
+    },
+    {
+      "type": "construction",
+      "title": "I-678 southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-678 southbound ramp to Hillside Avenue (New York) All lanes closed until 6:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:20:58 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7079220948216,
+      "longitude": -73.8196153354777
+    },
+    {
+      "type": "construction",
+      "title": "I-95 southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-95 southbound between Westchester Avenue (New York) and Rosedale Avenue; Ramp (New York) 1 Right lane of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:19:56 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8332360737357,
+      "longitude": -73.8602138285808
+    },
+    {
+      "type": "construction",
+      "title": "I-95 southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-95 southbound between Webster Avenue; US 1 (New York) and Monroe Avenue (New York) 1 Right lane of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:18:06 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8446318725211,
+      "longitude": -73.9024231050035
+    },
+    {
+      "type": "construction",
+      "title": "I-678 northbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-678 northbound at Northern Boulevard; NY 25A (New York) 2 Left lanes of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:17:04 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7623306372531,
+      "longitude": -73.8392103186266
+    },
+    {
+      "type": "construction",
+      "title": "I-95 northbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-95 northbound between Rosedale Avenue; Ramp (New York) and Exit 5A - White Plains Road (New York) 1 Right lane of 4 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:16:05 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8359567333787,
+      "longitude": -73.870175300204
+    },
+    {
+      "type": "construction",
+      "title": "I-95 southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-95 southbound between Marmion Avenue (New York) and Prospect Avenue (New York) 1 Right lane of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:14:45 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8416845835113,
+      "longitude": -73.8881262503203
+    },
+    {
+      "type": "construction",
+      "title": "Whitestone Expressway southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on Whitestone Expressway southbound at Seaver Way (New York) 1 Right lane of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:13:22 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.760892091664,
+      "longitude": -73.846047521532
+    },
+    {
+      "type": "construction",
+      "title": "I-495 eastbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-495 eastbound ramp to Exit 19 - Woodhaven Boulevard / Queens Boulevard (New York) All lanes closed until 6:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:10:46 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7281314822872,
+      "longitude": -73.8858229536969
+    },
+    {
+      "type": "construction",
+      "title": "Franklin D. Roosevelt Drive northbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on Franklin D. Roosevelt Drive northbound between East Houston Street (New York) and East 14th Street (New York) 2 Left lanes of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:06:33 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7186143386794,
+      "longitude": -73.9748981058113
+    },
+    {
+      "type": "construction",
+      "title": "Franklin D. Roosevelt Drive southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on Franklin D. Roosevelt Drive southbound between East 23rd Street (New York) and East 10th Street (New York) 2 Left lanes of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:05:23 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.735595885427,
+      "longitude": -73.9750198325915
+    },
+    {
+      "type": "construction",
+      "title": "Brooklyn Battery Tunnel northbound : Roadwork",
+      "description": "MTA Bridges & Tunnels: Roadwork, roadwork on Hugh L. Carey Tunnel East Tube northbound Brooklyn Side (Brooklyn) to Manhattan Side (Manhattan) All lanes closed two way traffic in west tunnel, drive with caution",
+      "published": "Tue, 22 Dec 2026 23:04:55 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6864627330549,
+      "longitude": -74.0077592664936
+    },
+    {
+      "type": "construction",
+      "title": "Grand Central Parkway westbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on Grand Central Parkway westbound between Bell Boulevard (New York) and Exit 21 - I-295 North Route 25 Hillside Avenue West (New York) 2 Right lanes of 4 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:02:41 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7284072222312,
+      "longitude": -73.75184444443
+    },
+    {
+      "type": "construction",
+      "title": "I-78 westbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on I-78 Westbound near East of Exit 29 - I-287/US 202/US 206 (Bedminster Twp), Tuesday December 22, 2026 11:00 PM thru Wednesday December 23, 2026 05:00 AM, right lane closed",
+      "published": "Tue, 22 Dec 2026 23:00:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6426734924316,
+      "longitude": -74.64453125
+    },
+    {
+      "type": "construction",
+      "title": "US 1 northbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on US 1 Northbound at North of Lafayette Av (Woodbridge Twp) Tuesday December 22, 2026 11:00 PM thru Wednesday December 23, 2026 06:00 AM, ramp",
+      "published": "Tue, 22 Dec 2026 23:00:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.5480194091797,
+      "longitude": -74.3256530761719
+    },
+    {
+      "type": "construction",
+      "title": "I-287 northbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on I-287 Northbound between South of Exit 8 - Possumtown Rd (Piscataway Twp) and North of Exit 10 - CR 527/Easton Ave (Franklin Twp), Tuesday December 22, 2026 09:00 PM thru Wednesday December 23, 2026 05:00 AM, at least one lane closed, (2nd lane closed from 11:00 PM to 05:00 AM)",
+      "published": "Tue, 22 Dec 2026 23:00:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.5560989379883,
+      "longitude": -74.4762420654297
+    },
+    {
+      "type": "construction",
+      "title": "I-195 westbound : Construction",
+      "description": "NJDOT - TOC South: Roadwork on I-195 Westbound at West of Exit 1 - US 206 (Hamilton Twp) Tuesday December 22, 2026 11:00 PM thru Wednesday December 23, 2026 05:00 AM, ramp",
+      "published": "Tue, 22 Dec 2026 23:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.1850891113281,
+      "longitude": -74.7085037231445
+    },
+    {
+      "type": "construction",
+      "title": "NJ 23 southbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on NJ 23 Southbound near South of US 46 (Wayne Twp), Tuesday December 22, 2026 11:00 PM thru Wednesday December 23, 2026 05:00 AM, left lane closed",
+      "published": "Tue, 22 Dec 2026 23:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8938102722168,
+      "longitude": -74.2503967285156
+    },
+    {
+      "type": "construction",
+      "title": "I-78 eastbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on I-78 Eastbound near West of Exit 4 - CR 637/Stewartsville-Bloomsbury Rd (Greenwich Twp), Tuesday December 22, 2026 08:00 PM thru Wednesday December 23, 2026 05:00 AM, at least one lane closed, (2nd lane closed from 11:00 PM to 04:00 AM)",
+      "published": "Tue, 22 Dec 2026 23:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6720809936523,
+      "longitude": -75.1199340820312
+    },
+    {
+      "type": "construction",
+      "title": "I-278 eastbound : Construction",
+      "description": "NYSDOT - Region 11: Construction on I-278 eastbound between START ROUTE I-278; New Jersey State Line (New York) and Exit 5 - Route 440 South Exit - West Shore Expressway (Staten Island) 2 Right lanes of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 23:04:05 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6316478688078,
+      "longitude": -74.190432226683
+    },
+    {
+      "type": "construction",
+      "title": "I-678 southbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-678 southbound between Exit 9 - NY 25 (New York) and Exit 8 - Main Street (New York) 1 Right lane of 3 lanes closed alternating lane closures until 6:00 A.M.",
+      "published": "Tue, 22 Dec 2026 22:55:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7104480282491,
+      "longitude": -73.8211750568621
+    },
+    {
+      "type": "construction",
+      "title": "I-678 northbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-678 northbound between Hillside Avenue (New York) and Queens Boulevard; NY 25 (New York) 1 Right lane of 4 lanes closed until 6:00 A.M.",
+      "published": "Tue, 22 Dec 2026 22:51:32 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7038234979438,
+      "longitude": -73.8169050152668
+    },
+    {
+      "type": "construction",
+      "title": "Lincoln Tunnel eastbound : Construction",
+      "description": "Port Authority NY/NJ: Construction , construction on Lincoln Tunnel South Tube eastbound New Jersey Side (Weehawken Twp) to New York Side (Manhattan) All lanes closed and detoured until 5:00 AM",
+      "published": "Tue, 22 Dec 2026 22:49:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.766753,
+      "longitude": -74.019892
+    },
+    {
+      "type": "construction",
+      "title": "Verrazano-Narrows Bridge eastbound : Roadwork",
+      "description": "MTA Bridges & Tunnels: Roadwork, roadwork on Verrazano-Narrows Bridge Upper Level eastbound Staten Island Plaza (New York) to Brooklyn Side (New York) All lanes closed",
+      "published": "Tue, 22 Dec 2026 22:41:35 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.601972817484,
+      "longitude": -74.0630151588912
+    },
+    {
+      "type": "construction",
+      "title": "NY 25A eastbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork on NY 25A eastbound between Rose Street (Smithtown) and Oakside Road (Smithtown) All lanes closed until 6:00 A.M.",
+      "published": "Tue, 22 Dec 2026 22:43:32 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8820710065021,
+      "longitude": -73.2206498699577
+    },
+    {
+      "type": "construction",
+      "title": "Meadowbrook State Parkway southbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork, roadwork on Meadowbrook State Parkway southbound between Exit - Northern State Parkway (North Hempstead) and Exit M1 - Old Country Road (Hempstead) 1 Right lane of 3 lanes closed until 3:00 A.M.",
+      "published": "Tue, 22 Dec 2026 22:36:21 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7512675190034,
+      "longitude": -73.6162962531672
+    },
+    {
+      "type": "construction",
+      "title": "NY 347 eastbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork, roadwork on NY 347 eastbound between Hallock Road (Lake Grove) and Nicolls Road; CR 97 (Brookhaven) 1 Right lane of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 22:32:44 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8724208715596,
+      "longitude": -73.1249112385321
+    },
+    {
+      "type": "construction",
+      "title": "I-495 eastbound : Construction",
+      "description": "NYSDOT - Region 11: Construction, construction on I-495 express lanes eastbound ramp from 71st Street (New York) All lanes closed until 6:00 A.M.",
+      "published": "Tue, 22 Dec 2026 22:13:43 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7273550879523,
+      "longitude": -73.8875716035275
+    },
+    {
+      "type": "construction",
+      "title": "Saw Mill River Parkway northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, pothole repair on Saw Mill River Parkway northbound between Exit 7 - Tuckahoe Road (Yonkers) and Exit 9 - Executive Boulevard (Yonkers) left lane closure until 5:00 A.M. Res 8-9 RW/32778309 - This work is weather permitting, Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 22:00:13 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.9531648679107,
+      "longitude": -73.8720405403424
+    },
+    {
+      "type": "construction",
+      "title": "I-84 westbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, construction on I-84 westbound ramp to Exit 68 - I-684 S/B (Southeast) ramp closed and detoured until 5:00 A.M. D265693/NIGHT/32670509 - RAMP CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 22:00:12 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.3890451248678,
+      "longitude": -73.5944622044725
+    },
+    {
+      "type": "construction",
+      "title": "I-684 northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, culvert repairs on I-684 northbound between Exit 6A - NY 22 / NY 138 (Lewisboro) and Exit 7 - NY 116 (North Salem) various lane closures until 7:00 A.M. D265186/B1077550/NIGHT/32881109 - This work is weather permitting, Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 22:00:14 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.3032156533813,
+      "longitude": -73.6745794155338
+    },
+    {
+      "type": "construction",
+      "title": "US 9 northbound : Construction",
+      "description": "NJDOT - TOC South: Roadwork on US 9 Northbound between North of Taylors Mills Rd (Manalapan Twp) and North of Gordons Corner Rd (Manalapan Twp), Tuesday December 22, 2026 10:00 PM thru Wednesday December 23, 2026 05:00 AM, right lane closed",
+      "published": "Tue, 22 Dec 2026 22:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.3045234680176,
+      "longitude": -74.3038330078125
+    },
+    {
+      "type": "construction",
+      "title": "NJ 24 eastbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on NJ 24 Eastbound between East of Exit 8 - Summit Ave/NJ 124 (Millburn Twp) and West of I-78 (Springfield Twp), Tuesday December 22, 2026 10:00 PM thru Wednesday December 23, 2026 06:00 AM, left lane closed",
+      "published": "Tue, 22 Dec 2026 22:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.726016998291,
+      "longitude": -74.3437118530273
+    },
+    {
+      "type": "construction",
+      "title": "George Washington Bridge eastbound : Construction",
+      "description": "Port Authority NY/NJ: Construction , bridge construction on George Washington Bridge Lower Level eastbound New Jersey Side (Fort Lee) to New York Side (New York) All lanes closed and detoured until 5:00 AM",
+      "published": "Tue, 22 Dec 2026 21:57:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.853142,
+      "longitude": -73.960737
+    },
+    {
+      "type": "construction",
+      "title": "I-90 - NYS Thruway westbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,right lane closed on I-90 - NYS Thruway westbound from Before Exit 42 (I-90) - Geneva (Rte 14) to After Exit 42 (I-90) - Geneva (Rte 14) until 5:00 AM, 12/23/2026 [CARS CAD-263560349]",
+      "published": "Wed, 23 Dec 2026 01:50:59 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.958865,
+      "longitude": -76.952685
+    },
+    {
+      "type": "construction",
+      "title": "I-95 - New England Thruway northbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,right and center lanes closed on I-95 - New England Thruway northbound from After Exit 18B (I-95) - White Plains to Before Exit 19 (I-95) - Rye - Playland Parkway until 6:00 AM, 12/23/2026 [CARS CAD-263560348]",
+      "published": "Tue, 22 Dec 2026 21:45:02 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.965573,
+      "longitude": -73.728794
+    },
+    {
+      "type": "construction",
+      "title": "George Washington Bridge westbound : Construction",
+      "description": "Port Authority NY/NJ: Construction, construction on George Washington Bridge Lower Level westbound New York Side (New York) to New Jersey Side (Fort Lee) All lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 21:28:43 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8502068199254,
+      "longitude": -73.9446691486513
+    },
+    {
+      "type": "construction",
+      "title": "New Jersey Turnpike/I-95 southbound : Roadwork",
+      "description": "NJ Turnpike Auth.: Roadwork, roadwork on New Jersey Turnpike/I-95 Local Lanes southbound North of Exit 72A (SB) - NJ 4 (Fort Lee) to South of Exit 72 (NB) - US 9W/US 1&9/US 46 (Englewood) 1 Left lane of 2 lanes closed for repairs until 4:00 A.M.",
+      "published": "Tue, 22 Dec 2026 21:23:04 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8587285618107,
+      "longitude": -73.9739718728795
+    },
+    {
+      "type": "construction",
+      "title": "Outerbridge Crossing both directions : Construction",
+      "description": "Port Authority NY/NJ: Construction, construction on Outerbridge Crossing both directions New York Side - Toll Plaza (Staten Island) 1 Right lane of 2 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 21:21:00 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.5253933502969,
+      "longitude": -74.236817083214
+    },
+    {
+      "type": "construction",
+      "title": "I-691E_X1B_S15 unknown : Roadwork",
+      "description": "ConnDOT: I-691 Eastbound Exit 1B To RT 15 South Ramp CLOSED because of Road Work. Reported Tuesday, December 22 at 9:04 pm.",
+      "published": "Tue, 22 Dec 2026 21:04:56 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.538863,
+      "longitude": -72.770775
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway northbound ramp to Exit 2 - NY 141 (Mount Pleasant) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32732509 - RAMP CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:00:53 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.1054864635345,
+      "longitude": -73.7970965526843
+    },
+    {
+      "type": "construction",
+      "title": "NJ 18 southbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on NJ 18 Southbound between South of West Ferris St (East Brunswick Twp) and South of CR 615/Main St (Old Bridge Twp), Tuesday December 22, 2026 09:00 PM thru Wednesday December 23, 2026 05:00 AM, right shoulder, moving operation",
+      "published": "Tue, 22 Dec 2026 21:01:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.4488067626953,
+      "longitude": -74.3969345092773
+    },
+    {
+      "type": "construction",
+      "title": "I-684 both directions : Construction",
+      "description": "NYSDOT - Region 8: Construction, construction on I-684 both directions between Exit 8 - Hardscrabble Road (North Salem) and Exit 9 E/W - I-84 (Southeast) left lane closure until 5:00 A.M. D265693/NIGHT/32871909 - INTERMITTENT ROAD CLOSURES - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:01:05 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.3524045369577,
+      "longitude": -73.6439478470261
+    },
+    {
+      "type": "construction",
+      "title": "Sprain Brook State Pkwy northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Sprain Brook State Pkwy northbound ramps to/from Bradhurst Avenue - NY 100 (Mount Pleasant) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32752809 - RAMPS CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:01:01 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0939309633095,
+      "longitude": -73.8029002695071
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway northbound ramp from Bronx River Parkway (North Castle) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32830809 - RAMP CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:00:59 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0699200264544,
+      "longitude": -73.7694218542129
+    },
+    {
+      "type": "construction",
+      "title": "Sprain Brook State Pkwy northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Sprain Brook State Pkwy northbound ramps to/from Grasslands Road - NY 100C (Greenburgh) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32826609 - RAMPS CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:00:56 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.071699988575,
+      "longitude": -73.8022640483538
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway both directions : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway both directions between Sprain Brook State Pkwy Merge (Mount Pleasant) and Exit 4 - NY 117 (Mount Pleasant) various lane closures until 5:00 P.M. D265686/NIGHT/32826009 - This work is weather permitting, Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:00:55 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.1028682480902,
+      "longitude": -73.7963221486206
+    },
+    {
+      "type": "construction",
+      "title": "Cross County Parkway eastbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, guard rail repairs on Cross County Parkway eastbound ramp to Exit 6 - Bronx River Parkway S/B (Mount Vernon) ramp closed and detoured until 6:00 A.M. WCDPW/NIGHT/32608309 - EXIT RAMP CLOSED - Motorists are advised to follow posted detour. This work is weather permitting. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:00:50 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.9282744971194,
+      "longitude": -73.8420231872925
+    },
+    {
+      "type": "construction",
+      "title": "Sprain Brook State Pkwy both directions : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Sprain Brook State Pkwy both directions between Exit - I-287 (Greenburgh) and Taconic State Parkway (Mount Pleasant) various lane closures until 5:00 A.M. D265686/NIGHT/32883409 - This work is weather permitting. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:01:06 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0669821239547,
+      "longitude": -73.805663744872
+    },
+    {
+      "type": "construction",
+      "title": "Taconic State Parkway northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway northbound ramp to Exit 3 - Saw Mill River Parkway (Mount Pleasant) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32871009 - RAMP CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:01:03 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.1081720769456,
+      "longitude": -73.7996360055519
+    },
+    {
+      "type": "construction",
+      "title": "NJ 88 westbound : Construction",
+      "description": "NJDOT - TOC South: Roadwork on NJ 88 Westbound near East of US 9 (Lakewood Twp), Tuesday December 22, 2026 09:00 PM thru Wednesday December 23, 2026 05:00 AM, closed",
+      "published": "Tue, 22 Dec 2026 21:01:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.0904502868652,
+      "longitude": -74.2087478637695
+    },
+    {
+      "type": "construction",
+      "title": "Sprain Brook State Pkwy northbound : Construction",
+      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Sprain Brook State Pkwy northbound ramps to/from W/B I-287 (Greenburgh) ramp closed and detoured until 5:00 A.M. D265686/NIGHT/32803909 - RAMPS CLOSED - Motorists are advised to follow posted detour. Plan travel accordingly; delays may exist",
+      "published": "Tue, 22 Dec 2026 21:00:58 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.0512010246158,
+      "longitude": -73.8095335067932
+    },
+    {
+      "type": "construction",
+      "title": "NJ 168 southbound : Construction",
+      "description": "NJDOT - TOC South: Roadwork on NJ 168 Southbound near CR 660/Valley Rd (Mount Ephraim), Tuesday December 22, 2026 09:00 PM thru Wednesday December 23, 2026 05:00 AM, closed",
+      "published": "Tue, 22 Dec 2026 21:00:17 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.8853912353516,
+      "longitude": -75.0877456665039
+    },
+    {
+      "type": "construction",
+      "title": "NJ 73 southbound : Construction",
+      "description": "NJDOT - TOC South: Roadwork on NJ 73 Southbound near South of NJ 90 (Cinnaminson Twp), Tuesday December 22, 2026 08:00 PM thru Wednesday December 23, 2026 06:00 AM, at least one lane closed, (2nd lane closed from 09:00 PM to 05:00 AM)",
+      "published": "Tue, 22 Dec 2026 21:00:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.9721984863281,
+      "longitude": -75.0077133178711
+    },
+    {
+      "type": "construction",
+      "title": "I-287 northbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on I-287 Northbound between South of Exit 8 - Possumtown Rd (Piscataway Twp) and North of Exit 10 - CR 527/Easton Ave (Franklin Twp), Tuesday December 22, 2026 09:00 PM thru Wednesday December 23, 2026 05:00 AM, at least one lane closed",
+      "published": "Tue, 22 Dec 2026 21:00:18 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.5560989379883,
+      "longitude": -74.4762420654297
+    },
+    {
+      "type": "construction",
+      "title": "I-76 westbound : Construction",
+      "description": "NJDOT - TOC South: Roadwork on I-76 Westbound near East of Exit 2 - I-676 (Gloucester City), Tuesday December 22, 2026 08:00 PM thru Wednesday December 23, 2026 05:00 AM, at least one lane closed, (2nd lane closed from 08:00 PM to 05:00 AM), (3rd lane closed from 09:00 PM to 04:00 AM)",
+      "published": "Tue, 22 Dec 2026 21:00:17 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.8983612060547,
+      "longitude": -75.1094055175781
+    },
+    {
+      "type": "construction",
+      "title": "NJ 73 southbound : Construction",
+      "description": "NJDOT - TOC South: Roadwork on NJ 73 Southbound near North of US 130 (Pennsauken Twp), Tuesday December 22, 2026 08:00 PM thru Wednesday December 23, 2026 06:00 AM, at least one lane closed, (2nd lane closed from 09:00 PM to 05:00 AM)",
+      "published": "Tue, 22 Dec 2026 21:00:17 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.9853439331055,
+      "longitude": -75.0193634033203
+    },
+    {
+      "type": "construction",
+      "title": "I-691 eastbound : Roadwork",
+      "description": "ConnDOT: Road Work on I-691 Eastbound between Exits 3 and 1B (2.5 miles) in effect today until Wednesday, December 23 at 6:00 am. The right and center lanes are closed. Reported Tuesday, December 22 at 8:53 pm.",
+      "published": "Tue, 22 Dec 2026 20:53:38 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.549674,
+      "longitude": -72.817076
+    },
+    {
+      "type": "construction",
+      "title": "NY 27 eastbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork on NY 27 eastbound between Exit 65 - Hamptons Bay Road; NY 24 (Southampton) and Exit 66 - North Shore Highway; CR 39; North Shore Road (Southampton) 1 Right lane of 3 lanes closed until 5:00 A.M.",
+      "published": "Tue, 22 Dec 2026 20:54:24 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8795724137931,
+      "longitude": -72.5366889655172
+    },
+    {
+      "type": "construction",
+      "title": "I-84W_X21_ON_2 unknown : Roadwork",
+      "description": "ConnDOT: I-84 Westbound Exit 21 ONRAMP CLOSED because of Road Work. Reported Tuesday, December 22 at 8:33 pm.",
+      "published": "Tue, 22 Dec 2026 20:33:19 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.551707,
+      "longitude": -73.043306
+    },
+    {
+      "type": "construction",
+      "title": "I-87 - NYS Thruway southbound : Construction",
+      "description": "NYSTA - Statewide Ops.: road maintenance operations ,right lane closed on I-87 - NYS Thruway southbound from Before Exit 21 (I-87) - Catskill (Rte 23) to Before Exit 21 (I-87) - Catskill (Rte 23) until 6:30 AM, 12/23/2026 [CARS CAD-263560334]",
+      "published": "Tue, 22 Dec 2026 20:18:49 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.243867,
+      "longitude": -73.892082
+    },
+    {
+      "type": "construction",
+      "title": "Southern State Parkway westbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork on Southern State Parkway westbound at Exit 43S - NY 111 (Islip) All lanes open Exit and entrance ramp closed Until 6AM",
+      "published": "Tue, 22 Dec 2026 20:15:38 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7557160507518,
+      "longitude": -73.2136003966215
     },
     {
       "type": "construction",
@@ -444,15 +1136,6 @@
       "link": "https://511nj.org/",
       "latitude": 40.3531684875488,
       "longitude": -74.3070220947266
-    },
-    {
-      "type": "construction",
-      "title": "Cross County Parkway eastbound : Construction",
-      "description": "Westchester Co. DPW: Construction , guard rail repairs on Cross County Parkway eastbound Exit ramp Exit 6; Bronx River Parkway (Yonkers) to Exit 6; Bronx River Parkway (Yonkers) All lanes closed until 6:00 AM",
-      "published": "Tue, 22 Dec 2026 20:00:11 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.928287,
-      "longitude": -73.842014
     },
     {
       "type": "construction",
@@ -646,8 +1329,8 @@
     {
       "type": "construction",
       "title": "I-84 westbound : Roadwork",
-      "description": "ConnDOT: Road Work on I-84 Westbound between Exits 21 and 19 (0.4 miles) in effect today until Wednesday, December 23 at 6:00 am. The left lane is closed. Reported Tuesday, December 22 at 7:41 pm.",
-      "published": "Tue, 22 Dec 2026 19:52:01 -0500",
+      "description": "ConnDOT: Road Work on I-84 Westbound between Exits 21 and 19 (0.4 miles) in effect today until Wednesday, December 23 at 6:00 am. The left and center lanes are closed. Reported Tuesday, December 22 at 7:41 pm.",
+      "published": "Tue, 22 Dec 2026 22:51:13 -0500",
       "link": "https://511nj.org/",
       "latitude": 41.551552,
       "longitude": -73.040526
@@ -665,7 +1348,7 @@
       "type": "construction",
       "title": "I-90 - NYS Thruway westbound : Construction",
       "description": "NYSTA - Statewide Ops.: road maintenance operations ,right lane closed on I-90 - NYS Thruway westbound from After Exit 39 (I-90) - State Fair (I-690) to After Exit 39 (I-90) - State Fair (I-690) until 6:00 AM, 12/23/2026 [CARS CAD-263560326]",
-      "published": "Tue, 22 Dec 2026 19:35:53 -0500",
+      "published": "Wed, 23 Dec 2026 01:49:50 -0500",
       "link": "https://511nj.org/",
       "latitude": 43.104936,
       "longitude": -76.295607
@@ -726,12 +1409,12 @@
     },
     {
       "type": "construction",
-      "title": "I-90 - NYS Thruway westbound : Construction",
-      "description": "NYSTA - Statewide Ops.: road maintenance operations ,right lane closed on I-90 - NYS Thruway westbound from After Exit 38 (I-90) - Liverpool (Rte 57) to After Exit 38 (I-90) - Liverpool (Rte 57) until 11:45 PM, 12/22/2026 [CARS CAD-263560226]",
-      "published": "Tue, 22 Dec 2026 14:29:28 -0500",
+      "title": "NJ 208 northbound : Emergency maintenance",
+      "description": "NJ DOT - STMC: Emergency Maintenance on NJ 208 Northbound At Maple Ave (Fair Lawn), 1 right lane of 2 lanes closed",
+      "published": "Wed, 23 Dec 2026 00:09:08 -0500",
       "link": "https://511nj.org/",
-      "latitude": 43.117439,
-      "longitude": -76.219318
+      "latitude": 40.9504013061523,
+      "longitude": -74.1373596191406
     },
     {
       "type": "construction",
@@ -750,15 +1433,6 @@
       "link": "https://511nj.org/",
       "latitude": 40.6971496272837,
       "longitude": -73.813926224956
-    },
-    {
-      "type": "construction",
-      "title": "TOWN LINE RD both directions : Construction",
-      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , construction on TOWN LINE RD both directions between BROOKSIDE DR (Southington) and RED STONE HL at CHIMNEY CREST LN (Bristol) All lanes of 1 lane open until 9:00 PM There may be lane and shoulder closures on Town Line Road and Red Stone Hill Road",
-      "published": "Tue, 22 Dec 2026 06:00:14 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.6497127490642,
-      "longitude": -72.8818944527624
     },
     {
       "type": "construction",
@@ -1520,8 +2194,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 14 records",
-    "construction": "available: 131 records",
+    "incidents": "available: 7 records",
+    "construction": "available: 210 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
