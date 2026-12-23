@@ -1,78 +1,102 @@
 {
-  "generatedAt": "2026-12-22T17:59:17.739133+00:00",
+  "generatedAt": "2026-12-23T17:55:22.358777+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. The weather service has a Flood Watch for parts of the area, so check it before you head out. Watch for a crash or incident at NJ 70 westbound (23.3 mi away). It's 46°F, Sunny, up to 48°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. The weather service has a Coastal Flood Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 16 construction zones could slow you down. It's 62°F, Mostly Cloudy, up to 65°. Rain is likely around 11 PM, so bring an umbrella.",
   "source": "rules",
-  "fingerprint": "5547d4e6c7ff3b3b",
+  "fingerprint": "bcdd02665fecd70e",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Tuesday, December 22",
+    "date": "Wednesday, December 23",
     "special": "",
     "weather": {
-      "now": "46°F, Sunny",
-      "low": 34,
-      "high": 48,
-      "maxRainChance": 1,
-      "wettestHour": "12 PM",
+      "now": "62°F, Mostly Cloudy",
+      "low": 60,
+      "high": 65,
+      "maxRainChance": 60,
+      "wettestHour": "11 PM",
       "hoursCovered": 12
     },
     "weatherAlerts": [
       {
+        "event": "Coastal Flood Advisory",
+        "headline": "Coastal Flood Advisory issued December 23 at 10:48AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
+        "severity": "Minor",
+        "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. T"
+      },
+      {
+        "event": "Coastal Flood Watch",
+        "headline": "Coastal Flood Watch issued December 23 at 10:48AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+        "severity": "Moderate",
+        "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case "
+      },
+      {
+        "event": "Wind Advisory",
+        "headline": "Wind Advisory issued December 23 at 1:52AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+        "severity": "Moderate",
+        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
+      },
+      {
+        "event": "Wind Advisory",
+        "headline": "Wind Advisory issued December 23 at 1:52AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+        "severity": "Moderate",
+        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
+      },
+      {
         "event": "Flood Watch",
-        "headline": "Flood Watch issued December 22 at 1:37AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+        "headline": "Flood Watch issued December 23 at 1:52AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
         "severity": "Severe",
         "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
       },
       {
         "event": "Flood Watch",
-        "headline": "Flood Watch issued December 22 at 1:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
+        "headline": "Flood Watch issued December 23 at 1:42AM EST until December 25 at 7:00AM EST by NWS Upton NY",
         "severity": "Severe",
         "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
       }
     ],
     "roads": [
       {
-        "what": "crash or incident",
-        "where": "NJ 70 westbound",
-        "detail": "NJ DOT - TOC South: Crash on NJ 70 Westbound At Four Mile Circle (Southampton Twp), right shoulder closed",
-        "milesAway": 23.3
-      },
-      {
         "what": "construction",
         "where": "NJ 129 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on NJ 129 near Third St (Trenton), Tuesday December 22, 2026 09:00 AM thru 02:00 PM, right lane closed",
+        "detail": "NJDOT - TOC South: Roadwork on NJ 129 near Third St (Trenton), Wednesday December 23, 2026 09:00 AM thru 02:00 PM, right lane closed",
         "milesAway": 1.2
       },
       {
         "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound near north of Exit 69 - US 206 (Lawrence Twp), Tuesday December 22, 2026 10:00 AM thru 02:00 PM, right lane closed",
-        "milesAway": 4.8
+        "where": "I-195 westbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-195 Westbound near East of Exit 2 - CR 524 (Hamilton Twp), Wednesday December 23, 2026 09:00 AM thru 03:00 PM, left lane closed",
+        "milesAway": 3.4
       },
       {
         "what": "construction",
         "where": "I-295 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound near south of Exit 69 - US 206 (Lawrence Twp), Tuesday December 22, 2026 10:00 AM thru 03:00 PM, left lane closed",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound near south of Exit 69 - US 206 (Lawrence Twp), Wednesday December 23, 2026 10:00 AM thru 03:00 PM, left lane closed",
         "milesAway": 4.8
       },
       {
         "what": "construction",
         "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 47 - CR 541/Burlington-Mount Holly Rd (Florence Twp) and North of Exit 19 - CR 656/Mantua-Grove Rd (West Deptford Twp), Tuesday De",
-        "milesAway": 10.9
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound near north of Exit 69 - US 206 (Lawrence Twp), Wednesday December 23, 2026 10:00 AM thru 02:00 PM, right lane closed",
+        "milesAway": 4.8
       },
       {
         "what": "construction",
         "where": "US 130 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 130 Northbound between South of CR 522/Ridge Rd (South Brunswick Twp) and North of CR 522/Fresh Ponds Rd (South Brunswick Twp), Tuesday December 22, 2026 09:00 AM thru 03:",
+        "detail": "NJDOT - STMC: Roadwork on US 130 Northbound between South of CR 522/Ridge Rd (South Brunswick Twp) and North of CR 522/Fresh Ponds Rd (South Brunswick Twp), Wednesday December 23, 2026 09:00 AM thru 0",
         "milesAway": 16.6
+      },
+      {
+        "what": "construction",
+        "where": "I-295 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound between Exit 43 - CR 838/Creek Rd (Mount Laurel Twp) and South of Exit 52 - Columbus Rd (Mansfield Twp), Wednesday December 23, 2026 07:00 AM thru 03:00",
+        "milesAway": 17.1
       }
     ],
     "roadCounts": {
-      "incidents": 1,
-      "construction": 15
+      "incidents": 0,
+      "construction": 16
     },
     "headlines": []
   },

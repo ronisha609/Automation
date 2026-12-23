@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:39:53.957987+00:00",
+  "generatedAt": "2026-12-23T17:55:06.122256+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,26 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-12-23T10:00:00-05:00",
-        "temperature": 56,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 3,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-23T11:00:00-05:00",
-        "temperature": 60,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 3,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "startTime": "2026-12-23T12:00:00-05:00",
         "temperature": 62,
@@ -127,10 +107,95 @@
         "shortForecast": "Chance Light Rain",
         "probabilityOfPrecipitation": 36,
         "icon": "https://api.weather.gov/icons/land/night/rain,40?size=small"
+      },
+      {
+        "startTime": "2026-12-23T22:00:00-05:00",
+        "temperature": 60,
+        "temperatureUnit": "F",
+        "windSpeed": "15 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Light Rain",
+        "probabilityOfPrecipitation": 49,
+        "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
+      },
+      {
+        "startTime": "2026-12-23T23:00:00-05:00",
+        "temperature": 60,
+        "temperatureUnit": "F",
+        "windSpeed": "15 mph",
+        "windDirection": "SE",
+        "shortForecast": "Light Rain Likely",
+        "probabilityOfPrecipitation": 60,
+        "icon": "https://api.weather.gov/icons/land/night/rain,60?size=small"
       }
     ]
   },
   "alerts": [
+    {
+      "title": "Coastal Flood Advisory issued December 23 at 10:48AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "area": "Inland Sussex; Delaware Beaches; Middlesex; Western Monmouth; Eastern Monmouth; Ocean; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington",
+      "description": "* WHAT...Up to one foot of inundation above ground level expected in low-lying areas near shorelines and tidal waterways. * WHERE...Portions of southern Delaware and central, northern and southern New Jersey. * WHEN...From 6 AM to noon EST Thursday. * IMPACTS...At this level, flooding begins on the most vulnerable roads in coastal and bayside communities, and along inland tidal waterways. Some partial or full road closures are possible.",
+      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-23T10:48:00-05:00",
+      "expires": "2026-12-24T00:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Watch issued December 23 at 10:48AM EST until December 24 at 1:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "area": "Cumberland",
+      "description": "* WHAT...One to two feet of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...Cumberland. * WHEN...From late tonight through Thursday afternoon. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur.",
+      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-23T10:48:00-05:00",
+      "expires": "2026-12-24T00:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Watch issued December 23 at 10:48AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "area": "New Castle; Salem",
+      "description": "* WHAT...Up to one foot of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...In Delaware, New Castle. In New Jersey, Salem. * WHEN...From Thursday morning through Thursday afternoon. * IMPACTS...At this level, flooding begins on the most vulnerable roads along tidal waterways. Some partial or full road closures are possible.",
+      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-23T10:48:00-05:00",
+      "expires": "2026-12-24T00:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Watch issued December 23 at 10:48AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "area": "Mercer; Northwestern Burlington; Lower Bucks",
+      "description": "* WHAT...Up to one foot of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Mercer and Northwestern Burlington. In Pennsylvania, Lower Bucks. * WHEN...From Thursday morning through Thursday afternoon. * IMPACTS...At this level, flooding begins on the most vulnerable roads along tidal waterways. Some partial or full road closures are possible.",
+      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-23T10:48:00-05:00",
+      "expires": "2026-12-24T00:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Watch issued December 23 at 10:48AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "area": "Gloucester; Camden; Delaware; Philadelphia",
+      "description": "* WHAT...Up to one foot of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Gloucester and Camden. In Pennsylvania, Delaware and Philadelphia. * WHEN...From Thursday morning through Thursday afternoon. * IMPACTS...At this level, flooding begins on the most vulnerable roads along tidal waterways. Some partial or full road closures are possible.",
+      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-23T10:48:00-05:00",
+      "expires": "2026-12-24T00:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
     {
       "title": "Wind Advisory issued December 23 at 8:51AM EST until December 24 at 5:00PM EST by NWS Upton NY",
       "event": "Wind Advisory",
@@ -141,71 +206,6 @@
       "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
       "sent": "2026-12-23T08:51:00-05:00",
       "expires": "2026-12-23T19:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Advisory issued December 23 at 4:08AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Advisory",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "area": "Inland Sussex; Delaware Beaches; Middlesex; Western Monmouth; Eastern Monmouth; Ocean; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington",
-      "description": "* WHAT...Up to one foot of inundation above ground level expected in low-lying areas near shorelines and tidal waterways. * WHERE...Portions of southern Delaware and central, northern and southern New Jersey. * WHEN...From 6 AM to noon EST Thursday. * IMPACTS...At this level, flooding begins on the most vulnerable roads in coastal and bayside communities, and along inland tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...Spotty minor flooding may occur with the Wednesday morning high tide cycle.",
-      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-23T04:08:00-05:00",
-      "expires": "2026-12-23T18:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Watch issued December 23 at 4:08AM EST until December 24 at 1:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "area": "Cumberland",
-      "description": "* WHAT...One to two feet of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...Cumberland. * WHEN...From late tonight through Thursday afternoon. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Spotty minor flooding may occur with the Wednesday morning high tide cycle.",
-      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-23T04:08:00-05:00",
-      "expires": "2026-12-23T18:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Watch issued December 23 at 4:08AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "area": "New Castle; Salem",
-      "description": "* WHAT...Up to one foot of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...In Delaware, New Castle. In New Jersey, Salem. * WHEN...From Thursday morning through Thursday afternoon. * IMPACTS...At this level, flooding begins on the most vulnerable roads along tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...Spotty minor flooding may occur with the Wednesday morning high tide cycle.",
-      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-23T04:08:00-05:00",
-      "expires": "2026-12-23T18:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Watch issued December 23 at 4:08AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "area": "Gloucester; Camden; Delaware; Philadelphia",
-      "description": "* WHAT...Up to one foot of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Gloucester and Camden. In Pennsylvania, Delaware and Philadelphia. * WHEN...From Thursday morning through Thursday afternoon. * IMPACTS...At this level, flooding begins on the most vulnerable roads along tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...Spotty minor flooding may occur with the Wednesday morning high tide cycle.",
-      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-23T04:08:00-05:00",
-      "expires": "2026-12-23T18:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Watch issued December 23 at 4:08AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "area": "Mercer; Northwestern Burlington; Lower Bucks",
-      "description": "* WHAT...Up to one foot of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Mercer and Northwestern Burlington. In Pennsylvania, Lower Bucks. * WHEN...From Thursday morning through Thursday afternoon. * IMPACTS...At this level, flooding begins on the most vulnerable roads along tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...Spotty minor flooding may occur with the Wednesday morning high tide cycle.",
-      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-23T04:08:00-05:00",
-      "expires": "2026-12-23T18:00:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": null
     },
@@ -278,21 +278,75 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "US 130 southbound : Crash with Injuries",
-      "description": "NJ DOT - TOC South: Crash on US 130 Southbound At Church Rd (Cinnaminson Twp), 2 left lanes of 3 lanes closed",
-      "published": "Wed, 23 Dec 2026 10:32:29 -0500",
+      "title": "Garden State Parkway northbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway northbound North of Exit 145 - I-280 (East Orange) right shoulder blocked",
+      "published": "Wed, 23 Dec 2026 12:49:13 -0500",
       "link": "https://511nj.org/",
-      "latitude": 39.989013671875,
-      "longitude": -75.0080261230469
+      "latitude": 40.7591266242578,
+      "longitude": -74.2088078003959
     },
     {
       "type": "incident",
-      "title": "7TH AVE southbound : Fire department activity",
-      "description": "NYSDOT - Region 11: Fire department activity on 7TH AVE southbound at W 30TH ST (New York) All lanes blocked",
-      "published": "Wed, 23 Dec 2026 10:32:02 -0500",
+      "title": "I-87 - NYS Thruway northbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at Before Exit 6 (I-87) - Yonkers - Bronxville - Tuckahoe Rd starting 12:46 PM, 12/23/2026 [CARS CAD-263570169]",
+      "published": "Wed, 23 Dec 2026 12:46:51 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7485348830262,
-      "longitude": -73.9923856494165
+      "latitude": 40.955394,
+      "longitude": -73.860908
+    },
+    {
+      "type": "incident",
+      "title": "Garden State Parkway northbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway northbound North of Union Toll Plaza (Hillside Twp) 1 Left lane of 5 lanes blocked",
+      "published": "Wed, 23 Dec 2026 12:45:33 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7056954996499,
+      "longitude": -74.2455222073939
+    },
+    {
+      "type": "incident",
+      "title": "Harlem River Drive northbound : Disabled vehicle",
+      "description": "NYSDOT - Region 11: Disabled vehicle on Harlem River Drive northbound ramp to I-95 Cross Bronx Expressway (New York) 1 Right lane of 2 lanes blocked",
+      "published": "Wed, 23 Dec 2026 12:41:11 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8403963444636,
+      "longitude": -73.9322437990629
+    },
+    {
+      "type": "incident",
+      "title": "I-395S_X6_OFF unknown : Crash",
+      "description": "ConnDOT: I-395 Southbound Exit 6 OFFRAMP CLOSED because of Crash. Reported Wednesday, December 23 at 12:38 pm.",
+      "published": "Wed, 23 Dec 2026 12:38:33 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.445928,
+      "longitude": -72.118264
+    },
+    {
+      "type": "incident",
+      "title": "I-278 westbound : Disabled vehicle",
+      "description": "NYSDOT - Region 11: Disabled vehicle on I-278 westbound at 58th Street (New York) 1 Right lane of 2 lanes blocked",
+      "published": "Wed, 23 Dec 2026 12:30:49 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.736476241655,
+      "longitude": -73.9091041271738
+    },
+    {
+      "type": "incident",
+      "title": "NJ 55 northbound : Crash investigation",
+      "description": "NJ DOT - TOC South: Crash on NJ 55 Northbound South of Exit 53 - Woodbury Glassboro Rd (Mantua Twp), 1 left lane of 2 lanes closed",
+      "published": "Wed, 23 Dec 2026 12:28:46 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.7455139160156,
+      "longitude": -75.1443023681641
+    },
+    {
+      "type": "incident",
+      "title": "I-278 eastbound : Emergency construction",
+      "description": "NYSDOT - Region 11: Emergency construction, emergency repairs on I-278 eastbound between 48th Street (New York) and 58th Street (New York) 1 Right lane of 3 lanes closed until further notice",
+      "published": "Wed, 23 Dec 2026 11:00:40 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7352240647761,
+      "longitude": -73.9184452874624
     },
     {
       "type": "incident",
@@ -422,48 +476,48 @@
     },
     {
       "type": "construction",
-      "title": "I-84 eastbound : Roadwork",
-      "description": "ConnDOT: Road Work on I-84 Eastbound between Exits 9 and 10 (3.8 miles) in effect today until 3:24 pm. The left lane is closed. Reported Wednesday, December 23 at 10:13 am.",
-      "published": "Wed, 23 Dec 2026 10:35:42 -0500",
+      "title": "I-495 eastbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork, roadwork on I-495 eastbound between Exit 70 - CR 111 (Brookhaven) and Exit 71 - Edwards Avenue; NY 24; Hampton Bays Road (Brookhaven) 2 Right lanes of 3 lanes closed",
+      "published": "Wed, 23 Dec 2026 12:39:05 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.423677,
-      "longitude": -73.357892
+      "latitude": 40.8707185303867,
+      "longitude": -72.8039080773481
     },
     {
       "type": "construction",
-      "title": "Hutchinson River Parkway [Westchester] northbound : Construction",
-      "description": "NYSDOT - Region 8: Construction, road maintenance operations on Hutchinson River Parkway [Westchester] northbound between Exit 6B - Cross County Parkway (Pelham) and Exit 13A/B - Mamaroneck Avenue (CR 8C) (White Plains) left lane closure until 12:00 P.M. Res 8-9 RW/32842809 - This is a moving operation. Plan travel accordingly; delays may exist",
-      "published": "Wed, 23 Dec 2026 10:30:06 -0500",
+      "title": "NJ 23 southbound : Construction",
+      "description": "NJDOT - STMC: Roadwork on NJ 23 Southbound between South of CR 695/Echo Lake Rd (West Milford Twp) and North of Paterson Hamburg Tpke (West Milford Twp), Wednesday December 23, 2026 12:00 PM thru 03:00 PM, right lane closed",
+      "published": "Wed, 23 Dec 2026 12:12:07 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.9211297331995,
-      "longitude": -73.8098493477226
+      "latitude": 41.0284690856934,
+      "longitude": -74.4150619506836
     },
     {
       "type": "construction",
-      "title": "CT 8 northbound : Roadwork",
-      "description": "ConnDOT: Road Work on RT 8 Northbound between Exits 14 and 15 (1.3 miles) in effect today until 3:30 pm. The right lane is closed. Reported Wednesday, December 23 at 10:24 am.",
-      "published": "Wed, 23 Dec 2026 10:24:52 -0500",
+      "title": "NY 347 westbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork on NY 347 westbound at Nicolls Road; CR 97 (Brookhaven) All lanes open until 3:00 P.M. up to two lanes closed for roving repairs",
+      "published": "Wed, 23 Dec 2026 12:32:33 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.336995,
-      "longitude": -73.092192
+      "latitude": 40.8829025,
+      "longitude": -73.106714
     },
     {
       "type": "construction",
-      "title": "I-91 southbound : Roadwork",
-      "description": "ConnDOT: Road Work on I-91 Southbound between Exits 30 and 29A (0.5 miles) in effect today until 3:30 pm. Expect lane closures. Reported Wednesday, December 23 at 10:20 am.",
-      "published": "Wed, 23 Dec 2026 10:21:07 -0500",
+      "title": "NY 107 southbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork, roadwork on NY 107 southbound between Hoaglands Lane (Oyster Bay) and Northern Boulevard; NY 25A (Oyster Bay) right shoulder blocked until 2:00 P.M.",
+      "published": "Wed, 23 Dec 2026 11:26:01 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.769667,
-      "longitude": -72.668615
+      "latitude": 40.8300899098165,
+      "longitude": -73.6036075674382
     },
     {
       "type": "construction",
-      "title": "I-90 - NYS Thruway eastbound : Construction",
-      "description": "NYSTA - Statewide Ops.: road maintenance operations ,left lane closed on I-90 - NYS Thruway eastbound from Before Exit 31 (I-90) - Utica (Rte 8 - Rte 12) to Before Exit 31 (I-90) - Utica (Rte 8 - Rte 12) until 2:30 PM, 12/23/2026 [CARS CAD-263570111]",
-      "published": "Wed, 23 Dec 2026 10:14:36 -0500",
+      "title": "CT 8 southbound : Roadwork",
+      "description": "ConnDOT: Road Work on RT 8 Southbound between Exits 15 and 13 (2.3 miles) in effect today until 3:30 pm. The right lane is closed. Reported Wednesday, December 23 at 10:24 am.",
+      "published": "Wed, 23 Dec 2026 12:35:54 -0500",
       "link": "https://511nj.org/",
-      "latitude": 43.103417,
-      "longitude": -75.164889
+      "latitude": 41.363612,
+      "longitude": -73.091938
     },
     {
       "type": "construction",
@@ -576,8 +630,8 @@
     {
       "type": "construction",
       "title": "NY 27 westbound : Roadwork",
-      "description": "NYSDOT - Region 10: Roadwork, roadwork on NY 27 service road westbound between Exit 62 - West Hampton Road; CR 111 (Brookhaven) and Exit 61 - Moriches-Riverhead Road; CR 51 (Brookhaven) 1 Left lane and shoulder of 2 lanes closed until 12:00 P.M.",
-      "published": "Wed, 23 Dec 2026 10:01:06 -0500",
+      "description": "NYSDOT - Region 10: Roadwork on NY 27 service road westbound between Exit 62 - West Hampton Road; CR 111 (Brookhaven) and Exit 61 - Moriches-Riverhead Road; CR 51 (Brookhaven) 1 Left lane and shoulder of 2 lanes closed until 2:30 P.M.",
+      "published": "Wed, 23 Dec 2026 12:18:00 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.8440686654804,
       "longitude": -72.7240407295374
@@ -971,15 +1025,6 @@
     },
     {
       "type": "construction",
-      "title": "I-87 Northway southbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , roadwork on I-87 Northway southbound between Twin Bridges; Town of Halfmoon; Town of Colonie Line (Colonie) and ADIRONDACK NORTHWAY at US-20 (Guilderland) 1 Left lane of 3 lanes closed until 12:00 PM",
-      "published": "Wed, 23 Dec 2026 09:30:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.790739,
-      "longitude": -73.760644
-    },
-    {
-      "type": "construction",
       "title": "NY 27 eastbound : Roadwork",
       "description": "NYSDOT - Region 10: Roadwork, roadwork on NY 27 eastbound east of Exit 65 - Hamptons Bay Road; NY 24 (Southampton) 1 Left lane of 2 lanes closed until 3:00 P.M.",
       "published": "Wed, 23 Dec 2026 09:27:39 -0500",
@@ -998,15 +1043,6 @@
     },
     {
       "type": "construction",
-      "title": "I-84 westbound : Roadwork",
-      "description": "ConnDOT: Road Work on I-84 Westbound between Exits 56 and 47 (2.4 miles) in effect today until 3:29 pm. The left lane is closed. Reported Wednesday, December 23 at 9:08 am.",
-      "published": "Wed, 23 Dec 2026 09:09:31 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.765637,
-      "longitude": -72.649481
-    },
-    {
-      "type": "construction",
       "title": "I-91 southbound : Roadwork",
       "description": "ConnDOT: Road Work on I-91 Southbound between Exits 42 and 40 (1.1 miles) in effect today until 3:31 pm. The left lane is closed. Reported Wednesday, December 23 at 9:01 am.",
       "published": "Wed, 23 Dec 2026 09:09:05 -0500",
@@ -1022,15 +1058,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.4110353957603,
       "longitude": -73.7863781443139
-    },
-    {
-      "type": "construction",
-      "title": "I-91 southbound : Roadwork",
-      "description": "ConnDOT: Road Work on I-91 Southbound between Exits 33 and 32 (1.2 miles) in effect today until 3:30 pm. The right shoulder is closed. Reported Wednesday, December 23 at 9:00 am.",
-      "published": "Wed, 23 Dec 2026 09:01:04 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.78989,
-      "longitude": -72.656359
     },
     {
       "type": "construction",
@@ -1121,15 +1148,6 @@
       "link": "https://511nj.org/",
       "latitude": 42.023806,
       "longitude": -72.5895
-    },
-    {
-      "type": "construction",
-      "title": "I-91 northbound : Roadwork",
-      "description": "ConnDOT: Road Work on I-91 Northbound between Exits 48 and 49 (1.5 miles) in effect today until 3:30 pm. The right lane is closed. Reported Wednesday, December 23 at 8:58 am.",
-      "published": "Wed, 23 Dec 2026 09:00:27 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.995597,
-      "longitude": -72.586254
     },
     {
       "type": "construction",
@@ -1943,15 +1961,6 @@
     },
     {
       "type": "construction",
-      "title": "G.E. Access Rd westbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , bridge work on G.E. Access Rd westbound under I-890 (Rotterdam) left shoulder of 3 lanes closed until 11:30 AM",
-      "published": "Wed, 23 Dec 2026 08:30:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.813699,
-      "longitude": -73.956518
-    },
-    {
-      "type": "construction",
       "title": "I-84 westbound : Roadwork",
       "description": "ConnDOT: Road Work on I-84 Westbound between Exits 68 and 67 (3.8 miles) in effect today until 3:30 pm. The right shoulder is closed. Reported Wednesday, December 23 at 8:22 am.",
       "published": "Wed, 23 Dec 2026 08:57:38 -0500",
@@ -1961,30 +1970,12 @@
     },
     {
       "type": "construction",
-      "title": "I-87 - NYS Thruway southbound : Construction",
-      "description": "NYSTA - Statewide Ops.: road maintenance operations ,right lane closed on I-87 - NYS Thruway southbound from After Exit 9 (I-87) - Tarrytown (Rte 9) to Governor Mario M. Cuomo Bridge until 12:30 PM, 12/23/2026 [CARS CAD-263570070]",
-      "published": "Wed, 23 Dec 2026 08:22:27 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.070194,
-      "longitude": -73.878303
-    },
-    {
-      "type": "construction",
       "title": "I-84 eastbound : Roadwork",
       "description": "ConnDOT: Road Work on I-84 Eastbound between Exits 59 and 60 (1.4 miles) in effect today until 3:30 pm. The right shoulder is closed. Reported Wednesday, December 23 at 8:14 am.",
       "published": "Wed, 23 Dec 2026 08:15:18 -0500",
       "link": "https://511nj.org/",
       "latitude": 41.771723,
       "longitude": -72.598533
-    },
-    {
-      "type": "construction",
-      "title": "I-87 - NYS Thruway northbound : Construction",
-      "description": "NYSTA - Statewide Ops.: road maintenance operations ,left lane closed on I-87 - NYS Thruway northbound from Before Exit 15 (I-87) - I-287S - Rte 17S to Before Exit 15 (I-87) - I-287S - Rte 17S until 1:30 PM, 12/23/2026 [CARS CAD-263570064]",
-      "published": "Wed, 23 Dec 2026 08:15:32 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.121753,
-      "longitude": -74.138137
     },
     {
       "type": "construction",
@@ -2066,24 +2057,6 @@
       "link": "https://511nj.org/",
       "latitude": 42.5208949887354,
       "longitude": -76.2802079484653
-    },
-    {
-      "type": "construction",
-      "title": "NJ 168 northbound : Construction",
-      "description": "NJDOT - TOC South: Roadwork on NJ 168 Northbound near CR 673/College Dr (Washington Twp), Wednesday December 23, 2026 08:00 AM thru 12:00 PM, right shoulder",
-      "published": "Wed, 23 Dec 2026 08:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 39.7788848876953,
-      "longitude": -75.0531692504883
-    },
-    {
-      "type": "construction",
-      "title": "NJ 35 northbound : Construction",
-      "description": "NJDOT - TOC South: Roadwork on NJ 35 Northbound between South of Industrial Way (Ocean Twp) and North of CR 547/Wyckoff Rd (Eatontown), Wednesday December 23, 2026 08:00 AM thru 12:00 PM, left lane closed, moving operation",
-      "published": "Wed, 23 Dec 2026 08:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.2723503112793,
-      "longitude": -74.0428848266602
     },
     {
       "type": "construction",
@@ -2264,15 +2237,6 @@
       "link": "https://511nj.org/",
       "latitude": 42.336541,
       "longitude": -77.665294
-    },
-    {
-      "type": "construction",
-      "title": "I-890 eastbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , tree trimming on I-890 eastbound between Exit 6; Michigan Avenue (Schenectady) and Exit 7; NY 7 (Rotterdam) right shoulder of 4 lanes closed until 12:00 PM",
-      "published": "Wed, 23 Dec 2026 07:30:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.796239,
-      "longitude": -73.928827
     },
     {
       "type": "construction",
@@ -2717,15 +2681,6 @@
     },
     {
       "type": "construction",
-      "title": "NY 9L both directions : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , tree trimming on NY 9L both directions between Sunnyside Rd (Queensbury) and Jenkinsville Rd (Queensbury) All lanes of 1 lane open until 12:00 PM alternating lane closures",
-      "published": "Wed, 23 Dec 2026 06:30:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.3756008554639,
-      "longitude": -73.6288959020347
-    },
-    {
-      "type": "construction",
       "title": "NY 17 [Tioga] westbound : Roadwork",
       "description": "NYSDOT - Region 9: Roadwork on NY 17 [Tioga] westbound before Exit 61 (Waverly) right lane blocked Guidewire repair 12/23 from 8am 2:30pm. This work is weather dependent, no flagger present. IR- 12239090",
       "published": "Wed, 23 Dec 2026 06:07:45 -0500",
@@ -2795,15 +2750,6 @@
       "link": "https://511nj.org/",
       "latitude": 40.6091426249431,
       "longitude": -74.0368851469197
-    },
-    {
-      "type": "construction",
-      "title": "Verrazano-Narrows Bridge westbound : Roadwork",
-      "description": "MTA Bridges & Tunnels: Roadwork, roadwork on Verrazano-Narrows Bridge Lower Level westbound Brooklyn Side (New York) to Staten Island Approach (New York) 1 Right lane of 3 lanes closed",
-      "published": "Wed, 23 Dec 2026 05:30:59 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.6089893829663,
-      "longitude": -74.0375379096559
     },
     {
       "type": "construction",
@@ -3574,8 +3520,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 16 records",
-    "construction": "available: 350 records",
+    "incidents": "available: 22 records",
+    "construction": "available: 338 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
