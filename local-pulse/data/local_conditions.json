@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:18:40.079424+00:00",
+  "generatedAt": "2026-12-24T17:47:04.522372+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,16 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-12-24T11:00:00-05:00",
-        "temperature": 66,
-        "temperatureUnit": "F",
-        "windSpeed": "15 mph",
-        "windDirection": "S",
-        "shortForecast": "Rain",
-        "probabilityOfPrecipitation": 78,
-        "icon": "https://api.weather.gov/icons/land/day/rain,80?size=small"
-      },
       {
         "startTime": "2026-12-24T12:00:00-05:00",
         "temperature": 66,
@@ -127,10 +117,282 @@
         "shortForecast": "Light Rain",
         "probabilityOfPrecipitation": 99,
         "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
+      },
+      {
+        "startTime": "2026-12-24T23:00:00-05:00",
+        "temperature": 51,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "NW",
+        "shortForecast": "Light Rain",
+        "probabilityOfPrecipitation": 87,
+        "icon": "https://api.weather.gov/icons/land/night/rain,90?size=small"
       }
     ]
   },
   "alerts": [
+    {
+      "title": "Flood Warning issued December 24 at 12:35PM EST until December 25 at 4:00AM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Hunterdon, NJ; Somerset, NJ",
+      "description": "...The National Weather Service in Mount Holly has issued a Flood Warning for the following rivers in New Jersey... South Branch Raritan River At Stanton affecting Somerset and Hunterdon Counties. For the Raritan River...including Stanton...Minor flooding is forecast. * WHAT...Minor flooding is forecast. * WHERE...South Branch Raritan River at Stanton. * WHEN...From this afternoon to late tonight. * IMPACTS...At 8.0 feet, Right bank and approach to bridge is flooded. * ADDITIONAL DETAILS... - At 12:00 PM EST Thursday the stage was 7.9 feet and rising. - Forecast...The river is expected to rise to a crest of 8.2 feet this evening. It will then fall below flood stage late this evening. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 8.2 feet on 10/29/2003. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 1245 AM EST.",
+      "sent": "2026-12-24T12:35:00-05:00",
+      "expires": "2026-12-25T00:45:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.96,
+              40.61
+            ],
+            [
+              -74.88,
+              40.63
+            ],
+            [
+              -74.81,
+              40.55
+            ],
+            [
+              -74.74,
+              40.53
+            ],
+            [
+              -74.75,
+              40.46
+            ],
+            [
+              -74.87,
+              40.5
+            ],
+            [
+              -74.96,
+              40.61
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 12:29PM EST until December 25 at 4:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Mercer, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Assunpink Creek At Trenton affecting Mercer County. For the Assunpink Creek...including Trenton...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Assunpink Creek at Trenton. * WHEN...Until Friday afternoon. * IMPACTS...At 9.0 feet, Mulberry Street begins to flood. * ADDITIONAL DETAILS... - At 12:15 PM EST Thursday the stage was 8.8 feet and rising. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 12:15 PM EST Thursday was 8.8 feet. - Forecast...The river is expected to rise to a crest of 9.4 feet this evening. It will then fall below flood stage late tomorrow morning. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 9.4 feet on 03/14/2010. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 1230 AM EST.",
+      "sent": "2026-12-24T12:29:00-05:00",
+      "expires": "2026-12-25T00:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.79,
+              40.23
+            ],
+            [
+              -74.72,
+              40.27
+            ],
+            [
+              -74.69,
+              40.25
+            ],
+            [
+              -74.68,
+              40.22
+            ],
+            [
+              -74.75,
+              40.18
+            ],
+            [
+              -74.76,
+              40.21
+            ],
+            [
+              -74.79,
+              40.23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 1:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Kent; Cumberland",
+      "description": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...In Delaware, Kent. In New Jersey, Cumberland. * WHEN...Until 1 PM EST this afternoon. * IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure will be inundated. Some shoreline erosion will occur. * ADDITIONAL DETAILS...Southeasterly winds will trap water in any back bay areas until the winds turn northerly impacting some of the beach communities. Water may reach areas normally protected by dunes as the recent storms in September and Thanksgiving have caused areas of dune erosion. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
+      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-24T12:05:00-05:00",
+      "expires": "2026-12-24T13:15:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "New Castle; Salem",
+      "description": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...In Delaware, New Castle. In New Jersey, Salem. * WHEN...Until 2 PM EST this afternoon. * IMPACTS...At this level, flooding begins on the most vulnerable roads along tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...Southeasterly winds will push water into the northern portion of the Delaware Bay and funnel into the upper bay and tributaries. Water may reach areas normally protected by dunes as the recent storms in September and Thanksgiving have caused areas of dune erosion. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
+      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-24T12:05:00-05:00",
+      "expires": "2026-12-24T14:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Advisory issued December 24 at 12:05PM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "area": "Ocean; Coastal Ocean",
+      "description": "* WHAT...Up to one foot of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...Ocean and Coastal Ocean. * WHEN...Until 5 PM EST Friday. * IMPACTS...Flooding of lots, parks, and roads with only isolated road closures expected. * ADDITIONAL DETAILS...As water levels increase into Barnegat Bay the upper portions of the Bay may experience higher impact flooding as the water is pushed onshore. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen.",
+      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-24T12:05:00-05:00",
+      "expires": "2026-12-25T01:15:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Mercer; Northwestern Burlington; Lower Bucks",
+      "description": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Mercer and Northwestern Burlington. In Pennsylvania, Lower Bucks. * WHEN...Until 5 PM EST this afternoon. * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some roads become impassable. Minor damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Southeasterly winds will push water into the Delaware Bay causing the water levels to funnel into the narrow portions of the Delaware River. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
+      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-24T12:05:00-05:00",
+      "expires": "2026-12-24T17:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Gloucester; Camden; Delaware; Philadelphia",
+      "description": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Gloucester and Camden. In Pennsylvania, Delaware and Philadelphia. * WHEN...Until 5 PM EST this afternoon. * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some roads become impassable. Minor damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Southeasterly winds will push water into the Delaware Bay causing the water levels to funnel into the narrow portions of the Delaware River. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
+      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-24T12:05:00-05:00",
+      "expires": "2026-12-24T17:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Flash Flood Warning issued December 24 at 11:41AM EST until December 24 at 1:45PM EST by NWS Upton NY",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Fairfield, CT; New Haven, CT; Bergen, NJ; Essex, NJ; Hudson, NJ; Passaic, NJ; Union, NJ; Orange, NY; Putnam, NY; Rockland, NY; Westchester, NY",
+      "description": "FFWOKX The National Weather Service in Upton has extended the * Flash Flood Warning for... Fairfield County in southern Connecticut... Southwestern New Haven County in southern Connecticut... Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Passaic County in northeastern New Jersey... Union County in northeastern New Jersey... Southeastern Orange County in southeastern New York... Putnam County in southeastern New York... Rockland County in southeastern New York... Westchester County in southeastern New York... * Until 145 PM EST. * At 1141 AM EST, Rainfall rates will decrease for the next few hours. The considerable flash flood warning will be extended though 145 pm, as emergency management has reported numerous road closures due to flooding, and continued rises of rivers and streams are expected. Between 2 and 4 inches of rain have fallen. The expected rainfall rate is 0.10 to 0.25 inches in 1 hour. Additional rainfall amounts up to 1 inch are possible in the warned area through 2pm. Flash flooding is ongoing. HAZARD...Life threatening flash flooding. Heavy rain producing flash flooding. SOURCE...Emergency management reported. IMPACT...Life threatening flash flooding of creeks and streams, urban areas, highways, streets and underpasses. * Some locations that will continue to experience flash flooding include... Newark, Yonkers, Paterson, Bridgeport, New Haven, Elizabeth, Stamford, Norwalk, Danbury, New Rochelle, Passaic, White Plains, Highland Falls, Wayne, Milford and Plainfield.",
+      "instruction": "Move to higher ground now! This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order. Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Excessive runoff from heavy rainfall will cause flooding of urban areas, highways, streets and underpasses as well as other drainage areas and low lying spots. If you are in a basement, be prepared to move to a higher floor. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
+      "sent": "2026-12-24T11:41:00-05:00",
+      "expires": "2026-12-24T13:45:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.36,
+              40.75
+            ],
+            [
+              -74.33,
+              40.91
+            ],
+            [
+              -74.27,
+              40.91
+            ],
+            [
+              -74.3,
+              41
+            ],
+            [
+              -74.5,
+              41.03
+            ],
+            [
+              -74.5,
+              41.09
+            ],
+            [
+              -73.92,
+              41.49
+            ],
+            [
+              -73.53,
+              41.53
+            ],
+            [
+              -73.51,
+              41.67
+            ],
+            [
+              -73.44,
+              41.49
+            ],
+            [
+              -73.31,
+              41.47
+            ],
+            [
+              -73.33,
+              41.49
+            ],
+            [
+              -73.2,
+              41.51
+            ],
+            [
+              -72.95,
+              41.3
+            ],
+            [
+              -73.79,
+              40.92
+            ],
+            [
+              -73.92,
+              40.92
+            ],
+            [
+              -74.21,
+              40.59
+            ],
+            [
+              -74.46,
+              40.6
+            ],
+            [
+              -74.4,
+              40.66
+            ],
+            [
+              -74.46,
+              40.67
+            ],
+            [
+              -74.36,
+              40.75
+            ]
+          ]
+        ]
+      }
+    },
     {
       "title": "Flood Warning issued December 24 at 11:06AM EST until December 24 at 1:30PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
@@ -924,53 +1186,6 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 9:48AM EST until December 25 at 4:00PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Mercer, NJ",
-      "description": "...The National Weather Service in Mount Holly has issued a Flood Warning for the following rivers in New Jersey... Assunpink Creek At Trenton affecting Mercer County. For the Assunpink Creek...including Trenton...Minor flooding is forecast. * WHAT...Minor flooding is forecast. * WHERE...Assunpink Creek at Trenton. * WHEN...Until Friday afternoon. * IMPACTS...At 9.0 feet, Mulberry Street begins to flood. * ADDITIONAL DETAILS... - At 9:15 AM EST Thursday the stage was 7.8 feet and rising. - Bankfull stage is 7.0 feet. - Forecast...The river is expected to rise above flood stage late this morning to a crest of 9.4 feet this evening. It will then fall below flood stage late tomorrow morning. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 9.4 feet on 03/14/2010. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 1000 PM EST.",
-      "sent": "2026-12-24T09:48:00-05:00",
-      "expires": "2026-12-24T22:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.79,
-              40.23
-            ],
-            [
-              -74.72,
-              40.27
-            ],
-            [
-              -74.69,
-              40.25
-            ],
-            [
-              -74.68,
-              40.22
-            ],
-            [
-              -74.75,
-              40.18
-            ],
-            [
-              -74.76,
-              40.21
-            ],
-            [
-              -74.79,
-              40.23
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "title": "Flood Warning issued December 24 at 9:44AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1212,187 +1427,6 @@
       }
     },
     {
-      "title": "Flash Flood Warning issued December 24 at 8:46AM EST until December 24 at 11:45AM EST by NWS Upton NY",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Fairfield, CT; New Haven, CT; Bergen, NJ; Essex, NJ; Hudson, NJ; Passaic, NJ; Union, NJ; Orange, NY; Putnam, NY; Rockland, NY; Westchester, NY",
-      "description": "FFWOKX The National Weather Service in Upton has extended the * Flash Flood Warning for... Fairfield County in southern Connecticut... Southwestern New Haven County in southern Connecticut... Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Passaic County in northeastern New Jersey... Union County in northeastern New Jersey... Southeastern Orange County in southeastern New York... Putnam County in southeastern New York... Rockland County in southeastern New York... Westchester County in southeastern New York... * Until 1145 AM EST. * At 846 AM EST, Doppler radar and automated rain gauges indicated that heavy rain was falling across the warned area. Between 1.5 and 3 inches of rain have fallen. Rapid rises are being noted on area small river and streams. The expected rainfall rate is 0.5 to 1 inch in 1 hour. Additional rainfall amounts of 1 to 3 inches are possible in the warned area through midday. Flash flooding is ongoing or expected to begin shortly. HAZARD...Life threatening flash flooding. Heavy rain producing flash flooding. SOURCE...Radar and automated gauges. IMPACT...Life threatening flash flooding of creeks and streams, urban areas, highways, streets and underpasses. * Some locations that will experience flash flooding include... Newark, Yonkers, Paterson, Bridgeport, New Haven, Elizabeth, Stamford, Norwalk, Danbury, New Rochelle, Passaic, White Plains, Wayne, Milford and Plainfield.",
-      "instruction": "Move to higher ground now! This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order. Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Excessive runoff from heavy rainfall will cause flooding of urban areas, highways, streets and underpasses as well as other drainage areas and low lying spots. If you are in a basement, be prepared to move to a higher floor. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
-      "sent": "2026-12-24T08:46:00-05:00",
-      "expires": "2026-12-24T11:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.36,
-              40.75
-            ],
-            [
-              -74.33,
-              40.91
-            ],
-            [
-              -74.27,
-              40.91
-            ],
-            [
-              -74.3,
-              41
-            ],
-            [
-              -74.5,
-              41.03
-            ],
-            [
-              -74.5,
-              41.09
-            ],
-            [
-              -73.92,
-              41.49
-            ],
-            [
-              -73.53,
-              41.53
-            ],
-            [
-              -73.51,
-              41.67
-            ],
-            [
-              -73.44,
-              41.49
-            ],
-            [
-              -73.31,
-              41.47
-            ],
-            [
-              -73.33,
-              41.49
-            ],
-            [
-              -73.2,
-              41.51
-            ],
-            [
-              -72.95,
-              41.3
-            ],
-            [
-              -73.79,
-              40.92
-            ],
-            [
-              -73.92,
-              40.92
-            ],
-            [
-              -74.21,
-              40.59
-            ],
-            [
-              -74.46,
-              40.6
-            ],
-            [
-              -74.4,
-              40.66
-            ],
-            [
-              -74.46,
-              40.67
-            ],
-            [
-              -74.36,
-              40.75
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Gloucester; Camden; Delaware; Philadelphia",
-      "description": "* WHAT...One to two feet of inundation above ground level expected in low-lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Gloucester and Camden. In Pennsylvania, Delaware and Philadelphia. * WHEN...From 10 AM this morning to 5 PM EST this afternoon. * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some roads become impassable. Minor damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Southeasterly winds will push water into the Delaware Bay causing the water levels to funnel into the narrow portions of the Delaware River. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
-      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T05:28:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Mercer; Northwestern Burlington; Lower Bucks",
-      "description": "* WHAT...One to two feet of inundation above ground level expected in low-lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Mercer and Northwestern Burlington. In Pennsylvania, Lower Bucks. * WHEN...From 10 AM this morning to 5 PM EST this afternoon. * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some roads become impassable. Minor damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Southeasterly winds will push water into the Delaware Bay causing the water levels to funnel into the narrow portions of the Delaware River. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
-      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T05:28:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "New Castle; Salem",
-      "description": "* WHAT...One to two feet of inundation above ground level expected in low-lying areas near shorelines and tidal waterways. * WHERE...In Delaware, New Castle. In New Jersey, Salem. * WHEN...Until 2 PM EST this afternoon. * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some roads become impassable. Minor damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Southeasterly winds will push water into the northern portion of the Delaware Bay and funnel into the upper bay and tributaries. Water may reach areas normally protected by dunes as the recent storms in September and Thanksgiving have caused areas of dune erosion. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
-      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T05:28:00-05:00",
-      "expires": "2026-12-24T14:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 1:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Kent; Cumberland",
-      "description": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...In Delaware, Kent. In New Jersey, Cumberland. * WHEN...Until 1 PM EST this afternoon. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Southeasterly winds will trap water in any back bay areas until the winds turn northerly impacting some of the beach communities. Water may reach areas normally protected by dunes as the recent storms in September and Thanksgiving have caused areas of dune erosion. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
-      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T05:28:00-05:00",
-      "expires": "2026-12-24T13:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Advisory issued December 24 at 5:28AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Advisory",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "area": "Inland Sussex; Delaware Beaches; Cape May; Atlantic Coastal Cape May",
-      "description": "* WHAT...Up to one foot of inundation above ground level expected in low-lying areas near shorelines and tidal waterways. * WHERE...In Delaware, Inland Sussex and Delaware Beaches. In New Jersey, Cape May and Atlantic Coastal Cape May. * WHEN...Until noon EST today. * IMPACTS...At this level, flooding begins on the most vulnerable roads in coastal and bayside communities, and along inland tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...As water levels increase into Little Assawoman Bay the upper portions of the Bay may experience higher impact flooding as the water is pushed onshore. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen.",
-      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T05:28:00-05:00",
-      "expires": "2026-12-24T12:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Advisory issued December 24 at 5:28AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Advisory",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "area": "Middlesex; Western Monmouth; Eastern Monmouth; Ocean; Atlantic; Coastal Atlantic; Coastal Ocean; Southeastern Burlington",
-      "description": "* WHAT...Up to one foot of inundation above ground level expected in low-lying areas near shorelines and tidal waterways. * WHERE...Middlesex, Western Monmouth, Eastern Monmouth, Ocean, Atlantic, Coastal Atlantic, Coastal Ocean and Southeastern Burlington. * WHEN...Until noon EST today. * IMPACTS...At this level, flooding begins on the most vulnerable roads in coastal and bayside communities, and along inland tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...As water levels increase into Barnegat Bay the upper portions of the Bay may experience higher impact flooding as the water is pushed onshore. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen.",
-      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T05:28:00-05:00",
-      "expires": "2026-12-24T12:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
       "title": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1419,19 +1453,6 @@
       "geometry": null
     },
     {
-      "title": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 5:00PM EST by NWS Upton NY",
-      "event": "Wind Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "area": "Western Passaic; Orange",
-      "description": "* WHAT...South winds 15 to 25 mph with gusts up to 50 mph. * WHERE...In New Jersey, Western Passaic County. In New York, Orange County. * WHEN...Until 5 PM EST this afternoon. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
-      "sent": "2026-12-24T01:18:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
       "title": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
       "event": "Wind Advisory",
       "severity": "Moderate",
@@ -1443,35 +1464,282 @@
       "expires": "2026-12-24T17:15:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": null
+    },
+    {
+      "title": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 5:00PM EST by NWS Upton NY",
+      "event": "Wind Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "area": "Western Passaic; Orange",
+      "description": "* WHAT...South winds 15 to 25 mph with gusts up to 50 mph. * WHERE...In New Jersey, Western Passaic County. In New York, Orange County. * WHEN...Until 5 PM EST this afternoon. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
+      "sent": "2026-12-24T01:18:00-05:00",
+      "expires": "2026-12-24T17:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
     }
   ],
   "traffic": [
     {
       "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at Before Exit 21B (I-87) - Coxsackie (Rte 9W - Rte 81) starting 11:09 AM, 12/24/2026 [CARS CAD-263580168]",
-      "published": "Thu, 24 Dec 2026 11:09:41 -0500",
+      "title": "I-684 northbound : Crash with Injuries",
+      "description": "NYSDOT - Region 8: Crash with injuries on I-684 northbound between Exit 4 - NY 172 - Mount Kisco - Bedford (Bedford) and Exit 5 - Saw Mill River Parkway (NB Entrance Ramp / SB Exit Ramp) (Bedford) right shoulder of 3 lanes blocked MM 13.6 CAD #101657080",
+      "published": "Thu, 24 Dec 2026 12:41:24 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.374673,
-      "longitude": -73.842274
+      "latitude": 41.2063,
+      "longitude": -73.6847
     },
     {
       "type": "incident",
-      "title": "New Jersey Turnpike northbound : Disabled truck",
-      "description": "NJ Turnpike Auth.: Disabled truck and Vehicle off the roadway on New Jersey Turnpike Outer Roadway northbound North of Interchange 10 - NJ 440/I-287 (Edison Twp) All lanes open -Winch out right shoulder",
-      "published": "Thu, 24 Dec 2026 11:09:09 -0500",
+      "title": "RT 169 : Other",
+      "description": "ConnDOT: RT 169 CLOSED at RT 14 due to tree down in wires. Reported Thursday, December 24 at 11:26 am.",
+      "published": "Thu, 24 Dec 2026 12:38:46 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.5315641886673,
-      "longitude": -74.3317063986032
+      "latitude": 41.651298,
+      "longitude": -71.972641
     },
     {
       "type": "incident",
-      "title": "I-78 both directions : Crash",
-      "description": "NJ DOT - STMC: Crash on I-78 Both Directions West of Exit 44 - CR 527/Glenside Ave (Berkeley Heights Twp), 1 center lane of 3 lanes closed eastbound; 1 center lane of 3 lanes closed westbound",
-      "published": "Thu, 24 Dec 2026 11:09:11 -0500",
+      "title": "Northern State Parkway westbound : Crash",
+      "description": "NYSDOT - Region 10: Crash on Northern State Parkway westbound entering at Exit 39 - Round Swamp Road (Huntington) right shoulder closed and entrance ramp closed",
+      "published": "Thu, 24 Dec 2026 12:39:17 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.6761474609375,
-      "longitude": -74.4026031494141
+      "latitude": 40.8021198420661,
+      "longitude": -73.4412275520245
+    },
+    {
+      "type": "incident",
+      "title": "Taconic State Parkway northbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway northbound at Exit 16 - Franklin D. Roosevelt Drive State Park Road (Yorktown) right shoulder of 3 lanes blocked MM 16.1 CAD #101659080",
+      "published": "Thu, 24 Dec 2026 12:39:12 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.2793,
+      "longitude": -73.8197
+    },
+    {
+      "type": "incident",
+      "title": "Taconic State Parkway northbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway northbound on Exit 11 - Kitchawan Road; NY 134 (Yorktown) right shoulder of 3 lanes blocked MM 12.2 CAD #101653080",
+      "published": "Thu, 24 Dec 2026 12:37:46 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.2305,
+      "longitude": -73.809
+    },
+    {
+      "type": "incident",
+      "title": "Taconic State Parkway northbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway northbound between Exit 23 - Bryant Pond Rd. - CR 30 (Putnam Valley) and Exit 25 - Peekskill Hollow Rd. - CR 21 (Putnam Valley) right shoulder of 2 lanes blocked MM 25.1 CAD #101654080",
+      "published": "Thu, 24 Dec 2026 12:35:45 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.401,
+      "longitude": -73.7912
+    },
+    {
+      "type": "incident",
+      "title": "I-78 westbound : Overturned vehicle",
+      "description": "NJ DOT - STMC: Crash on I-78 Express Lanes Westbound West of Exit 49 - NJ 124/Springfield Ave (Springfield Twp), 1 right lane of 3 lanes, right shoulder closed",
+      "published": "Thu, 24 Dec 2026 12:29:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7140426635742,
+      "longitude": -74.2998580932617
+    },
+    {
+      "type": "incident",
+      "title": "I-84 eastbound : Crash",
+      "description": "ConnDOT: Crash (Overturned Motor Vehicle) on I-84 Eastbound between Exits 39A and 40. The right lane is closed. Reported Thursday, December 24 at 12:24 pm.",
+      "published": "Thu, 24 Dec 2026 12:29:31 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.726658,
+      "longitude": -72.774898
+    },
+    {
+      "type": "incident",
+      "title": "Garden State Parkway southbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway Local Lanes southbound South of Exit 114 - Red Hill Rd (Holmdel Twp) 2 Right lanes of 3 lanes blocked",
+      "published": "Thu, 24 Dec 2026 12:21:30 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.3762519573562,
+      "longitude": -74.1497494466585
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Debris spill",
+      "description": "ConnDOT: (CT-81, Both Directions) CLOSED at Walnut Hill Road because of Tree (In Roadway with wires). Reported Thursday, December 24 at 12:15 pm.",
+      "published": "Thu, 24 Dec 2026 12:16:58 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.294244,
+      "longitude": -72.53138
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: (CT-70, B/D) CLSD FROM SUMMIT RD TO OLD WATERBURY RD WATER OVER THE ROAD ( ). Reported Thursday, December 24 at 12:14 pm.",
+      "published": "Thu, 24 Dec 2026 12:15:45 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.539653,
+      "longitude": -72.948045
+    },
+    {
+      "type": "incident",
+      "title": "I-495 westbound : Crash",
+      "description": "NYSDOT - Region 10: Crash on Long Island Expressway/I-495 HOV Lane westbound at Exit 39 - Glen Cove Road (North Hempstead) 1 Left lane of 4 lanes closed",
+      "published": "Thu, 24 Dec 2026 12:16:01 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7833118411484,
+      "longitude": -73.6231889948943
+    },
+    {
+      "type": "incident",
+      "title": "NY 295 westbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on NY 295 westbound west of Taconic State Parkway (Chatham) right shoulder of 1 lane blocked CAD #101652080",
+      "published": "Thu, 24 Dec 2026 12:12:34 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.3855,
+      "longitude": -73.5649
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Debris spill",
+      "description": "ConnDOT: Neck Road (CT-156, Both Directions) CLOSED between Gould Lane and Ferry Road due to tree down on wires. Reported Thursday, December 24 at 12:03 pm.",
+      "published": "Thu, 24 Dec 2026 12:12:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.316511,
+      "longitude": -72.337874
+    },
+    {
+      "type": "incident",
+      "title": "NY 9A southbound : Debris spill",
+      "description": "NYSDOT - Region 11: Debris spill on NY 9A southbound just past Exit - West 129th Street; Ramp (New York) 1 Right lane of 3 lanes blocked",
+      "published": "Thu, 24 Dec 2026 12:11:21 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8110902268674,
+      "longitude": -73.967084743981
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Debris spill",
+      "description": "ConnDOT: LEDYARD (CT-117, B/D) CLSD AT COLONEL LEDYARD HIGHWAY TREE DOWN ON WIRES IN ROADWAY 12/24 12:06",
+      "published": "Thu, 24 Dec 2026 12:08:01 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.443792,
+      "longitude": -72.017485
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway eastbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 45 (I-90) - Rochester - Victor (I-490) starting 12:05 PM, 12/24/2026 [CARS CAD-263580189]",
+      "published": "Thu, 24 Dec 2026 12:05:11 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.008996,
+      "longitude": -77.439155
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Debris spill",
+      "description": "ConnDOT: (CT-146, Both Directions) CLOSED at Pine Orchard Road because of Flooding. Reported Thursday, December 24 at 12:01 pm.",
+      "published": "Thu, 24 Dec 2026 12:02:20 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.277898,
+      "longitude": -72.806429
+    },
+    {
+      "type": "incident",
+      "title": "I-295 northbound : Crash investigation",
+      "description": "NJ DOT - TOC South: Crash on I-295 Northbound North of Exit 25 - NJ 47/Delsea Dr (Westville), 1 left lane of 3 lanes closed",
+      "published": "Thu, 24 Dec 2026 12:02:59 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.8603286743164,
+      "longitude": -75.1186065673828
+    },
+    {
+      "type": "incident",
+      "title": "I-684 northbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on I-684 northbound north of Exit 7 - State Highway 116 - Purdys - Somers (Northbound Exit Ramp / Southbound Entrance Ramp) (North Salem) right shoulder of 3 lanes blocked MM 21.8 CAD #101644080",
+      "published": "Thu, 24 Dec 2026 12:00:52 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.3171,
+      "longitude": -73.6643
+    },
+    {
+      "type": "incident",
+      "title": "I-84 eastbound : Crash",
+      "description": "ConnDOT: Crash (1 Vehicle) on I-84 Eastbound between Exits 32 and 33. The right lane is closed. Reported Thursday, December 24 at 11:59 am.",
+      "published": "Thu, 24 Dec 2026 12:18:54 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.638686,
+      "longitude": -72.866229
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Debris spill",
+      "description": "ConnDOT: (CT-77, Both Directions) CLOSED at Lake Drive because of Telephone pole down. Reported Thursday, December 24 at 11:56 am.",
+      "published": "Thu, 24 Dec 2026 11:58:51 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.38967,
+      "longitude": -72.699922
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: RDNG (CT-58, B/D) CLSD PUTNAM PARK RD TO THE BETHEL TOWN LINE WATER OVER ROAD. Reported Thursday, December 24 at 11:44 am.",
+      "published": "Thu, 24 Dec 2026 11:57:12 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.341785,
+      "longitude": -73.381939
+    },
+    {
+      "type": "incident",
+      "title": "Taconic State Parkway northbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway northbound between Exit 11 - Kitchawan Road; NY 134 (Yorktown) and Exit 13 - Underhill Avenue; CR 131 (Yorktown) right shoulder of 3 lanes blocked MM 12.8 CAD #101648080",
+      "published": "Thu, 24 Dec 2026 11:55:53 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.2384,
+      "longitude": -73.8129
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Debris spill",
+      "description": "ConnDOT: (CT-124, Both Directions) at Logan Road because of Tree (In Roadway with wires). Reported Thursday, December 24 at 11:51 am.",
+      "published": "Thu, 24 Dec 2026 11:53:19 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.185848,
+      "longitude": -73.527481
+    },
+    {
+      "type": "incident",
+      "title": "Taconic State Parkway southbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway southbound north of Exit 31A/B - NY 301 (Putnam Valley) right shoulder of 2 lanes blocked MM 31.9 CAD #101646080",
+      "published": "Thu, 24 Dec 2026 11:47:59 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.4786,
+      "longitude": -73.8197
+    },
+    {
+      "type": "incident",
+      "title": "I-295 southbound : Jack-knifed tractor trailer",
+      "description": "NJ DOT - TOC South: Crash on I-295 Southbound North of Delaware Memorial Bridge (Pennsville Twp), 2 right lanes of 4 lanes closed",
+      "published": "Thu, 24 Dec 2026 11:47:23 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.6843414306641,
+      "longitude": -75.5057144165039
+    },
+    {
+      "type": "incident",
+      "title": "NY 100 both directions : Downed wires",
+      "description": "NYSDOT - Region 8: Downed wires and Road Closure on NY 100 both directions at Parent Road (Somers) all lanes of 2 lanes closed DOT has been requested to assist with the Road Closure",
+      "published": "Thu, 24 Dec 2026 11:23:32 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.2787034348647,
+      "longitude": -73.7075794805994
+    },
+    {
+      "type": "incident",
+      "title": "Belt System - Cross Island Parkway southbound : Disabled vehicle",
+      "description": "NYSDOT - Region 11: Disabled vehicle on Belt System - Cross Island Parkway southbound approaching Exit 29E-29W - Grand Central Parkway (New York) All lanes open acceleration lane blocked.",
+      "published": "Thu, 24 Dec 2026 11:20:31 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7470603003744,
+      "longitude": -73.7367947089338
     },
     {
       "type": "incident",
@@ -1493,39 +1761,12 @@
     },
     {
       "type": "incident",
-      "title": "Grand Central Parkway westbound : Disabled vehicle",
-      "description": "NYSDOT - Region 11: Disabled vehicle on Grand Central Parkway westbound approaching Exit 10 - I-495 Long Island Expressway (New York) 1 Left lane of 4 lanes blocked",
-      "published": "Thu, 24 Dec 2026 10:59:48 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7361089082353,
-      "longitude": -73.8447929585027
-    },
-    {
-      "type": "incident",
       "title": "NJ 57 both directions : Overturned Dump Truck",
       "description": "NJ DOT - STMC: Crash on NJ 57 Both Directions West of Hazen Rd (Mansfield Twp), All lanes closed eastbound; All lanes closed westbound",
       "published": "Thu, 24 Dec 2026 11:08:00 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.805061340332,
       "longitude": -74.8589782714844
-    },
-    {
-      "type": "incident",
-      "title": "I-287 - Cross Westchester Expwy westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-287 - Cross Westchester Expwy westbound at After Exit 5 (I-287) - Tarrytown (Rte 119) starting 10:47 AM, 12/24/2026 [CARS CAD-263580163]",
-      "published": "Thu, 24 Dec 2026 10:47:25 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.043162,
-      "longitude": -73.787398
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash ,left lane blocked on I-87 - NYS Thruway northbound at After Exit 20 (I-87) - Saugerties (Rte 32) starting 10:58 AM, 12/24/2026 [CARS CAD-263580162]",
-      "published": "Thu, 24 Dec 2026 10:58:18 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.093329,
-      "longitude": -73.967097
     },
     {
       "type": "incident",
@@ -1547,102 +1788,12 @@
     },
     {
       "type": "incident",
-      "title": "Newburgh Beacon Bridge eastbound : Crash",
-      "description": "NYS Bridge Authority: Crash on Newburgh Beacon Bridge eastbound Orange County Side (Newburgh) to Center Span (Newburgh/Beacon) 2 Right lanes of 4 lanes closed",
-      "published": "Thu, 24 Dec 2026 10:40:58 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.5204548221045,
-      "longitude": -74.0065407191522
-    },
-    {
-      "type": "incident",
-      "title": "Southern State Parkway westbound : Crash",
-      "description": "NYSDOT - Region 10: Crash on Southern State Parkway westbound between Exit 17S - Hempstead Avenue (Hempstead) and Exit 16 - Franklin Avenue WB (Hempstead) 1 Left lane of 4 lanes closed",
-      "published": "Thu, 24 Dec 2026 10:40:43 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.6828831350347,
-      "longitude": -73.6668765938342
-    },
-    {
-      "type": "incident",
-      "title": "I-287 - Cross Westchester Expwy westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-287 - Cross Westchester Expwy westbound at Before Exit 5 (I-287) - Tarrytown (Rte 119) starting 10:38 AM, 12/24/2026 [CARS CAD-263580152]",
-      "published": "Thu, 24 Dec 2026 10:38:24 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.044856,
-      "longitude": -73.790491
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at Before Exit 19 (I-87) - Kingston (Rte 28) starting 10:38 AM, 12/24/2026 [CARS CAD-263580157]",
-      "published": "Thu, 24 Dec 2026 10:38:45 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.852468,
-      "longitude": -74.059185
-    },
-    {
-      "type": "incident",
-      "title": "CT 15 southbound : Debris spill",
-      "description": "ConnDOT: Debris (In Roadway) on RT 15 Southbound between Exits 5 and 4. The right lane is closed. Reported Thursday, December 24 at 10:32 am.",
-      "published": "Thu, 24 Dec 2026 10:33:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.097542,
-      "longitude": -73.636714
-    },
-    {
-      "type": "incident",
-      "title": "Meadowbrook State Parkway northbound : Crash",
-      "description": "NYSDOT - Region 10: Crash on Meadowbrook State Parkway northbound south of Exit M9E - Merrick Road (Hempstead) 1 Right lane of 4 lanes closed",
-      "published": "Thu, 24 Dec 2026 10:31:16 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.651304989358,
-      "longitude": -73.5661664873239
-    },
-    {
-      "type": "incident",
       "title": "I-495 eastbound : Disabled vehicle",
       "description": "NYSDOT - Region 11: Disabled vehicle on I-495 Lower Level eastbound at 48th Street; Ramp (New York) 1 Left lane of 3 lanes blocked",
       "published": "Thu, 24 Dec 2026 10:29:37 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.7319356020308,
       "longitude": -73.9191014529089
-    },
-    {
-      "type": "incident",
-      "title": "I-287 northbound : Overturned vehicle",
-      "description": "NJ DOT - STMC: Crash on I-287 Northbound South of Exit 44 - US 202 (Parsippany-troy Hills Twp), 2 left lanes of 3 lanes closed",
-      "published": "Thu, 24 Dec 2026 10:28:59 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.8964309692383,
-      "longitude": -74.4154968261719
-    },
-    {
-      "type": "incident",
-      "title": "New Jersey Turnpike - Western Spur northbound : Crash",
-      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike - Western Spur northbound North of Interchange 18W - I-80/US 46/George Washington Bridge (Carlstadt) All lanes open -Vehicle in left shoulder",
-      "published": "Thu, 24 Dec 2026 10:38:27 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.8193900614149,
-      "longitude": -74.0394140066303
-    },
-    {
-      "type": "incident",
-      "title": "Garden State Parkway northbound : Disabled vehicle",
-      "description": "NJ Turnpike Auth.: Disabled vehicle on Garden State Parkway northbound Exit 136 - Stiles St (Cranford Twp) center lane blocked",
-      "published": "Thu, 24 Dec 2026 11:01:26 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.6416434151,
-      "longitude": -74.2891276098
-    },
-    {
-      "type": "incident",
-      "title": "I-495 eastbound : Crash",
-      "description": "NYSDOT - Region 10: Crash on I-495 eastbound at Exit 36 - Searingtown Road (North Hempstead) 1 Left lane of 4 lanes closed",
-      "published": "Thu, 24 Dec 2026 10:23:25 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7795592654199,
-      "longitude": -73.6617088565457
     },
     {
       "type": "incident",
@@ -1673,39 +1824,12 @@
     },
     {
       "type": "incident",
-      "title": "I-87 - NYS Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at Before Exit 15 (I-87) - I-287S - Rte 17S starting 10:11 AM, 12/24/2026 [CARS CAD-263580143]",
-      "published": "Thu, 24 Dec 2026 10:11:16 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.121445,
-      "longitude": -74.141917
-    },
-    {
-      "type": "incident",
       "title": "I-87 - NYS Thruway southbound : Watermain break",
       "description": "NYSTA - Statewide Ops.: flooding on I-87 - NYS Thruway southbound at After Exit 7A (I-87) - Saw Mill River Parkway starting 10:08 AM, 12/24/2026 [CARS CAD-263580134]",
       "published": "Thu, 24 Dec 2026 10:08:28 -0500",
       "link": "https://511nj.org/",
       "latitude": 41.0564,
       "longitude": -73.83515
-    },
-    {
-      "type": "incident",
-      "title": "I-287 northbound : Crash",
-      "description": "NJ DOT - STMC: Crash on I-287 Northbound South of Exit 1 - US 1 (Edison Twp), 1 right lane of 4 lanes, right shoulder closed",
-      "published": "Thu, 24 Dec 2026 10:07:29 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.5293807983398,
-      "longitude": -74.34814453125
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at After Exit 14A (I-87) - Garden State Parkway Connection NJ starting 10:02 AM, 12/24/2026 [CARS CAD-263580132]",
-      "published": "Thu, 24 Dec 2026 10:02:38 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.097217,
-      "longitude": -74.049328
     },
     {
       "type": "incident",
@@ -1718,18 +1842,9 @@
     },
     {
       "type": "incident",
-      "title": "I-87 - NYS Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at Before Exit 15 (I-87) - I-287S - Rte 17S starting 9:40 AM, 12/24/2026 [CARS CAD-263580124]",
-      "published": "Thu, 24 Dec 2026 09:40:21 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.121694,
-      "longitude": -74.14004
-    },
-    {
-      "type": "incident",
       "title": "NY 108 northbound : Downed pole",
       "description": "NYSDOT - Region 10: Downed pole on NY 108 northbound at North Hempstead Turnpike (NY 25A) (Huntington) All lanes closed",
-      "published": "Thu, 24 Dec 2026 09:36:16 -0500",
+      "published": "Thu, 24 Dec 2026 12:31:07 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.8582401329843,
       "longitude": -73.4615152754674
@@ -1751,24 +1866,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.961733,
       "longitude": -72.106549
-    },
-    {
-      "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Watermain break",
-      "description": "NYSTA - Statewide Ops.: flooding ,on the off ramp ,right shoulder closed on I-87 - NYS Thruway northbound at Before Exit 12 (I-87) - West Nyack (Rte 303) starting 9:16 AM, 12/24/2026 [CARS CAD-263580113]",
-      "published": "Thu, 24 Dec 2026 09:16:39 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.09972,
-      "longitude": -73.951041
-    },
-    {
-      "type": "incident",
-      "title": "I-295 northbound : Overturned vehicle",
-      "description": "NJ DOT - TOC South: Crash on I-295 Northbound north of Exit 71 - Federal City Rd (Hopewell Twp), 2 left lanes of 3 lanes closed",
-      "published": "Thu, 24 Dec 2026 09:14:12 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.2913017272949,
-      "longitude": -74.7682723999023
     },
     {
       "type": "incident",
@@ -1925,15 +2022,6 @@
     },
     {
       "type": "incident",
-      "title": "NJ 184 both directions : Traffic Signal Down",
-      "description": "NJ DOT - STMC: Traffic Signal Down on NJ 184 Both Directions At Garden State Parkway (Woodbridge Twp), 1 left lane of 3 lanes closed eastbound; 1 left lane of 2 lanes closed westbound",
-      "published": "Thu, 24 Dec 2026 08:31:17 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.5342330932617,
-      "longitude": -74.3020706176758
-    },
-    {
-      "type": "incident",
       "title": "NY 406 both directions : Crash",
       "description": "NYSDOT TMC - Albany: Crash and Downed pole and Downed wires on NY 406 both directions East of Rte 20 (Princetown) All lanes open open to one-way traffic",
       "published": "Thu, 24 Dec 2026 09:49:19 -0500",
@@ -1945,19 +2033,10 @@
       "type": "incident",
       "title": "NJ 45 northbound : Downed pole",
       "description": "NJ DOT - TOC South: Downed Pole on NJ 45 Northbound South of CR 669/Cheney Rd (Mannington Twp), 1 right lane of 2 lanes, right shoulder closed",
-      "published": "Thu, 24 Dec 2026 06:43:08 -0500",
+      "published": "Thu, 24 Dec 2026 12:25:34 -0500",
       "link": "https://511nj.org/",
       "latitude": 39.6177597045898,
       "longitude": -75.3875427246094
-    },
-    {
-      "type": "incident",
-      "title": "NY 35 both directions : Watermain break",
-      "description": "NYSDOT - Region 8: Road Closure and Watermain break on NY 35 both directions between Lake Road (Somers) and Tomahawk Street; US 202 (Somers) all lanes of 2 lanes closed",
-      "published": "Wed, 23 Dec 2026 22:49:01 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.2869987487793,
-      "longitude": -73.7525024414063
     },
     {
       "type": "incident",
@@ -1988,9 +2067,27 @@
     },
     {
       "type": "construction",
+      "title": "Garden State Parkway southbound : Emergency maintenance",
+      "description": "NJ Turnpike Auth.: Emergency maintenance on Garden State Parkway southbound North of Exit 137 - NJ 28 (Cranford Twp) to North of Exit 136 - Stiles St (Cranford Twp) 1 Right lane of 5 lanes blocked until further notice",
+      "published": "Thu, 24 Dec 2026 12:33:54 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6659966968363,
+      "longitude": -74.2858796444713
+    },
+    {
+      "type": "construction",
+      "title": "Northern State Parkway westbound : Construction",
+      "description": "NYSDOT - Region 10: Construction, construction on Northern State Parkway westbound between Exit 31A - Meadowbrook State Parkway (North Hempstead) and Exit 25 - Lakeville Road; Marcus Avenue (North Hempstead) 1 Left lane of 4 lanes closed",
+      "published": "Thu, 24 Dec 2026 11:32:23 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7579351822886,
+      "longitude": -73.6223564049453
+    },
+    {
+      "type": "construction",
       "title": "I-278 eastbound : Construction",
-      "description": "NYSDOT - Region 11: Construction, construction on I-278 eastbound approaching Exit 28B - Brooklyn Bridge (New York) 2 Right lanes of 3 lanes closed",
-      "published": "Thu, 24 Dec 2026 11:00:21 -0500",
+      "description": "NYSDOT - Region 11: Construction on I-278 eastbound approaching Exit 28B - Brooklyn Bridge (New York) 2 Right lanes of 3 lanes closed until further notice",
+      "published": "Thu, 24 Dec 2026 12:14:57 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.7015371676147,
       "longitude": -73.9901001733031
@@ -2273,15 +2370,6 @@
       "link": "https://511nj.org/",
       "latitude": 40.7703815498556,
       "longitude": -73.9173438192439
-    },
-    {
-      "type": "construction",
-      "title": "G.E. Access Rd westbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , bridge work on G.E. Access Rd westbound under I-890 (Rotterdam) left shoulder of 3 lanes closed until 11:30 AM",
-      "published": "Thu, 24 Dec 2026 08:30:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.813699,
-      "longitude": -73.956518
     },
     {
       "type": "construction",
@@ -3176,15 +3264,6 @@
     },
     {
       "type": "construction",
-      "title": "Corbin Street both directions : Construction",
-      "description": "Port Authority NY/NJ: Construction on Corbin Street both directions Kellogg Street (Newark) to Outer Port Street All lanes closed and detoured northbound; All lanes open southbound until further notice",
-      "published": "Fri, 18 Dec 2026 10:46:36 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7029624496184,
-      "longitude": -74.1514398425719
-    },
-    {
-      "type": "construction",
       "title": "GARDEN RD both directions : Construction",
       "description": "NYSDOT - Region 7: Construction, bridge work on GARDEN RD both directions RT-26 (Philadelphia) to Sophia Street (Philadelphia)1 All lanes of 1 lane closed westbound All lanes of 1 lane closed eastbound until 11:59 PM on December 31,2026 Garden Rd over Indian River Bridge #P021Closed to Traffic until further notice",
       "published": "Thu, 22 Oct 2026 10:47:11 -0400",
@@ -3205,7 +3284,7 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 60 records",
+    "incidents": "available: 65 records",
     "construction": "available: 135 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }

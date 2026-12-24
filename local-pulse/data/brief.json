@@ -1,57 +1,123 @@
 {
-  "generatedAt": "2026-12-23T17:55:22.358777+00:00",
+  "generatedAt": "2026-12-24T17:47:19.338395+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. The weather service has a Coastal Flood Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 16 construction zones could slow you down. It's 62°F, Mostly Cloudy, up to 65°. Rain is likely around 11 PM, so bring an umbrella.",
+  "text": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 4 construction zones could slow you down. It's 66°F, Rain, up to 68°. Rain is likely around 7 PM, so bring an umbrella.",
   "source": "rules",
-  "fingerprint": "bcdd02665fecd70e",
+  "fingerprint": "8ab50d14141795d1",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Wednesday, December 23",
+    "date": "Thursday, December 24",
     "special": "",
     "weather": {
-      "now": "62°F, Mostly Cloudy",
-      "low": 60,
-      "high": 65,
-      "maxRainChance": 60,
-      "wettestHour": "11 PM",
+      "now": "66°F, Rain",
+      "low": 51,
+      "high": 68,
+      "maxRainChance": 100,
+      "wettestHour": "7 PM",
       "hoursCovered": 12
     },
     "weatherAlerts": [
       {
-        "event": "Coastal Flood Advisory",
-        "headline": "Coastal Flood Advisory issued December 23 at 10:48AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-        "severity": "Minor",
-        "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. T"
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 12:35PM EST until December 25 at 4:00AM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 12"
       },
       {
-        "event": "Coastal Flood Watch",
-        "headline": "Coastal Flood Watch issued December 23 at 10:48AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-        "severity": "Moderate",
-        "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case "
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 12:29PM EST until December 25 at 4:00PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 12"
+      },
+      {
+        "event": "Coastal Flood Warning",
+        "headline": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood wate"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 11:06AM EST until December 24 at 1:30PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles."
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 11:05AM EST until December 24 at 1:15PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles."
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 10:43AM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 10"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 10:19AM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 10"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 10:10AM EST until December 24 at 5:45PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weathe"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 10:07AM EST until December 26 at 1:00PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Please report observed flooding to local emergency services or law enforcement and request they pass this inform"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 9:58AM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 10"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 9:56AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 10"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 9:55AM EST until December 25 at 9:00PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 10"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 9:53AM EST until December 25 at 1:00PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 10"
       },
       {
         "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 23 at 1:52AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+        "headline": "Wind Advisory issued December 24 at 8:59AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
         "severity": "Moderate",
         "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
       },
       {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 23 at 1:52AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-        "severity": "Moderate",
-        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 24 at 8:54AM EST until December 24 at 2:45PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weathe"
       },
       {
         "event": "Flood Watch",
-        "headline": "Flood Watch issued December 23 at 1:52AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+        "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
         "severity": "Severe",
         "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
       },
       {
         "event": "Flood Watch",
-        "headline": "Flood Watch issued December 23 at 1:42AM EST until December 25 at 7:00AM EST by NWS Upton NY",
+        "headline": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
         "severity": "Severe",
         "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
       }
@@ -59,44 +125,32 @@
     "roads": [
       {
         "what": "construction",
-        "where": "NJ 129 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on NJ 129 near Third St (Trenton), Wednesday December 23, 2026 09:00 AM thru 02:00 PM, right lane closed",
-        "milesAway": 1.2
+        "where": "NJ 38 eastbound",
+        "detail": "NJDOT - TOC South: Roadwork on NJ 38 at East of CR 686/Hartford Rd (Mount Laurel Twp) Thursday December 24, 2026 08:00 AM thru 03:00 PM, ramp",
+        "milesAway": 18.6
       },
       {
         "what": "construction",
-        "where": "I-195 westbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-195 Westbound near East of Exit 2 - CR 524 (Hamilton Twp), Wednesday December 23, 2026 09:00 AM thru 03:00 PM, left lane closed",
-        "milesAway": 3.4
+        "where": "US 202 northbound",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Northbound near North of Whiton Rd (Branchburg Twp), Continuous Monday December 21, 2026 12:00 AM thru Sunday December 27, 2026 11:59 PM, left shoulder",
+        "milesAway": 22.9
       },
       {
         "what": "construction",
-        "where": "I-295 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound near south of Exit 69 - US 206 (Lawrence Twp), Wednesday December 23, 2026 10:00 AM thru 03:00 PM, left lane closed",
-        "milesAway": 4.8
+        "where": "US 202 southbound",
+        "detail": "NJDOT - STMC: Roadwork on US 202 Southbound near North of Whiton Rd (Branchburg Twp), Continuous Monday November 30, 2026 12:00 AM thru Thursday December 31, 2026 11:59 PM, left shoulder",
+        "milesAway": 23.2
       },
       {
         "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound near north of Exit 69 - US 206 (Lawrence Twp), Wednesday December 23, 2026 10:00 AM thru 02:00 PM, right lane closed",
-        "milesAway": 4.8
-      },
-      {
-        "what": "construction",
-        "where": "US 130 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 130 Northbound between South of CR 522/Ridge Rd (South Brunswick Twp) and North of CR 522/Fresh Ponds Rd (South Brunswick Twp), Wednesday December 23, 2026 09:00 AM thru 0",
-        "milesAway": 16.6
-      },
-      {
-        "what": "construction",
-        "where": "I-295 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound between Exit 43 - CR 838/Creek Rd (Mount Laurel Twp) and South of Exit 52 - Columbus Rd (Mansfield Twp), Wednesday December 23, 2026 07:00 AM thru 03:00",
-        "milesAway": 17.1
+        "where": "NJ 18 northbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound at CR 606/Milltown Rd (East Brunswick Twp) Continuous Friday September 11, 2026 11:00 PM thru Friday May 12, 2028 05:00 AM, ramp",
+        "milesAway": 24.0
       }
     ],
     "roadCounts": {
       "incidents": 0,
-      "construction": 16
+      "construction": 4
     },
     "headlines": []
   },
