@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:48:42.842889+00:00",
+  "generatedAt": "2026-12-25T21:29:28.541505+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -9,8 +9,8 @@
     "location": "Trenton, NJ",
     "periods": [
       {
-        "startTime": "2026-12-25T12:00:00-05:00",
-        "temperature": 38,
+        "startTime": "2026-12-25T16:00:00-05:00",
+        "temperature": 37,
         "temperatureUnit": "F",
         "windSpeed": "20 mph",
         "windDirection": "W",
@@ -19,48 +19,8 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       },
       {
-        "startTime": "2026-12-25T13:00:00-05:00",
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "windSpeed": "20 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-25T14:00:00-05:00",
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "windSpeed": "20 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-25T15:00:00-05:00",
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "windSpeed": "20 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-25T16:00:00-05:00",
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "windSpeed": "20 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
         "startTime": "2026-12-25T17:00:00-05:00",
-        "temperature": 37,
+        "temperature": 36,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "W",
@@ -70,17 +30,17 @@
       },
       {
         "startTime": "2026-12-25T18:00:00-05:00",
-        "temperature": 36,
+        "temperature": 35,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "W",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Mostly Cloudy",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       },
       {
         "startTime": "2026-12-25T19:00:00-05:00",
-        "temperature": 35,
+        "temperature": 34,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "W",
@@ -92,7 +52,7 @@
         "startTime": "2026-12-25T20:00:00-05:00",
         "temperature": 34,
         "temperatureUnit": "F",
-        "windSpeed": "10 mph",
+        "windSpeed": "15 mph",
         "windDirection": "W",
         "shortForecast": "Partly Cloudy",
         "probabilityOfPrecipitation": 0,
@@ -104,13 +64,13 @@
         "temperatureUnit": "F",
         "windSpeed": "10 mph",
         "windDirection": "W",
-        "shortForecast": "Mostly Clear",
+        "shortForecast": "Partly Cloudy",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       },
       {
         "startTime": "2026-12-25T22:00:00-05:00",
-        "temperature": 32,
+        "temperature": 33,
         "temperatureUnit": "F",
         "windSpeed": "10 mph",
         "windDirection": "W",
@@ -120,117 +80,67 @@
       },
       {
         "startTime": "2026-12-25T23:00:00-05:00",
-        "temperature": 31,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-12-26T00:00:00-05:00",
+        "temperature": 32,
         "temperatureUnit": "F",
         "windSpeed": "5 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0,
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-12-26T01:00:00-05:00",
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-12-26T02:00:00-05:00",
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      },
+      {
+        "startTime": "2026-12-26T03:00:00-05:00",
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "SW",
+        "shortForecast": "Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
       }
     ]
   },
   "alerts": [
     {
-      "title": "Flood Warning issued December 25 at 12:38PM EST until December 25 at 7:00PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Middlesex, NJ; Somerset, NJ",
-      "description": "...Observed flooding changed to Minor severity and increased in duration for the following rivers in New Jersey... Raritan River At Manville affecting Middlesex and Somerset Counties. * WHAT...Minor flooding is occurring. * WHERE...Raritan River at Manville. * WHEN...Until this evening. * IMPACTS...At 15.0 feet, Dukes Parkway begins to flood in Hillsborough. * ADDITIONAL DETAILS... - At 11:15 AM EST Friday the stage was 15.2 feet and falling. - Recent Activity...The maximum river stage in the 24 hours ending at 11:15 AM EST Friday was 17.6 feet. - Forecast...The river is expected to fall to 7.5 feet Monday morning. - Flood stage is 14.0 feet. - Flood History...This crest compares to a previous crest of 14.9 feet on 03/11/2011. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 700 PM EST.",
-      "sent": "2026-12-25T12:38:00-05:00",
-      "expires": "2026-12-25T19:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.64,
-              40.58
-            ],
-            [
-              -74.56,
-              40.57
-            ],
-            [
-              -74.56,
-              40.52
-            ],
-            [
-              -74.71,
-              40.54
-            ],
-            [
-              -74.64,
-              40.58
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 25 at 10:46AM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Somerset, NJ",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...South Central Somerset County in northern New Jersey... * WHEN...Until 500 PM EST Friday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may not be passable. * ADDITIONAL DETAILS... - At 1041 AM EST, gauge reports indicate Major Flooding is already occurring in the warned area. The gage at Griggstown crested earlier, but still remain around 16.5 ft. Flood stage there is 10.0 feet. Between 4 and 5 inches of rain have fallen over the past few days. - Flooding impacts will continue for a few more days, but no additional rainfall is expected through Saturday. - For Millstone River at Blackwells Mills: At 9:30am the stage was 13.76 feet. Flood Stage is 9.0 feet. Forecast: A crest of 14.0 feet occurred earlier this morning. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-25T10:46:00-05:00",
-      "expires": "2026-12-25T17:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.63,
-              40.45
-            ],
-            [
-              -74.58,
-              40.44
-            ],
-            [
-              -74.61,
-              40.38
-            ],
-            [
-              -74.62,
-              40.38
-            ],
-            [
-              -74.65,
-              40.39
-            ],
-            [
-              -74.66,
-              40.39
-            ],
-            [
-              -74.69,
-              40.43
-            ],
-            [
-              -74.63,
-              40.45
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Advisory issued December 25 at 10:43AM EST until December 25 at 4:45PM EST by NWS Upton NY",
+      "title": "Flood Advisory issued December 25 at 4:28PM EST until December 25 at 6:45PM EST by NWS Upton NY",
       "event": "Flood Advisory",
       "severity": "Minor",
       "urgency": "Expected",
       "area": "Fairfield, CT; Middlesex, CT; New Haven, CT; New London, CT; Bergen, NJ; Essex, NJ; Hudson, NJ; Passaic, NJ; Union, NJ; Orange, NY; Putnam, NY; Richmond, NY; Rockland, NY; Westchester, NY",
-      "description": "* WHAT...Residual flooding of several rivers, creeks, streams, and other low-lying and flood-prone locations is occurring. Several small rivers and streams remain in minor flood due to runoff from earlier rainfall, while larger stem rivers will experience continued rises. * WHERE...Fairfield County in southern Connecticut... Middlesex County in southern Connecticut... New Haven County in southern Connecticut... New London County in southern Connecticut... Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Passaic County in northeastern New Jersey... Union County in northeastern New Jersey... Southeastern Orange County in southeastern New York... Putnam County in southeastern New York... Richmond (Staten Island) County in southeastern New York... Rockland County in southeastern New York... Westchester County in southeastern New York... * WHEN...Until 445 PM EST Friday. * IMPACTS...Minor flooding in low-lying and poor drainage areas. * ADDITIONAL DETAILS... - At 1038 AM EST, Residual flooding of several rivers, creeks, streams, and other low-lying and flood-prone locations continue due to continued runoff from between 3 and 7 inches of rain across the area. - Flooding impacts will continue, but no additional rainfall is expected. - http://www.weather.gov/safety/flood",
+      "description": "* WHAT...Residual minor flooding of several rivers, creeks, streams, and other low-lying and flood-prone locations is occurring. A few small rivers and streams remain in minor flood due to runoff from earlier rainfall, while larger stem rivers will experience continued rises. * WHERE...Fairfield County in southern Connecticut... Middlesex County in southern Connecticut... New Haven County in southern Connecticut... New London County in southern Connecticut... Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Passaic County in northeastern New Jersey... Union County in northeastern New Jersey... Southeastern Orange County in southeastern New York... Putnam County in southeastern New York... Richmond (Staten Island) County in southeastern New York... Rockland County in southeastern New York... Westchester County in southeastern New York... * WHEN...Until 645 PM EST. * IMPACTS...Minor flooding in low-lying and poor drainage areas. * ADDITIONAL DETAILS... - At 425 PM EST, Residual flooding of several rivers, creeks, streams, and other low-lying and flood-prone locations continue due to continued runoff from between 3 and 7 inches of rain across the area over the last 36 hours. - Minor flooding impacts should continued to subside into tonight, but no additional rainfall is expected. - http://www.weather.gov/safety/flood",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Stay away or be swept away. River banks and culverts can become unstable and unsafe.",
-      "sent": "2026-12-25T10:43:00-05:00",
-      "expires": "2026-12-25T16:45:00-05:00",
+      "sent": "2026-12-25T16:28:00-05:00",
+      "expires": "2026-12-25T18:45:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -325,6 +235,190 @@
       }
     },
     {
+      "title": "Flood Warning issued December 25 at 4:19PM EST until December 26 at 10:00AM EST by NWS Upton NY",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Bergen, NJ; Passaic, NJ; Orange, NY; Rockland, NY",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey...New York... Ramapo River near Mahwah affecting Bergen, Rockland, Orange and Passaic Counties. For the Ramapo River...including Mahwah...Minor flooding is forecast. * WHAT...Moderate flooding is occurring and minor flooding is forecast. * WHERE...Ramapo River near Mahwah. * WHEN...Until Saturday morning. * IMPACTS...At 9.0 feet, State Route 202 floods downstream. Moderate flooding along Route 202 and Route 17. Water into backyards. Minor flooding along Brakeshoe Place, Brook Street and Catherine Avenue. * ADDITIONAL DETAILS... - At 3:30 PM EST Friday the stage was 9.2 feet. - Bankfull stage is 8.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 3:30 PM EST Friday was 10.3 feet. - Forecast...The river is expected to fall below flood stage late tonight and continue falling to 6.9 feet early Monday afternoon. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 9.2 feet on 12/31/1948. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Flooding is occurring or is imminent. Most flood related deaths occur in automobiles. Do not attempt to cross water covered bridges, dips, or low water crossings. Never try to cross a flowing stream, even a small one, on foot. To escape rising water find another route over higher ground. This warning will be in effect until the river falls below its flood stage. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov. The next statement will be issued late tonight at 430 AM EST.",
+      "sent": "2026-12-25T16:19:00-05:00",
+      "expires": "2026-12-26T04:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.25,
+              40.96
+            ],
+            [
+              -74.3,
+              41.02
+            ],
+            [
+              -74.17,
+              41.31
+            ],
+            [
+              -74.11,
+              41.28
+            ],
+            [
+              -74.13,
+              41.08
+            ],
+            [
+              -74.25,
+              40.96
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 25 at 4:02PM EST until December 25 at 10:45PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Cumberland, NJ; Salem, NJ",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues along the Maurice River at Norma. * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey... * WHEN...Until 1045 PM EST Friday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. * ADDITIONAL DETAILS... - At 402 PM EST, gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 3 and 4.5 inches of rain have fallen. - Flooding impacts will continue, but no additional rainfall is expected. - Some locations that will experience flooding include... Vineland, Millville and Rosenhayn. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-25T16:02:00-05:00",
+      "expires": "2026-12-25T22:45:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.06,
+              39.36
+            ],
+            [
+              -75.14,
+              39.5
+            ],
+            [
+              -75.11,
+              39.6
+            ],
+            [
+              -75.08,
+              39.58
+            ],
+            [
+              -75.03,
+              39.55
+            ],
+            [
+              -75.05,
+              39.46
+            ],
+            [
+              -75.02,
+              39.39
+            ],
+            [
+              -75.06,
+              39.36
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 25 at 12:38PM EST until December 25 at 7:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Middlesex, NJ; Somerset, NJ",
+      "description": "...Observed flooding changed to Minor severity and increased in duration for the following rivers in New Jersey... Raritan River At Manville affecting Middlesex and Somerset Counties. * WHAT...Minor flooding is occurring. * WHERE...Raritan River at Manville. * WHEN...Until this evening. * IMPACTS...At 15.0 feet, Dukes Parkway begins to flood in Hillsborough. * ADDITIONAL DETAILS... - At 11:15 AM EST Friday the stage was 15.2 feet and falling. - Recent Activity...The maximum river stage in the 24 hours ending at 11:15 AM EST Friday was 17.6 feet. - Forecast...The river is expected to fall to 7.5 feet Monday morning. - Flood stage is 14.0 feet. - Flood History...This crest compares to a previous crest of 14.9 feet on 03/11/2011. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 700 PM EST.",
+      "sent": "2026-12-25T12:38:00-05:00",
+      "expires": "2026-12-25T19:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.64,
+              40.58
+            ],
+            [
+              -74.56,
+              40.57
+            ],
+            [
+              -74.56,
+              40.52
+            ],
+            [
+              -74.71,
+              40.54
+            ],
+            [
+              -74.64,
+              40.58
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 25 at 10:46AM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Somerset, NJ",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...South Central Somerset County in northern New Jersey... * WHEN...Until 500 PM EST Friday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may not be passable. * ADDITIONAL DETAILS... - At 1041 AM EST, gauge reports indicate Major Flooding is already occurring in the warned area. The gage at Griggstown crested earlier, but still remain around 16.5 ft. Flood stage there is 10.0 feet. Between 4 and 5 inches of rain have fallen over the past few days. - Flooding impacts will continue for a few more days, but no additional rainfall is expected through Saturday. - For Millstone River at Blackwells Mills: At 9:30am the stage was 13.76 feet. Flood Stage is 9.0 feet. Forecast: A crest of 14.0 feet occurred earlier this morning. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-25T10:46:00-05:00",
+      "expires": "2026-12-25T17:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.63,
+              40.45
+            ],
+            [
+              -74.58,
+              40.44
+            ],
+            [
+              -74.61,
+              40.38
+            ],
+            [
+              -74.62,
+              40.38
+            ],
+            [
+              -74.65,
+              40.39
+            ],
+            [
+              -74.66,
+              40.39
+            ],
+            [
+              -74.69,
+              40.43
+            ],
+            [
+              -74.63,
+              40.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
       "title": "Flood Warning issued December 25 at 10:36AM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -402,57 +496,6 @@
             [
               -74.75,
               39.87
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 25 at 10:29AM EST until December 25 at 4:45PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Cumberland, NJ; Salem, NJ",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey... * WHEN...Until 445 PM EST Friday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. * ADDITIONAL DETAILS... - At 1025 AM EST, Flooding continues across the region from yesterdays and the overnight rains. Between 3 and 4.5 inches of rain have fallen. The stream gage along the Maurice River at Norma is above flood stage and continues to slowly rise. - Flooding impacts will continue, but no additional rainfall is expected. Due to the nature of the terrain, it's likely that this flood warning will continue into Saturday. - Some locations that will experience flooding include... Vineland, Millville and Rosenhayn. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-25T10:29:00-05:00",
-      "expires": "2026-12-25T16:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -75.06,
-              39.36
-            ],
-            [
-              -75.14,
-              39.5
-            ],
-            [
-              -75.11,
-              39.6
-            ],
-            [
-              -75.08,
-              39.58
-            ],
-            [
-              -75.03,
-              39.55
-            ],
-            [
-              -75.05,
-              39.46
-            ],
-            [
-              -75.02,
-              39.39
-            ],
-            [
-              -75.06,
-              39.36
             ]
           ]
         ]
@@ -761,45 +804,6 @@
       "severity": "Severe",
       "urgency": "Immediate",
       "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Moderate flooding is occurring and major flooding is forecast. * WHERE...Passaic River at Pine Brook. * WHEN...Until further notice. * IMPACTS...At 21.0 feet, Widespread flooding in Fairfield, including Bloomfield Avenue. Residences between Route 80 and Route 46 flood. Route 46 East in Wayne is shut down. Commercial properties on Bloomfield Avenue in West Caldwell are flooded. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 20.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 20.0 feet. - Forecast...The river is expected to rise to a crest of 21.1 feet early tomorrow afternoon. - Flood stage is 19.0 feet. - Flood History...This crest compares to a previous crest of 21.1 feet on 10/21/1996. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
-      "sent": "2026-12-25T05:10:00-05:00",
-      "expires": "2026-12-25T17:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.27,
-              40.88
-            ],
-            [
-              -74.3,
-              40.82
-            ],
-            [
-              -74.38,
-              40.81
-            ],
-            [
-              -74.35,
-              40.88
-            ],
-            [
-              -74.27,
-              40.88
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 25 at 5:10AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
       "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Minor flooding is occurring and moderate flooding is forecast. * WHERE...Passaic River above Singac. * WHEN...Until further notice. * IMPACTS...At 11.0 feet, Little Falls Road in Fairfield floods. Flooding increases across the Singac section of Little Falls. * ADDITIONAL DETAILS... - At 4:45 AM EST Friday the stage was 9.1 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:45 AM EST Friday was 9.1 feet. - Forecast...The river is expected to rise to a crest of 11.3 feet early tomorrow afternoon. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 11.5 feet on 09/03/2021. - http://www.weather.gov/safety/flood",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
       "sent": "2026-12-25T05:10:00-05:00",
@@ -842,43 +846,39 @@
       }
     },
     {
-      "title": "Flood Warning issued December 25 at 5:02AM EST until December 26 at 10:00AM EST by NWS Upton NY",
+      "title": "Flood Warning issued December 25 at 5:10AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
-      "area": "Bergen, NJ; Passaic, NJ; Orange, NY; Rockland, NY",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey...New York... Ramapo River near Mahwah affecting Passaic, Rockland, Orange and Bergen Counties. For the Ramapo River...including Mahwah...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Ramapo River near Mahwah. * WHEN...Until Saturday morning. * IMPACTS...At 9.0 feet, State Route 202 floods downstream. Moderate flooding along Route 202 and Route 17. Water into backyards. Minor flooding along Brakeshoe Place, Brook Street and Catherine Avenue. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 10.1 feet. - Bankfull stage is 8.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 10.3 feet. - Forecast...The river is expected to fall below flood stage late tonight and continue falling to 6.1 feet early Monday morning. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 10.0 feet on 04/05/1987. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Flooding is occurring or is imminent. Most flood related deaths occur in automobiles. Do not attempt to cross water covered bridges, dips, or low water crossings. Never try to cross a flowing stream, even a small one, on foot. To escape rising water find another route over higher ground. This warning will be in effect until the river falls below its flood stage. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov. The next statement will be issued this afternoon at 515 PM EST.",
-      "sent": "2026-12-25T05:02:00-05:00",
-      "expires": "2026-12-25T17:15:00-05:00",
+      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Moderate flooding is occurring and major flooding is forecast. * WHERE...Passaic River at Pine Brook. * WHEN...Until further notice. * IMPACTS...At 21.0 feet, Widespread flooding in Fairfield, including Bloomfield Avenue. Residences between Route 80 and Route 46 flood. Route 46 East in Wayne is shut down. Commercial properties on Bloomfield Avenue in West Caldwell are flooded. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 20.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 20.0 feet. - Forecast...The river is expected to rise to a crest of 21.1 feet early tomorrow afternoon. - Flood stage is 19.0 feet. - Flood History...This crest compares to a previous crest of 21.1 feet on 10/21/1996. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
+      "sent": "2026-12-25T05:10:00-05:00",
+      "expires": "2026-12-25T17:30:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -74.25,
-              40.96
+              -74.27,
+              40.88
             ],
             [
               -74.3,
-              41.02
+              40.82
             ],
             [
-              -74.17,
-              41.31
+              -74.38,
+              40.81
             ],
             [
-              -74.11,
-              41.28
+              -74.35,
+              40.88
             ],
             [
-              -74.13,
-              41.08
-            ],
-            [
-              -74.25,
-              40.96
+              -74.27,
+              40.88
             ]
           ]
         ]
@@ -1063,185 +1063,107 @@
           ]
         ]
       }
-    },
-    {
-      "title": "Flood Warning issued December 25 at 4:29AM EST until December 25 at 1:30PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Morris, NJ",
-      "description": "* WHAT...Flooding caused by excessive rainfall is occuring along Green Pond Brook at Picatinny Arsenal. * WHERE...Northern Morris County in northern New Jersey... * WHEN...Until 130 PM EST Friday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. * ADDITIONAL DETAILS... - At 428 AM EST, Doppler radar and automated rain gauges indicated heavy rain. Flooding is already occurring in the warned area. Between 4 and 5 inches of rain have fallen. - Flooding impacts will continue, but no additional rainfall is expected. - Some locations that will experience flooding include... Mainly rural areas of Northern Morris County. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
-      "sent": "2026-12-25T04:29:00-05:00",
-      "expires": "2026-12-25T13:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.56,
-              40.93
-            ],
-            [
-              -74.52,
-              40.96
-            ],
-            [
-              -74.49,
-              40.99
-            ],
-            [
-              -74.51,
-              41.01
-            ],
-            [
-              -74.58,
-              40.95
-            ],
-            [
-              -74.56,
-              40.93
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Coastal Flood Advisory issued December 25 at 3:28AM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Advisory",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "area": "Northwestern Burlington; Lower Bucks",
-      "description": "* WHAT...Up to one foot of inundation above ground level expected in low-lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Northwestern Burlington. In Pennsylvania, Lower Bucks. * WHEN...From noon today to 5 PM EST this afternoon. * IMPACTS...At this level, flooding begins on the most vulnerable roads along tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...Due to the water piling up from this morning's high tide cycle, and the runoff from the heavy rainfall, the water levels remain elevated in the back bays including Barnegat Bay.",
-      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-25T03:28:00-05:00",
-      "expires": "2026-12-25T17:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Advisory issued December 25 at 3:28AM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Advisory",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "area": "Ocean; Coastal Ocean",
-      "description": "* WHAT...Up to one foot of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...Ocean and Coastal Ocean. * WHEN...Until 5 PM EST this afternoon. * IMPACTS...Flooding of lots, parks, and roads with only isolated road closures expected. * ADDITIONAL DETAILS...Due to the water piling up from this morning's high tide cycle, and the runoff from the heavy rainfall, the water levels remain elevated in the back bays including Barnegat Bay.",
-      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-25T03:28:00-05:00",
-      "expires": "2026-12-25T17:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
     }
   ],
   "traffic": [
     {
       "type": "incident",
-      "title": "I-90 - NYS Thruway eastbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 49 (I-90) - Depew (Rte 78) starting 12:40 PM, 12/25/2026 [CARS CAD-263590101]",
-      "published": "Fri, 25 Dec 2026 12:40:14 -0500",
+      "title": "Taconic State Parkway southbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway southbound at Exit 17B - Bear Mountain State Parkway (Yorktown) right shoulder of 3 lanes blocked MM 17.5 NYS CAD: 101762080",
+      "published": "Fri, 25 Dec 2026 16:23:23 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.957179,
-      "longitude": -78.583922
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash ,left and center lanes blocked on I-90 - NYS Thruway westbound at Before Exit 53 (I-90) - Buffalo (Downtown) - Canada (I-190) starting 12:26 PM, 12/25/2026 [CARS CAD-263590097]",
-      "published": "Fri, 25 Dec 2026 12:26:12 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.875727,
-      "longitude": -78.787206
-    },
-    {
-      "type": "incident",
-      "title": "US 1&9 southbound : Crash",
-      "description": "NJ DOT - STMC: Crash on US 1&9 Southbound North of Wilson Av (Newark), 1 right lane of 2 lanes closed",
-      "published": "Fri, 25 Dec 2026 12:35:16 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7249298095703,
-      "longitude": -74.1426010131836
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 48 (I-90) - Batavia (Rte 98) starting 12:18 PM, 12/25/2026 [CARS CAD-263590095]",
-      "published": "Fri, 25 Dec 2026 12:18:20 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.018871,
-      "longitude": -78.186139
-    },
-    {
-      "type": "incident",
-      "title": "I-84 westbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on I-84 westbound west of Exit 68A/B (I-84) - Pawling - White Plains (I-684) (Southeast) right shoulder of 2 lanes blocked MM 67.4 CAD #101747080",
-      "published": "Fri, 25 Dec 2026 12:15:44 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.4023,
-      "longitude": -73.6034
-    },
-    {
-      "type": "incident",
-      "title": "Franklin D. Roosevelt Drive northbound : Crash",
-      "description": "NYSDOT - Region 11: Crash on Franklin D. Roosevelt Drive northbound at East 23rd Street (New York) 1 Center lane of 3 lanes blocked",
-      "published": "Fri, 25 Dec 2026 12:15:25 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7337136948335,
-      "longitude": -73.9743887262514
-    },
-    {
-      "type": "incident",
-      "title": "I-190 - Niagara Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash ,right lane blocked on I-190 - Niagara Thruway southbound at Before Exit N7 (I-190) - Church St - Skyway (Rte 5) starting 12:15 PM, 12/25/2026 [CARS CAD-263590093]",
-      "published": "Fri, 25 Dec 2026 12:15:38 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.880086,
-      "longitude": -78.87889
-    },
-    {
-      "type": "incident",
-      "title": "Sprain Brook State Pkwy southbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Sprain Brook State Pkwy southbound at Exit - Jackson Avenue (Greenburgh) right shoulder of 3 lanes blocked MM 4.7 CAD #101748080",
-      "published": "Fri, 25 Dec 2026 12:08:14 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.9942,
-      "longitude": -73.8371
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 48A (I-90) - Pembroke (Rte 77) starting 11:59 AM, 12/25/2026 [CARS CAD-263590091]",
-      "published": "Fri, 25 Dec 2026 11:59:36 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.010916,
-      "longitude": -78.360825
-    },
-    {
-      "type": "incident",
-      "title": "I-91 southbound : Emergency construction",
-      "description": "ConnDOT: Emergency Road Work (Construction) on I-91 Southbound between Exits 29A and 27. The right lane is closed. Reported Friday, December 25 at 11:58 am.",
-      "published": "Fri, 25 Dec 2026 11:59:45 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.762787,
-      "longitude": -72.666894
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 49 (I-90) - Depew (Rte 78) starting 11:56 AM, 12/25/2026 [CARS CAD-263590090]",
-      "published": "Fri, 25 Dec 2026 11:56:48 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.952181,
-      "longitude": -78.602434
+      "latitude": 41.2983,
+      "longitude": -73.8229
     },
     {
       "type": "incident",
       "title": "I-90 - NYS Thruway eastbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 49 (I-90) - Depew (Rte 78) starting 11:00 AM, 12/25/2026 [CARS CAD-263590072]",
-      "published": "Fri, 25 Dec 2026 11:00:42 -0500",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 57 (I-90) - Hamburg (Rte 75) starting 4:22 PM, 12/25/2026 [CARS CAD-263590164]",
+      "published": "Fri, 25 Dec 2026 16:22:58 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.958681,
-      "longitude": -78.578359
+      "latitude": 42.7446,
+      "longitude": -78.839621
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway eastbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 48A (I-90) - Pembroke (Rte 77) starting 4:21 PM, 12/25/2026 [CARS CAD-263590161]",
+      "published": "Fri, 25 Dec 2026 16:21:49 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.013077,
+      "longitude": -78.323325
+    },
+    {
+      "type": "incident",
+      "title": "Sprain Brook State Pkwy southbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on Sprain Brook State Pkwy southbound north of Exit - Jackson Avenue (Greenburgh) right shoulder of 3 lanes blocked MM 4.6 NYS CAD: 101761080",
+      "published": "Fri, 25 Dec 2026 16:06:36 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.9929,
+      "longitude": -73.838
+    },
+    {
+      "type": "incident",
+      "title": "NY 5 westbound : Crash",
+      "description": "NYSDOT - Region 3: Crash on NY 5 westbound between Fay Rd. (Geddes) and S. Orchard Rd. (Syracuse) All lanes closed",
+      "published": "Fri, 25 Dec 2026 15:55:38 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.0473029171978,
+      "longitude": -76.1992109299315
+    },
+    {
+      "type": "incident",
+      "title": "NY 19 both directions : Building fire",
+      "description": "NYSDOT - Region 6: Building fire on NY 19 both directions CR 9 (Scio) All lanes closed State Route 19 traffic to use W Sciota ST to Rail Road Ave to CR 9 back to State Route 19.",
+      "published": "Fri, 25 Dec 2026 15:27:37 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.1719389067877,
+      "longitude": -77.9787257821626
+    },
+    {
+      "type": "incident",
+      "title": "CT 15 northbound : Debris spill",
+      "description": "ConnDOT: Flooding on RT 15 Northbound between Exits 53 and 58A. The right lane is closed. Reported Friday, December 25 at 2:05 pm.",
+      "published": "Fri, 25 Dec 2026 14:10:49 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.394448,
+      "longitude": -72.873304
+    },
+    {
+      "type": "incident",
+      "title": "CT 15 southbound : Debris spill",
+      "description": "ConnDOT: Flooding on RT 15 Southbound between Exits 58A and 53. The left lane is closed. Reported Friday, December 25 at 2:07 pm.",
+      "published": "Fri, 25 Dec 2026 14:10:00 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.400317,
+      "longitude": -72.866966
+    },
+    {
+      "type": "incident",
+      "title": "RT 32 : Other",
+      "description": "ConnDOT: Baltic Rd (SR 610), Both Directions CLOSED between RT 32 & Plains Rd because of Water over the Road. Reported Friday, December 25 at 2:03 pm.",
+      "published": "Fri, 25 Dec 2026 14:05:17 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.596771,
+      "longitude": -72.126867
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: CT-147, Both Directions CLOSED at Miller Rd because of Water over the Road. Reported Friday, December 25 at 1:24 pm.",
+      "published": "Fri, 25 Dec 2026 13:25:30 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.497399,
+      "longitude": -72.710198
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: CT-157, Both Directions CLOSED at Wadsworth Falls because of Water over the Road. Reported Friday, December 25 at 1:19 pm.",
+      "published": "Fri, 25 Dec 2026 13:20:32 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.536151,
+      "longitude": -72.687466
     },
     {
       "type": "incident",
@@ -1407,30 +1329,12 @@
     },
     {
       "type": "incident",
-      "title": "NJ 49 eastbound : Utility Pole Down",
-      "description": "NJ DOT - TOC South: Utility Pole Down on NJ 49 Eastbound East of NJ 55 (Millville), right shoulder closed",
-      "published": "Fri, 25 Dec 2026 11:28:18 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 39.3917617797852,
-      "longitude": -75.0078430175781
-    },
-    {
-      "type": "incident",
       "title": "OTHER : Other",
       "description": "ConnDOT: RT-668 Butts Bridge Rd CLOSED because of a Tree Down in Wires. Reported Thursday, December 24 at 7:45 pm.",
       "published": "Fri, 25 Dec 2026 04:21:28 -0500",
       "link": "https://511nj.org/",
       "latitude": 41.649084,
       "longitude": -71.963508
-    },
-    {
-      "type": "incident",
-      "title": "OTHER : Other",
-      "description": "ConnDOT: SR528 Turnpike Rd CLOSED in both directions at Rosehaven Rd due to wires down in roadway. Reported Thursday, December 24 at 6:10 pm.",
-      "published": "Thu, 24 Dec 2026 18:12:35 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.008759,
-      "longitude": -72.439459
     },
     {
       "type": "incident",
@@ -1497,66 +1401,12 @@
     },
     {
       "type": "construction",
-      "title": "NY 408 both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , utility work on NY 408 both directions between Sand Hill Rd (Mount Morris) and Main Street; NY 36 (Mount Morris) All lanes of 1 lane until 3:00 PM Alternating Right/Left Lane/shoulder closures with flaggers as needed.",
-      "published": "Fri, 25 Dec 2026 09:01:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.7208272467793,
-      "longitude": -77.8871124367956
-    },
-    {
-      "type": "construction",
-      "title": "I-81 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , drainage improvements on I-81 northbound between Exit 23 - NY 370 East; Park Street; Hiawatha Boulevard (Syracuse) and Exit 8 - US 11; Mattydale (Salina) All lanes of 3 lanes open until 3:00 PM ; Alternating left and right lane closures",
-      "published": "Fri, 25 Dec 2026 09:01:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.068338323482,
-      "longitude": -76.1667355284952
-    },
-    {
-      "type": "construction",
       "title": "I-481 southbound : Construction",
       "description": "NYSDOT - Region 3: Construction , roadwork on I-481 southbound Exit 89B - Kirkville Road; CR 53 (De Witt) to Exit 88 - I-690 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
       "published": "Fri, 25 Dec 2026 09:01:07 -0500",
       "link": "https://511nj.org/",
       "latitude": 43.083364,
       "longitude": -76.053714
-    },
-    {
-      "type": "construction",
-      "title": "CR-210/Gillett Rd both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , bridge work on CR-210/Gillett Rd both directions from CR-11/Lyell Rd (Ogden) to BIG RIDGE RD (Ogden) All lanes closed until 3:00 PM detour in place",
-      "published": "Fri, 25 Dec 2026 09:01:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.1671890056194,
-      "longitude": -77.7742123167729
-    },
-    {
-      "type": "construction",
-      "title": "S CROUSE AVE northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , longterm construction on S CROUSE AVE northbound between E ADAMS ST (Syracuse) and NY-5 - ERIE BLVD E (Syracuse) 1 Right lane of 2 lanes closed until 3:00 PM",
-      "published": "Fri, 25 Dec 2026 09:01:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.043027,
-      "longitude": -76.136618
-    },
-    {
-      "type": "construction",
-      "title": "I-81 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , drainage improvements on I-81 southbound between Exit 8 - US 11; Mattydale (Salina) and 5A - Hiawatha Blvd (Syracuse) All lanes of 3 lanes open until 3:00 PM ; Alternating left and right lane closures",
-      "published": "Fri, 25 Dec 2026 09:01:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.108252,
-      "longitude": -76.149552
-    },
-    {
-      "type": "construction",
-      "title": "I-81 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , drainage improvements on I-81 northbound between Exit 78 (Old Exit 16) - US 11; Nedrow; Onondaga Nation (Onondaga) and Exit 16A - I-481 (Syracuse) All lanes of 3 lanes open until 3:00 PM ; Alternating left and right lane closures",
-      "published": "Fri, 25 Dec 2026 09:00:22 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.9524358170613,
-      "longitude": -76.1383555013009
     },
     {
       "type": "construction",
@@ -1578,129 +1428,12 @@
     },
     {
       "type": "construction",
-      "title": "I-690 eastbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-690 eastbound between Exit 15 - West St (Syracuse) and Exit 17 - Teall Ave (Syracuse) All lanes of 2 lanes open until 3:00 PM ; Alternating lane closures",
-      "published": "Fri, 25 Dec 2026 09:00:23 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.054206,
-      "longitude": -76.156108
-    },
-    {
-      "type": "construction",
-      "title": "I-690 eastbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , longterm construction on I-690 eastbound ramp from North Geddes Street (Syracuse) All lanes of 1 lane open until 3:00 PM ; Alternating shoulder closures",
-      "published": "Fri, 25 Dec 2026 09:00:23 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.055727,
-      "longitude": -76.168776
-    },
-    {
-      "type": "construction",
-      "title": "NY 19 southbound : Construction",
-      "description": "NYSDOT - Region 4: Construction , gas main repairs on NY 19 southbound from 1250 Fox Rd (Middlebury) to 1266 Fox Rd (Middlebury) right shoulder of 1 lane closed intermittently until 3:30 PM",
-      "published": "Fri, 25 Dec 2026 09:00:16 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.8206364559781,
-      "longitude": -78.0947233434996
-    },
-    {
-      "type": "construction",
-      "title": "IRVING AVE both directions : Construction",
-      "description": "NYSDOT - Region 3: Construction , longterm construction on IRVING AVE both directions between E ADAMS ST (Syracuse) and E FAYETTE ST (Syracuse) All lanes of 1 lane open until 3:00 PM ; Alternating one-way traffic with flaggers",
-      "published": "Fri, 25 Dec 2026 09:00:20 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0427520182119,
-      "longitude": -76.1378729532482
-    },
-    {
-      "type": "construction",
-      "title": "I-481 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-481 northbound between Exit 86B (Old Exit 3W) - NY 5; NY 92 (De Witt) and Exit 89B (Old Exit 5W) - Kirkville Road; CR 53 (De Witt) All lanes of 2 lanes open until 3:00 PM ; Alternating left and right lane closures",
-      "published": "Fri, 25 Dec 2026 09:00:21 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0321009526616,
-      "longitude": -76.060574819744
-    },
-    {
-      "type": "construction",
-      "title": "RIDGEWAY AVE both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , installation of traffic management systems on RIDGEWAY AVE both directions between MT READ BLVD (Rochester) and LAGRANGE AVE (Rochester) All lanes of 2 lanes until 4:00 PM Alternating Right/Left Lane/shoulder closures with flaggers as needed.",
-      "published": "Fri, 25 Dec 2026 09:00:21 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.19392,
-      "longitude": -77.659982586632
-    },
-    {
-      "type": "construction",
-      "title": "NY 18 both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , installation of traffic management systems on NY 18 both directions between Stone Road (Greece) and Denise Road (Greece) All lanes of 2 lanes until 4:00 PM Alternating Right/Left Lane/shoulder closures with flaggers as needed at various intersections for signal replacements",
-      "published": "Fri, 25 Dec 2026 09:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.2233778455178,
-      "longitude": -77.6414683279083
-    },
-    {
-      "type": "construction",
-      "title": "NJ 12 westbound : Construction",
-      "description": "NJ DOT - STMC: Roadwork on NJ 12 Westbound from In the vicinity of Horseshoe Bend Rd (Frenchtown) to CR 519 (Kingwood Twp) Friday December 25, 2026 07:30 AM thru 03:00 PM, right shoulder closed",
-      "published": "Fri, 25 Dec 2026 07:30:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.522819519043,
-      "longitude": -75.0479583740234
-    },
-    {
-      "type": "construction",
-      "title": "NY 259 northbound : Construction",
-      "description": "NYSDOT - Region 4: Construction , construction on NY 259 northbound between NY 531 (Ogden) and Nichols Street -NY-31 (Ogden) right shoulder of 3 lanes closed until 4:00 PM",
-      "published": "Fri, 25 Dec 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.1758801968334,
-      "longitude": -77.8045751372333
-    },
-    {
-      "type": "construction",
-      "title": "NY 54 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , utility work on NY 54 both directions Liberty Street; End NY 415 overlap (Bath) to West Morris Street; start NY 415 overlap (Bath) All lanes of 1 lane open until 3:30 PM",
-      "published": "Fri, 25 Dec 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.3370261874854,
-      "longitude": -77.3183780497784
-    },
-    {
-      "type": "construction",
       "title": "I-787 both directions : Construction",
       "description": "NYSDOT TMC - Albany: Construction, bridge work on I-787 both directions Exit 9E; NY 7 eastbound (Colonie) All lanes of 2 lanes open northbound 1 Right lane and shoulder of 2 lanes closed southbound until 5:00 PM",
       "published": "Fri, 25 Dec 2026 10:00:10 -0500",
       "link": "https://511nj.org/",
       "latitude": 42.7385748515558,
       "longitude": -73.6988234601169
-    },
-    {
-      "type": "construction",
-      "title": "NY 13 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on NY 13 northbound between West State Street; NY 13 (Ithaca) and West Seneca Street; NY 79 (Ithaca) 1 Left lane of 4 lanes closed until 3:30 PM",
-      "published": "Fri, 25 Dec 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.439359,
-      "longitude": -76.508354
-    },
-    {
-      "type": "construction",
-      "title": "NY 21 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , roadwork on NY 21 both directions CR 66 (Hornellsville) to Town of Almond; Town of Hornellsville Line (Hornellsville) All lanes of 1 lane open until 3:30 PM Alternating shoulder closure",
-      "published": "Fri, 25 Dec 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.3395902280769,
-      "longitude": -77.7195004402066
-    },
-    {
-      "type": "construction",
-      "title": "NY 15 both directions : Construction",
-      "description": "NYSDOT - Region 4: Construction , traffic signal repairs on NY 15 both directions from Jefferson Road; NY 252 (Henrietta) to Lehigh Station Road; NY 253 (Henrietta) All lanes and both shoulder closed intermittently until 3:00 PM",
-      "published": "Fri, 25 Dec 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0885491274652,
-      "longitude": -77.636060254438
     },
     {
       "type": "construction",
@@ -1722,66 +1455,12 @@
     },
     {
       "type": "construction",
-      "title": "NY 54 both directions : Construction",
-      "description": "NYSDOT - Region 6: Construction , utility work on NY 54 both directions Liberty Street; End NY 415 overlap (Bath) to Liberty Street; End NY 415 overlap (Bath) All lanes and both shoulder of 1 lane open southbound; All lanes of 1 lane open northbound until 3:30 PM 2 lanes reduced to 1 lane.",
-      "published": "Fri, 25 Dec 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.3370539098018,
-      "longitude": -77.317973379498
-    },
-    {
-      "type": "construction",
-      "title": "NY 79 westbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on NY 79 westbound at South Meadow Street; NY 13 (Ithaca) All lanes of 2 lanes open until 3:30 PM ; Alternating one-way traffic with flaggers",
-      "published": "Fri, 25 Dec 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.44008,
-      "longitude": -76.508389
-    },
-    {
-      "type": "construction",
       "title": "I-481 southbound : Construction",
       "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 southbound between Exit 86 (Old Exit 3W) - NY 5; NY 92 (De Witt) and I-481; I-81 (Onondaga) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
       "published": "Fri, 25 Dec 2026 07:00:08 -0500",
       "link": "https://511nj.org/",
       "latitude": 43.0376361561872,
       "longitude": -76.0561814225072
-    },
-    {
-      "type": "construction",
-      "title": "I-690 westbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-690 westbound between I-81 Northbound (Syracuse) and Hiawatha Blvd/State Fair Blvd on ramp (Syracuse) 1 Right lane of 3 lanes closed until 3:00 PM ; Alternating lane closures",
-      "published": "Fri, 25 Dec 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0518668705586,
-      "longitude": -76.147720154461
-    },
-    {
-      "type": "construction",
-      "title": "NY 31 westbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on NY 31 westbound between Van Hoesen Road (Clay) and Grange Road (Clay) right shoulder of 1 lane closed until 4:00 PM",
-      "published": "Fri, 25 Dec 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.1859818277174,
-      "longitude": -76.1820441173921
-    },
-    {
-      "type": "construction",
-      "title": "NY 174 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , utility work on NY 174 northbound between Sevier Road (Marcellus) and Coon Hill Road (Marcellus) All lanes of 1 lane open until 3:00 PM ; No lane or shouler closures",
-      "published": "Fri, 25 Dec 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.9089942308725,
-      "longitude": -76.323242769396
-    },
-    {
-      "type": "construction",
-      "title": "I-81 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , drainage improvements on I-81 southbound between Exit 1C (Old Exit 17) - South Salina Street; Brighton Avenue; State Street (Syracuse) and Exit 78 (Old Exit 16) - US 11; Nedrow; Onondaga Nation (Onondaga) All lanes of 2 lanes open until 3:00 PM ; Alternating left and right lane closures",
-      "published": "Fri, 25 Dec 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0199654196533,
-      "longitude": -76.1405422028076
     },
     {
       "type": "construction",
@@ -1814,7 +1493,7 @@
       "type": "construction",
       "title": "NJ 5 eastbound : Emergency maintenance",
       "description": "NJ DOT - STMC: Emergency Maintenance on NJ 5 Eastbound West of CR 505 (Edgewater), All lanes closed",
-      "published": "Thu, 24 Dec 2026 14:36:38 -0500",
+      "published": "Fri, 25 Dec 2026 14:25:08 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.8335304260254,
       "longitude": -73.9734115600586
@@ -2543,8 +2222,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 39 records",
-    "construction": "available: 117 records",
+    "incidents": "available: 36 records",
+    "construction": "available: 92 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
