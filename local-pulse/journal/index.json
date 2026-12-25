@@ -2,24 +2,60 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 54,
-    "briefsSent": 52,
+    "dayNumber": 55,
+    "briefsSent": 53,
     "writtenByAI": 0,
     "daysWith": {
       "crash or closure": 26,
-      "weather alert": 13,
-      "flooding": 10,
+      "weather alert": 14,
+      "flooding": 11,
       "rain": 12,
-      "cold or frost": 18,
-      "construction": 50,
+      "cold or frost": 19,
+      "construction": 51,
       "quiet day": 0
     },
-    "screenshots": 52,
+    "screenshots": 53,
     "townRequests": 0,
     "areasCovered": 68,
-    "areaMessagesLastRun": 67
+    "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-25",
+      "sentAt": "2026-12-25T17:48:55.108130+00:00",
+      "message": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 3 construction zones could slow you down. It's 38°F, Mostly Cloudy, up to 38°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "weather alert",
+        "flooding",
+        "construction",
+        "cold or frost"
+      ],
+      "nearbyIncidents": 0,
+      "nearbyConstruction": 3,
+      "weatherAlerts": [
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Advisory",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Coastal Flood Advisory"
+      ],
+      "weather": {
+        "now": "38°F, Mostly Cloudy",
+        "low": 31,
+        "high": 38,
+        "maxRainChance": 0,
+        "wettestHour": "12 PM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-25.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-24",
       "sentAt": "2026-12-24T17:47:19.338395+00:00",

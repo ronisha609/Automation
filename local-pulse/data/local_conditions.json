@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:25:38.032375+00:00",
+  "generatedAt": "2026-12-25T17:48:42.842889+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,16 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-12-25T11:00:00-05:00",
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "windSpeed": "20 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "startTime": "2026-12-25T12:00:00-05:00",
         "temperature": 38,
@@ -127,10 +117,59 @@
         "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0,
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-12-25T23:00:00-05:00",
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Clear",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ]
   },
   "alerts": [
+    {
+      "title": "Flood Warning issued December 25 at 12:38PM EST until December 25 at 7:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Middlesex, NJ; Somerset, NJ",
+      "description": "...Observed flooding changed to Minor severity and increased in duration for the following rivers in New Jersey... Raritan River At Manville affecting Middlesex and Somerset Counties. * WHAT...Minor flooding is occurring. * WHERE...Raritan River at Manville. * WHEN...Until this evening. * IMPACTS...At 15.0 feet, Dukes Parkway begins to flood in Hillsborough. * ADDITIONAL DETAILS... - At 11:15 AM EST Friday the stage was 15.2 feet and falling. - Recent Activity...The maximum river stage in the 24 hours ending at 11:15 AM EST Friday was 17.6 feet. - Forecast...The river is expected to fall to 7.5 feet Monday morning. - Flood stage is 14.0 feet. - Flood History...This crest compares to a previous crest of 14.9 feet on 03/11/2011. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this evening by 700 PM EST.",
+      "sent": "2026-12-25T12:38:00-05:00",
+      "expires": "2026-12-25T19:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.64,
+              40.58
+            ],
+            [
+              -74.56,
+              40.57
+            ],
+            [
+              -74.56,
+              40.52
+            ],
+            [
+              -74.71,
+              40.54
+            ],
+            [
+              -74.64,
+              40.58
+            ]
+          ]
+        ]
+      }
+    },
     {
       "title": "Flood Warning issued December 25 at 10:46AM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
@@ -506,45 +545,6 @@
       }
     },
     {
-      "title": "Flood Warning issued December 25 at 7:02AM EST until December 25 at 1:00PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Middlesex, NJ; Somerset, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Raritan River At Bound Brook affecting Somerset and Middlesex Counties. Raritan River At Manville affecting Somerset and Middlesex Counties. For the Raritan River...including Bound Brook, Manville...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and Minor flooding is forecast. * WHERE...Raritan River at Manville. * WHEN...Until this afternoon. * IMPACTS...At 15.0 feet, Dukes Parkway begins to flood in Hillsborough. * ADDITIONAL DETAILS... - At 6:15 AM EST Friday the stage was 16.9 feet. - Forecast...The river is expected to fall to 15.0 feet this morning. It will then fall below flood stage this afternoon. - Flood stage is 14.0 feet. - Flood History...This crest compares to a previous crest of 14.9 feet on 03/11/2011. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 100 PM EST.",
-      "sent": "2026-12-25T07:02:00-05:00",
-      "expires": "2026-12-25T13:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.64,
-              40.58
-            ],
-            [
-              -74.56,
-              40.57
-            ],
-            [
-              -74.56,
-              40.52
-            ],
-            [
-              -74.71,
-              40.54
-            ],
-            [
-              -74.64,
-              40.58
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "title": "Flood Warning issued December 25 at 5:29AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -631,12 +631,12 @@
       }
     },
     {
-      "title": "Flood Warning issued December 25 at 5:10AM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 25 at 5:10AM EST until December 27 at 10:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
-      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Minor flooding is occurring and moderate flooding is forecast. * WHERE...Passaic River above Singac. * WHEN...Until further notice. * IMPACTS...At 11.0 feet, Little Falls Road in Fairfield floods. Flooding increases across the Singac section of Little Falls. * ADDITIONAL DETAILS... - At 4:45 AM EST Friday the stage was 9.1 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:45 AM EST Friday was 9.1 feet. - Forecast...The river is expected to rise to a crest of 11.3 feet early tomorrow afternoon. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 11.5 feet on 09/03/2021. - http://www.weather.gov/safety/flood",
+      "area": "Morris, NJ; Somerset, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. This approaches the flood of record. * WHERE...Passaic River at Millington. * WHEN...Until Sunday evening. * IMPACTS...At 8.5 feet, Commercial properties along Valley Road in Long Hill Township begin to flood. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 8.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 8.0 feet. - Forecast...The river is expected to rise to a crest of 8.6 feet just after midnight tonight. It will then fall below flood stage Sunday evening. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 8.6 feet on 08/14/1942. - http://www.weather.gov/safety/flood",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
       "sent": "2026-12-25T05:10:00-05:00",
       "expires": "2026-12-25T17:30:00-05:00",
@@ -646,110 +646,24 @@
         "coordinates": [
           [
             [
-              -74.24,
-              40.93
+              -74.57,
+              40.7
             ],
             [
-              -74.23,
-              40.92
+              -74.48,
+              40.7
             ],
             [
-              -74.25,
-              40.86
+              -74.48,
+              40.62
             ],
             [
-              -74.27,
-              40.88
+              -74.57,
+              40.62
             ],
             [
-              -74.35,
-              40.88
-            ],
-            [
-              -74.33,
-              40.93
-            ],
-            [
-              -74.24,
-              40.93
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 25 at 5:10AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Moderate flooding is occurring and major flooding is forecast. * WHERE...Passaic River at Pine Brook. * WHEN...Until further notice. * IMPACTS...At 21.0 feet, Widespread flooding in Fairfield, including Bloomfield Avenue. Residences between Route 80 and Route 46 flood. Route 46 East in Wayne is shut down. Commercial properties on Bloomfield Avenue in West Caldwell are flooded. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 20.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 20.0 feet. - Forecast...The river is expected to rise to a crest of 21.1 feet early tomorrow afternoon. - Flood stage is 19.0 feet. - Flood History...This crest compares to a previous crest of 21.1 feet on 10/21/1996. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
-      "sent": "2026-12-25T05:10:00-05:00",
-      "expires": "2026-12-25T17:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.27,
-              40.88
-            ],
-            [
-              -74.3,
-              40.82
-            ],
-            [
-              -74.38,
-              40.81
-            ],
-            [
-              -74.35,
-              40.88
-            ],
-            [
-              -74.27,
-              40.88
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 25 at 5:10AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Essex, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Minor flooding is occurring and major flooding is forecast. * WHERE...Passaic River at Little Falls. * WHEN...Until further notice. * IMPACTS...At 9.5 feet, Route 46 in Wayne is subject to closures. Riverside Drive in Wayne floods. Flooding in Little Falls worsens as homes on William Street and Zeliff Avenue take on water. Arch Street and Temple Street bridges in Paterson are subject to closures. Also in Paterson, portions of Watson Street, Hillman Street, Bergen Street, east Holsman Street, North 1st Street, Fifth Avenue, Sixth Avenue, and Goodwin Street are also subject to closures due to flooding. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 7.3 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 7.3 feet. - Forecast...The river is expected to rise to a crest of 9.4 feet tomorrow evening. - Flood stage is 7.0 feet. - Flood History...This crest compares to a previous crest of 9.4 feet on 05/19/1989. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
-      "sent": "2026-12-25T05:10:00-05:00",
-      "expires": "2026-12-25T17:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.14,
-              40.95
-            ],
-            [
-              -74.14,
-              40.89
-            ],
-            [
-              -74.25,
-              40.86
-            ],
-            [
-              -74.23,
-              40.92
-            ],
-            [
-              -74.14,
-              40.95
+              -74.57,
+              40.7
             ]
           ]
         ]
@@ -803,12 +717,12 @@
       }
     },
     {
-      "title": "Flood Warning issued December 25 at 5:10AM EST until December 27 at 10:00PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 25 at 5:10AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
-      "area": "Morris, NJ; Somerset, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. This approaches the flood of record. * WHERE...Passaic River at Millington. * WHEN...Until Sunday evening. * IMPACTS...At 8.5 feet, Commercial properties along Valley Road in Long Hill Township begin to flood. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 8.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 8.0 feet. - Forecast...The river is expected to rise to a crest of 8.6 feet just after midnight tonight. It will then fall below flood stage Sunday evening. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 8.6 feet on 08/14/1942. - http://www.weather.gov/safety/flood",
+      "area": "Essex, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Minor flooding is occurring and major flooding is forecast. * WHERE...Passaic River at Little Falls. * WHEN...Until further notice. * IMPACTS...At 9.5 feet, Route 46 in Wayne is subject to closures. Riverside Drive in Wayne floods. Flooding in Little Falls worsens as homes on William Street and Zeliff Avenue take on water. Arch Street and Temple Street bridges in Paterson are subject to closures. Also in Paterson, portions of Watson Street, Hillman Street, Bergen Street, east Holsman Street, North 1st Street, Fifth Avenue, Sixth Avenue, and Goodwin Street are also subject to closures due to flooding. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 7.3 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 7.3 feet. - Forecast...The river is expected to rise to a crest of 9.4 feet tomorrow evening. - Flood stage is 7.0 feet. - Flood History...This crest compares to a previous crest of 9.4 feet on 05/19/1989. - http://www.weather.gov/safety/flood",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
       "sent": "2026-12-25T05:10:00-05:00",
       "expires": "2026-12-25T17:30:00-05:00",
@@ -818,24 +732,110 @@
         "coordinates": [
           [
             [
-              -74.57,
-              40.7
+              -74.14,
+              40.95
             ],
             [
-              -74.48,
-              40.7
+              -74.14,
+              40.89
             ],
             [
-              -74.48,
-              40.62
+              -74.25,
+              40.86
             ],
             [
-              -74.57,
-              40.62
+              -74.23,
+              40.92
             ],
             [
-              -74.57,
-              40.7
+              -74.14,
+              40.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 25 at 5:10AM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Moderate flooding is occurring and major flooding is forecast. * WHERE...Passaic River at Pine Brook. * WHEN...Until further notice. * IMPACTS...At 21.0 feet, Widespread flooding in Fairfield, including Bloomfield Avenue. Residences between Route 80 and Route 46 flood. Route 46 East in Wayne is shut down. Commercial properties on Bloomfield Avenue in West Caldwell are flooded. * ADDITIONAL DETAILS... - At 4:30 AM EST Friday the stage was 20.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:30 AM EST Friday was 20.0 feet. - Forecast...The river is expected to rise to a crest of 21.1 feet early tomorrow afternoon. - Flood stage is 19.0 feet. - Flood History...This crest compares to a previous crest of 21.1 feet on 10/21/1996. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
+      "sent": "2026-12-25T05:10:00-05:00",
+      "expires": "2026-12-25T17:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.27,
+              40.88
+            ],
+            [
+              -74.3,
+              40.82
+            ],
+            [
+              -74.38,
+              40.81
+            ],
+            [
+              -74.35,
+              40.88
+            ],
+            [
+              -74.27,
+              40.88
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 25 at 5:10AM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Chatham affecting Somerset and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Millington affecting Somerset and Morris Counties. .Major flooding impacts are expected along the Passaic River through this weekend. For the Passaic River...including Chatham, Little Falls, Millington, Pine Brook, Singac...Major flooding is forecast. * WHAT...Minor flooding is occurring and moderate flooding is forecast. * WHERE...Passaic River above Singac. * WHEN...Until further notice. * IMPACTS...At 11.0 feet, Little Falls Road in Fairfield floods. Flooding increases across the Singac section of Little Falls. * ADDITIONAL DETAILS... - At 4:45 AM EST Friday the stage was 9.1 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:45 AM EST Friday was 9.1 feet. - Forecast...The river is expected to rise to a crest of 11.3 feet early tomorrow afternoon. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 11.5 feet on 09/03/2021. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 530 PM EST.",
+      "sent": "2026-12-25T05:10:00-05:00",
+      "expires": "2026-12-25T17:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.24,
+              40.93
+            ],
+            [
+              -74.23,
+              40.92
+            ],
+            [
+              -74.25,
+              40.86
+            ],
+            [
+              -74.27,
+              40.88
+            ],
+            [
+              -74.35,
+              40.88
+            ],
+            [
+              -74.33,
+              40.93
+            ],
+            [
+              -74.24,
+              40.93
             ]
           ]
         ]
@@ -885,12 +885,12 @@
       }
     },
     {
-      "title": "Flood Warning issued December 25 at 4:58AM EST until December 26 at 10:00AM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 25 at 4:58AM EST until December 26 at 1:00AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
-      "area": "Bergen, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Pequannock River Below Macopin Dam affecting Passaic and Morris Counties. Ramapo River At Pompton Lakes affecting Bergen, Passaic and Morris Counties. For the Ramapo River...including Pompton Lakes...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Ramapo River at Pompton Lakes. * WHEN...Until Saturday morning. * IMPACTS...At 13.5 feet, Hamburg Turnpike is closed between Route 202 and Riverview Road. Many residences are flooded south of Dawes Highway. * ADDITIONAL DETAILS... - At 4:15 AM EST Friday the stage was 13.6 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:15 AM EST Friday was 13.7 feet. - Forecast...The river is expected to fall below flood stage just after midnight tonight and continue falling to 9.0 feet early Monday morning. - Flood stage is 11.5 feet. - Flood History...This crest compares to a previous crest of 13.7 feet on 10/13/2005. - http://www.weather.gov/safety/flood",
+      "area": "Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Pequannock River Below Macopin Dam affecting Passaic and Morris Counties. Ramapo River At Pompton Lakes affecting Bergen, Passaic and Morris Counties. For the Ramapo River...including Pompton Lakes...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Pequannock River below Macopin Dam. * WHEN...Until late tonight. * IMPACTS...At 5.5 feet, Road closures begin in both Butler and Bloomingdale due to flooding. * ADDITIONAL DETAILS... - At 4:25 AM EST Friday the stage was 6.0 feet. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:25 AM EST Friday was 6.0 feet. - Forecast...The river is expected to fall below flood stage this evening and continue falling to 4.6 feet early Monday morning. - Flood stage is 5.5 feet. - Flood History...This crest compares to a previous crest of 6.0 feet on 12/25/2020. - http://www.weather.gov/safety/flood",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 500 PM EST.",
       "sent": "2026-12-25T04:58:00-05:00",
       "expires": "2026-12-25T17:00:00-05:00",
@@ -900,32 +900,32 @@
         "coordinates": [
           [
             [
-              -74.31,
-              40.96
+              -74.3,
+              41.01
             ],
             [
-              -74.25,
-              40.95
-            ],
-            [
-              -74.25,
-              40.96
-            ],
-            [
-              -74.24,
-              40.98
+              -74.28,
+              41.01
             ],
             [
               -74.3,
-              41
+              40.97
             ],
             [
-              -74.32,
+              -74.33,
+              40.97
+            ],
+            [
+              -74.41,
               40.99
             ],
             [
-              -74.31,
-              40.96
+              -74.38,
+              41.04
+            ],
+            [
+              -74.3,
+              41.01
             ]
           ]
         ]
@@ -971,12 +971,12 @@
       }
     },
     {
-      "title": "Flood Warning issued December 25 at 4:58AM EST until December 26 at 1:00AM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 25 at 4:58AM EST until December 26 at 10:00AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
-      "area": "Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Pequannock River Below Macopin Dam affecting Passaic and Morris Counties. Ramapo River At Pompton Lakes affecting Bergen, Passaic and Morris Counties. For the Ramapo River...including Pompton Lakes...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Pequannock River below Macopin Dam. * WHEN...Until late tonight. * IMPACTS...At 5.5 feet, Road closures begin in both Butler and Bloomingdale due to flooding. * ADDITIONAL DETAILS... - At 4:25 AM EST Friday the stage was 6.0 feet. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:25 AM EST Friday was 6.0 feet. - Forecast...The river is expected to fall below flood stage this evening and continue falling to 4.6 feet early Monday morning. - Flood stage is 5.5 feet. - Flood History...This crest compares to a previous crest of 6.0 feet on 12/25/2020. - http://www.weather.gov/safety/flood",
+      "area": "Bergen, NJ; Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Pequannock River Below Macopin Dam affecting Passaic and Morris Counties. Ramapo River At Pompton Lakes affecting Bergen, Passaic and Morris Counties. For the Ramapo River...including Pompton Lakes...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Ramapo River at Pompton Lakes. * WHEN...Until Saturday morning. * IMPACTS...At 13.5 feet, Hamburg Turnpike is closed between Route 202 and Riverview Road. Many residences are flooded south of Dawes Highway. * ADDITIONAL DETAILS... - At 4:15 AM EST Friday the stage was 13.6 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:15 AM EST Friday was 13.7 feet. - Forecast...The river is expected to fall below flood stage just after midnight tonight and continue falling to 9.0 feet early Monday morning. - Flood stage is 11.5 feet. - Flood History...This crest compares to a previous crest of 13.7 feet on 10/13/2005. - http://www.weather.gov/safety/flood",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 500 PM EST.",
       "sent": "2026-12-25T04:58:00-05:00",
       "expires": "2026-12-25T17:00:00-05:00",
@@ -986,32 +986,32 @@
         "coordinates": [
           [
             [
+              -74.31,
+              40.96
+            ],
+            [
+              -74.25,
+              40.95
+            ],
+            [
+              -74.25,
+              40.96
+            ],
+            [
+              -74.24,
+              40.98
+            ],
+            [
               -74.3,
-              41.01
+              41
             ],
             [
-              -74.28,
-              41.01
-            ],
-            [
-              -74.3,
-              40.97
-            ],
-            [
-              -74.33,
-              40.97
-            ],
-            [
-              -74.41,
+              -74.32,
               40.99
             ],
             [
-              -74.38,
-              41.04
-            ],
-            [
-              -74.3,
-              41.01
+              -74.31,
+              40.96
             ]
           ]
         ]
@@ -1137,48 +1137,102 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "Garden State Parkway northbound : Crash",
-      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway northbound South of Exit 89A - NJ 70 East (Lakewood Twp) 1 Left lane of 5 lanes blocked",
-      "published": "Fri, 25 Dec 2026 11:23:52 -0500",
+      "title": "I-90 - NYS Thruway eastbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 49 (I-90) - Depew (Rte 78) starting 12:40 PM, 12/25/2026 [CARS CAD-263590101]",
+      "published": "Fri, 25 Dec 2026 12:40:14 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.0506201865854,
-      "longitude": -74.1708918507317
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway eastbound : Vehicle fire",
-      "description": "NYSTA - Statewide Ops.: vehicle on fire on I-90 - NYS Thruway eastbound at After Exit 43 (I-90) - Manchester (Rte 21) starting 11:22 AM, 12/25/2026 [CARS CAD-263590082]",
-      "published": "Fri, 25 Dec 2026 11:22:12 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.979362,
-      "longitude": -77.249211
-    },
-    {
-      "type": "incident",
-      "title": "I-190 - Niagara Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-190 - Niagara Thruway southbound at After Exit N15 (I-190) - Sheridan Dr starting 11:21 AM, 12/25/2026 [CARS CAD-263590080]",
-      "published": "Fri, 25 Dec 2026 11:21:47 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.973825,
-      "longitude": -78.911568
-    },
-    {
-      "type": "incident",
-      "title": "I-91 southbound : Crash",
-      "description": "ConnDOT: Crash (1 Vehicle) on I-91 Southbound between Exits 29A and 27. The right lane is closed. Reported Friday, December 25 at 11:05 am.",
-      "published": "Fri, 25 Dec 2026 11:17:21 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.747625,
-      "longitude": -72.660433
+      "latitude": 42.957179,
+      "longitude": -78.583922
     },
     {
       "type": "incident",
       "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at After Exit 51 (I-90)- Buffalo - Airport (Rte 33) starting 11:00 AM, 12/25/2026 [CARS CAD-263590075]",
-      "published": "Fri, 25 Dec 2026 11:00:33 -0500",
+      "description": "NYSTA - Statewide Ops.: crash ,left and center lanes blocked on I-90 - NYS Thruway westbound at Before Exit 53 (I-90) - Buffalo (Downtown) - Canada (I-190) starting 12:26 PM, 12/25/2026 [CARS CAD-263590097]",
+      "published": "Fri, 25 Dec 2026 12:26:12 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.932594,
-      "longitude": -78.76647
+      "latitude": 42.875727,
+      "longitude": -78.787206
+    },
+    {
+      "type": "incident",
+      "title": "US 1&9 southbound : Crash",
+      "description": "NJ DOT - STMC: Crash on US 1&9 Southbound North of Wilson Av (Newark), 1 right lane of 2 lanes closed",
+      "published": "Fri, 25 Dec 2026 12:35:16 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7249298095703,
+      "longitude": -74.1426010131836
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway westbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 48 (I-90) - Batavia (Rte 98) starting 12:18 PM, 12/25/2026 [CARS CAD-263590095]",
+      "published": "Fri, 25 Dec 2026 12:18:20 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.018871,
+      "longitude": -78.186139
+    },
+    {
+      "type": "incident",
+      "title": "I-84 westbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on I-84 westbound west of Exit 68A/B (I-84) - Pawling - White Plains (I-684) (Southeast) right shoulder of 2 lanes blocked MM 67.4 CAD #101747080",
+      "published": "Fri, 25 Dec 2026 12:15:44 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.4023,
+      "longitude": -73.6034
+    },
+    {
+      "type": "incident",
+      "title": "Franklin D. Roosevelt Drive northbound : Crash",
+      "description": "NYSDOT - Region 11: Crash on Franklin D. Roosevelt Drive northbound at East 23rd Street (New York) 1 Center lane of 3 lanes blocked",
+      "published": "Fri, 25 Dec 2026 12:15:25 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.7337136948335,
+      "longitude": -73.9743887262514
+    },
+    {
+      "type": "incident",
+      "title": "I-190 - Niagara Thruway southbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash ,right lane blocked on I-190 - Niagara Thruway southbound at Before Exit N7 (I-190) - Church St - Skyway (Rte 5) starting 12:15 PM, 12/25/2026 [CARS CAD-263590093]",
+      "published": "Fri, 25 Dec 2026 12:15:38 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.880086,
+      "longitude": -78.87889
+    },
+    {
+      "type": "incident",
+      "title": "Sprain Brook State Pkwy southbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on Sprain Brook State Pkwy southbound at Exit - Jackson Avenue (Greenburgh) right shoulder of 3 lanes blocked MM 4.7 CAD #101748080",
+      "published": "Fri, 25 Dec 2026 12:08:14 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.9942,
+      "longitude": -73.8371
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway westbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 48A (I-90) - Pembroke (Rte 77) starting 11:59 AM, 12/25/2026 [CARS CAD-263590091]",
+      "published": "Fri, 25 Dec 2026 11:59:36 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.010916,
+      "longitude": -78.360825
+    },
+    {
+      "type": "incident",
+      "title": "I-91 southbound : Emergency construction",
+      "description": "ConnDOT: Emergency Road Work (Construction) on I-91 Southbound between Exits 29A and 27. The right lane is closed. Reported Friday, December 25 at 11:58 am.",
+      "published": "Fri, 25 Dec 2026 11:59:45 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.762787,
+      "longitude": -72.666894
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway westbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 49 (I-90) - Depew (Rte 78) starting 11:56 AM, 12/25/2026 [CARS CAD-263590090]",
+      "published": "Fri, 25 Dec 2026 11:56:48 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.952181,
+      "longitude": -78.602434
     },
     {
       "type": "incident",
@@ -1197,33 +1251,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.382575,
       "longitude": -71.927729
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 52 (I-90) - Buffalo- Walden Ave starting 9:11 AM, 12/25/2026 [CARS CAD-263590061]",
-      "published": "Fri, 25 Dec 2026 09:11:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.909298,
-      "longitude": -78.766817
-    },
-    {
-      "type": "incident",
-      "title": "I-90 - NYS Thruway westbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 49 (I-90) - Depew (Rte 78) starting 8:48 AM, 12/25/2026 [CARS CAD-263590057]",
-      "published": "Fri, 25 Dec 2026 08:48:34 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.948056,
-      "longitude": -78.678578
-    },
-    {
-      "type": "incident",
-      "title": "I-190 - Niagara Thruway southbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-190 - Niagara Thruway southbound at After Exit N15 (I-190) - Sheridan Dr starting 8:33 AM, 12/25/2026 [CARS CAD-263590053]",
-      "published": "Fri, 25 Dec 2026 08:33:19 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.973825,
-      "longitude": -78.911568
     },
     {
       "type": "incident",
@@ -1301,19 +1328,10 @@
       "type": "incident",
       "title": "NJ 15 both directions : Downed pole",
       "description": "NJ DOT - STMC: Downed Pole/Wires on NJ 15 Both Directions North of US 46 (Dover), All lanes closed northbound; All lanes closed southbound",
-      "published": "Fri, 25 Dec 2026 07:15:55 -0500",
+      "published": "Fri, 25 Dec 2026 12:00:56 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.8871803283691,
       "longitude": -74.5621566772461
-    },
-    {
-      "type": "incident",
-      "title": "I-190 - Niagara Thruway northbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-190 - Niagara Thruway northbound at After Exit N16 (I-190) - Youngmann Highway (I-290) starting 6:59 AM, 12/25/2026 [CARS CAD-263590042]",
-      "published": "Fri, 25 Dec 2026 06:59:25 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.990148,
-      "longitude": -78.92014
     },
     {
       "type": "incident",
@@ -1391,7 +1409,7 @@
       "type": "incident",
       "title": "NJ 49 eastbound : Utility Pole Down",
       "description": "NJ DOT - TOC South: Utility Pole Down on NJ 49 Eastbound East of NJ 55 (Millville), right shoulder closed",
-      "published": "Fri, 25 Dec 2026 07:20:21 -0500",
+      "published": "Fri, 25 Dec 2026 11:28:18 -0500",
       "link": "https://511nj.org/",
       "latitude": 39.3917617797852,
       "longitude": -75.0078430175781
@@ -1425,15 +1443,6 @@
     },
     {
       "type": "incident",
-      "title": "I-684 southbound : Crash with Injuries",
-      "description": "NYSDOT - Region 8: Crash with injuries on I-684 southbound south of Exit 9 E/W - I-84 - Danbury - Newburgh (Southeast) right shoulder of 3 lanes blocked MM 27.8 CAD #101670080",
-      "published": "Thu, 24 Dec 2026 13:39:03 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.3835,
-      "longitude": -73.6014
-    },
-    {
-      "type": "incident",
       "title": "OTHER : Debris spill",
       "description": "ConnDOT: (CT-146, Both Directions) CLOSED at Pine Orchard Road because of Flooding. Reported Thursday, December 24 at 12:01 pm.",
       "published": "Thu, 24 Dec 2026 12:02:20 -0500",
@@ -1449,15 +1458,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.38967,
       "longitude": -72.699922
-    },
-    {
-      "type": "incident",
-      "title": "OTHER : Other",
-      "description": "ConnDOT: RDNG (CT-58, B/D) CLSD PUTNAM PARK RD TO THE BETHEL TOWN LINE WATER OVER ROAD. Reported Thursday, December 24 at 11:44 am.",
-      "published": "Thu, 24 Dec 2026 11:57:12 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.341785,
-      "longitude": -73.381939
     },
     {
       "type": "incident",
@@ -1638,15 +1638,6 @@
       "link": "https://511nj.org/",
       "latitude": 43.2233778455178,
       "longitude": -77.6414683279083
-    },
-    {
-      "type": "construction",
-      "title": "G.E. Access Rd westbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , bridge work on G.E. Access Rd westbound under I-890 (Rotterdam) left shoulder of 3 lanes closed until 11:30 AM",
-      "published": "Fri, 25 Dec 2026 08:30:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.813699,
-      "longitude": -73.956518
     },
     {
       "type": "construction",
@@ -2553,7 +2544,7 @@
   "statuses": {
     "weather": "available",
     "incidents": "available: 39 records",
-    "construction": "available: 118 records",
+    "construction": "available: 117 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
