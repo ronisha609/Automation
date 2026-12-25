@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:25:13.605637+00:00",
+  "generatedAt": "2026-12-25T01:39:36.952982+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -9,48 +9,8 @@
     "location": "Trenton, NJ",
     "periods": [
       {
-        "startTime": "2026-12-24T16:00:00-05:00",
-        "temperature": 66,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Rain",
-        "probabilityOfPrecipitation": 52,
-        "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
-      },
-      {
-        "startTime": "2026-12-24T17:00:00-05:00",
-        "temperature": 65,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Rain",
-        "probabilityOfPrecipitation": 45,
-        "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
-      },
-      {
-        "startTime": "2026-12-24T18:00:00-05:00",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Rain",
-        "probabilityOfPrecipitation": 44,
-        "icon": "https://api.weather.gov/icons/land/night/rain,40?size=small"
-      },
-      {
-        "startTime": "2026-12-24T19:00:00-05:00",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "SW",
-        "shortForecast": "Rain",
-        "probabilityOfPrecipitation": 88,
-        "icon": "https://api.weather.gov/icons/land/night/rain,90?size=small"
-      },
-      {
         "startTime": "2026-12-24T20:00:00-05:00",
-        "temperature": 59,
+        "temperature": 60,
         "temperatureUnit": "F",
         "windSpeed": "10 mph",
         "windDirection": "SW",
@@ -60,7 +20,7 @@
       },
       {
         "startTime": "2026-12-24T21:00:00-05:00",
-        "temperature": 56,
+        "temperature": 58,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "W",
@@ -70,7 +30,7 @@
       },
       {
         "startTime": "2026-12-24T22:00:00-05:00",
-        "temperature": 53,
+        "temperature": 56,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "NW",
@@ -80,7 +40,7 @@
       },
       {
         "startTime": "2026-12-24T23:00:00-05:00",
-        "temperature": 50,
+        "temperature": 53,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "NW",
@@ -90,7 +50,7 @@
       },
       {
         "startTime": "2026-12-25T00:00:00-05:00",
-        "temperature": 47,
+        "temperature": 50,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "W",
@@ -100,7 +60,7 @@
       },
       {
         "startTime": "2026-12-25T01:00:00-05:00",
-        "temperature": 44,
+        "temperature": 48,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "W",
@@ -110,7 +70,7 @@
       },
       {
         "startTime": "2026-12-25T02:00:00-05:00",
-        "temperature": 41,
+        "temperature": 46,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "W",
@@ -120,27 +80,244 @@
       },
       {
         "startTime": "2026-12-25T03:00:00-05:00",
-        "temperature": 39,
+        "temperature": 44,
         "temperatureUnit": "F",
         "windSpeed": "15 mph",
         "windDirection": "W",
         "shortForecast": "Light Rain",
         "probabilityOfPrecipitation": 92,
         "icon": "https://api.weather.gov/icons/land/night/rain,90?size=small"
+      },
+      {
+        "startTime": "2026-12-25T04:00:00-05:00",
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "windSpeed": "15 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Rain Likely",
+        "probabilityOfPrecipitation": 74,
+        "icon": "https://api.weather.gov/icons/land/night/rain,70?size=small"
+      },
+      {
+        "startTime": "2026-12-25T05:00:00-05:00",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "windSpeed": "15 mph",
+        "windDirection": "W",
+        "shortForecast": "Rain And Snow",
+        "probabilityOfPrecipitation": 75,
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "startTime": "2026-12-25T06:00:00-05:00",
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "windSpeed": "15 mph",
+        "windDirection": "W",
+        "shortForecast": "Rain And Snow Likely",
+        "probabilityOfPrecipitation": 69,
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "startTime": "2026-12-25T07:00:00-05:00",
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "windSpeed": "15 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Rain And Snow",
+        "probabilityOfPrecipitation": 34,
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ]
   },
   "alerts": [
     {
-      "title": "Flood Warning issued December 24 at 4:23PM EST until December 26 at 10:00AM EST by NWS Mount Holly NJ",
+      "title": "Special Weather Statement issued December 24 at 8:34PM EST by NWS Mount Holly NJ",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "area": "Sussex; Warren; Berks; Lehigh; Northampton; Western Chester; Eastern Chester; Western Montgomery; Upper Bucks",
+      "description": "There is potential for slippery roads developing overnight into Christmas (Friday) morning. Rain will likely end as a period of light to briefly moderate snow between 1 AM and 7 AM Christmas morning. This combined with temperatures falling to near freezing may result in some minor snow accumulations less than 1 inch, mainly on grassy and elevated surfaces. However, some slippery spots may develop, especially on bridges and overpasses, as road could become briefly slushy if snow falls heavily enough. Temperatures will rise above freezing after dawn. Any snow or ice that does develop will quickly melt on all surfaces by 10 AM. If traveling overnight through mid Christmas morning, be aware of the possibility of travel disruptions. Plan ahead by allowing for extra travel time. Remember that untreated surfaces such as bridges, overpasses, and ramps freeze first. Slow down and use extra caution when encountering slippery roads.",
+      "instruction": "",
+      "sent": "2026-12-24T20:34:00-05:00",
+      "expires": "2026-12-25T07:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:27PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Somerset, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... North Branch Raritan River At Raritan affecting Somerset County. For the Raritan River...including Raritan...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...North Branch Raritan River at Raritan. * WHEN...Until Friday morning. * IMPACTS...At 12.0 feet, Vaanderveer Avenue in Branchburg begins to flood. * ADDITIONAL DETAILS... - At 8:15 PM EST Thursday the stage was 11.9 feet and falling. - Bankfull stage is 8.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 8:15 PM EST Thursday was 12.0 feet. - Forecast...The river is expected to fall below flood stage just after midnight tonight and continue falling to 3.7 feet Sunday evening. - Flood stage is 10.0 feet. - Flood History...This crest compares to a previous crest of 11.9 feet on 08/23/2021. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 700 AM EST.",
+      "sent": "2026-12-24T20:27:00-05:00",
+      "expires": "2026-12-25T07:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.7,
+              40.63
+            ],
+            [
+              -74.63,
+              40.62
+            ],
+            [
+              -74.64,
+              40.58
+            ],
+            [
+              -74.71,
+              40.54
+            ],
+            [
+              -74.7,
+              40.63
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:26PM EST until December 25 at 9:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Middlesex, NJ; Somerset, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Raritan River At Bound Brook affecting Somerset and Middlesex Counties. For the Raritan River...including Bound Brook...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and Moderate flooding is forecast. * WHERE...Raritan River at Bound Brook. * WHEN...Until Friday evening. * IMPACTS...At 30.0 feet, Main Street is protected by flap valves/sluice gates. This level triggers the gate closures to protect Main Street. * ADDITIONAL DETAILS... - At 8:15 PM EST Thursday the stage was 30.0 feet and rising. - Forecast...The river is expected to rise to a crest of 31.2 feet just after midnight tonight. It will then fall below flood stage tomorrow evening. - Flood stage is 28.0 feet. - Flood History...This crest compares to a previous crest of 31.1 feet on 04/17/2011. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 830 AM EST.",
+      "sent": "2026-12-24T20:26:00-05:00",
+      "expires": "2026-12-25T08:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.56,
+              40.57
+            ],
+            [
+              -74.48,
+              40.56
+            ],
+            [
+              -74.38,
+              40.49
+            ],
+            [
+              -74.42,
+              40.45
+            ],
+            [
+              -74.52,
+              40.51
+            ],
+            [
+              -74.56,
+              40.52
+            ],
+            [
+              -74.56,
+              40.57
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:23PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Essex, NJ; Passaic, NJ",
+      "description": "...Forecast flooding changed from Moderate to Major severity for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. For the Passaic River...including Little Falls...Major flooding is forecast. * WHAT...Major flooding is forecast. * WHERE...Passaic River at Little Falls. * WHEN...Until further notice. * IMPACTS...At 9.5 feet, Route 46 in Wayne is subject to closures. Riverside Drive in Wayne floods. Flooding in Little Falls worsens as homes on William Street and Zeliff Avenue take on water. Arch Street and Temple Street bridges in Paterson are subject to closures. Also in Paterson, portions of Watson Street, Hillman Street, Bergen Street, east Holsman Street, North 1st Street, Fifth Avenue, Sixth Avenue, and Goodwin Street are also subject to closures due to flooding. * ADDITIONAL DETAILS... - At 7:45 PM EST Thursday the stage was 6.3 feet and rising. - Forecast...The river is expected to rise above flood stage late this evening and continue rising to a crest of 9.3 feet Saturday morning. - Flood stage is 7.0 feet. - Flood History...This crest compares to a previous crest of 9.3 feet on 09/04/2021. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 830 AM EST.",
+      "sent": "2026-12-24T20:23:00-05:00",
+      "expires": "2026-12-25T08:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.14,
+              40.95
+            ],
+            [
+              -74.14,
+              40.89
+            ],
+            [
+              -74.25,
+              40.86
+            ],
+            [
+              -74.23,
+              40.92
+            ],
+            [
+              -74.14,
+              40.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:21PM EST until December 25 at 1:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Middlesex, NJ; Somerset, NJ",
+      "description": "...Forecast flooding changed from Minor to Moderate severity for the following rivers in New Jersey... Raritan River At Manville affecting Somerset and Middlesex Counties. For the Raritan River...including Manville...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and Moderate flooding is forecast. * WHERE...Raritan River at Manville. * WHEN...Until Friday afternoon. * IMPACTS...At 17.0 feet, Street and roadway flooding increases across the Manville area. The Van Veghten Bridge and Main Street in Manville are flooded as well as 5th Street in Somerville. The amount of flooding can vary from event to event and can be affected by the amount of water in the Millstone. * ADDITIONAL DETAILS... - At 7:15 PM EST Thursday the stage was 16.0 feet and rising. - Forecast...The river is expected to rise to a crest of 17.0 feet just after midnight tonight. It will then fall below flood stage tomorrow morning. - Flood stage is 14.0 feet. - Flood History...This crest compares to a previous crest of 17.0 feet on 04/03/2005. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 830 AM EST.",
+      "sent": "2026-12-24T20:21:00-05:00",
+      "expires": "2026-12-25T08:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.64,
+              40.58
+            ],
+            [
+              -74.56,
+              40.57
+            ],
+            [
+              -74.56,
+              40.52
+            ],
+            [
+              -74.71,
+              40.54
+            ],
+            [
+              -74.64,
+              40.58
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:19PM EST until December 26 at 10:00AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "area": "Bergen, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Ramapo River At Pompton Lakes affecting Passaic, Bergen and Morris Counties. For the Ramapo River...including Pompton Lakes...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and moderate flooding is forecast. * WHERE...Ramapo River at Pompton Lakes. * WHEN...Until Saturday morning. * IMPACTS...At 13.5 feet, Hamburg Turnpike is closed between Route 202 and Riverview Road. Many residences are flooded south of Dawes Highway. * ADDITIONAL DETAILS... - At 4:15 PM EST Thursday the stage was 11.8 feet and rising. - Recent Activity...The maximum river stage in the 24 hours ending at 4:15 PM EST Thursday was 11.8 feet. - Forecast...The river is expected to rise to a crest of 13.8 feet tomorrow morning. It will then fall below flood stage early Saturday morning. - Flood stage is 11.5 feet. - Flood History...This crest compares to a previous crest of 13.8 feet on 01/10/2024. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 430 AM EST.",
-      "sent": "2026-12-24T16:23:00-05:00",
-      "expires": "2026-12-25T04:30:00-05:00",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Ramapo River At Pompton Lakes affecting Passaic, Bergen and Morris Counties. For the Ramapo River...including Pompton Lakes...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and moderate flooding is forecast. * WHERE...Ramapo River at Pompton Lakes. * WHEN...Until Saturday morning. * IMPACTS...At 13.5 feet, Hamburg Turnpike is closed between Route 202 and Riverview Road. Many residences are flooded south of Dawes Highway. * ADDITIONAL DETAILS... - At 7:15 PM EST Thursday the stage was 12.9 feet and rising. - Recent Activity...The maximum river stage in the 24 hours ending at 7:15 PM EST Thursday was 12.9 feet. - Forecast...The river is expected to rise to a crest of 13.7 feet tomorrow morning. It will then fall below flood stage early Saturday morning. - Flood stage is 11.5 feet. - Flood History...This crest compares to a previous crest of 13.7 feet on 10/13/2005. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 830 AM EST.",
+      "sent": "2026-12-24T20:19:00-05:00",
+      "expires": "2026-12-25T08:30:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -179,15 +356,524 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 4:21PM EST until December 25 at 11:17PM EST by NWS Upton NY",
+      "title": "Flood Warning issued December 24 at 8:17PM EST until December 26 at 1:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Somerset, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Millstone River At Blackwells Mills affecting Somerset County. For the Millstone River...including Blackwells Mills...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Millstone River at Blackwells Mills. * WHEN...Until Saturday afternoon. * IMPACTS...At 13.0 feet, Washington Street and several businesses are flooded. * ADDITIONAL DETAILS... - At 7:45 PM EST Thursday the stage was 12.7 feet and rising. - Recent Activity...The maximum river stage in the 24 hours ending at 7:45 PM EST Thursday was 12.7 feet. - Forecast...The river is expected to rise to a crest of 13.7 feet tomorrow morning. It will then fall below flood stage Saturday evening. - Flood stage is 9.0 feet. - Flood History...This crest compares to a previous crest of 13.8 feet on 09/09/2011. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 830 AM EST.",
+      "sent": "2026-12-24T20:17:00-05:00",
+      "expires": "2026-12-25T08:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.63,
+              40.45
+            ],
+            [
+              -74.61,
+              40.48
+            ],
+            [
+              -74.6,
+              40.55
+            ],
+            [
+              -74.53,
+              40.54
+            ],
+            [
+              -74.54,
+              40.46
+            ],
+            [
+              -74.56,
+              40.43
+            ],
+            [
+              -74.63,
+              40.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:15PM EST until December 25 at 4:00AM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Hunterdon, NJ; Somerset, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... South Branch Raritan River At Stanton affecting Somerset and Hunterdon Counties. * WHAT...Minor flooding is occurring. * WHERE...South Branch Raritan River at Stanton. * WHEN...Until late tonight. * IMPACTS...At 8.0 feet, Right bank and approach to bridge is flooded. * ADDITIONAL DETAILS... - At 7:00 PM EST Thursday the stage was 8.1 feet and slowly falling. - Recent Activity...The maximum river stage in the 24 hours ending at 7:00 PM EST Thursday was 8.6 feet. - Forecast...The river is expected to fall to 3.5 feet Sunday evening. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 8.1 feet on 04/17/2011. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 400 AM EST.",
+      "sent": "2026-12-24T20:15:00-05:00",
+      "expires": "2026-12-25T04:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.96,
+              40.61
+            ],
+            [
+              -74.88,
+              40.63
+            ],
+            [
+              -74.81,
+              40.55
+            ],
+            [
+              -74.74,
+              40.53
+            ],
+            [
+              -74.75,
+              40.46
+            ],
+            [
+              -74.87,
+              40.5
+            ],
+            [
+              -74.96,
+              40.61
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:13PM EST until December 26 at 10:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Pequannock River Below Macopin Dam affecting Passaic and Morris Counties. For the Pequannock River...including Macopin Dam...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Pequannock River below Macopin Dam. * WHEN...Until Saturday evening. * IMPACTS...At 5.5 feet, Road closures begin in both Butler and Bloomingdale due to flooding. * ADDITIONAL DETAILS... - At 7:55 PM EST Thursday the stage was 6.0 feet and cresting. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:55 PM EST Thursday was 6.0 feet. - Forecast...The river is expected to fall below flood stage early Saturday morning and continue falling to 4.5 feet Sunday evening. - Flood stage is 5.5 feet. - Flood History...This crest compares to a previous crest of 6.0 feet on 12/25/2020. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 815 AM EST.",
+      "sent": "2026-12-24T20:13:00-05:00",
+      "expires": "2026-12-25T08:15:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.3,
+              41.01
+            ],
+            [
+              -74.28,
+              41.01
+            ],
+            [
+              -74.3,
+              40.97
+            ],
+            [
+              -74.33,
+              40.97
+            ],
+            [
+              -74.41,
+              40.99
+            ],
+            [
+              -74.38,
+              41.04
+            ],
+            [
+              -74.3,
+              41.01
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:11PM EST until December 26 at 8:00AM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Pompton River At Pompton Plains affecting Passaic and Morris Counties. For the Pompton River...including Pompton Plains...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Pompton River at Pompton Plains. * WHEN...Until Saturday morning. * IMPACTS...At 18.5 feet, Route 23, North and South, is impassable and closed. * ADDITIONAL DETAILS... - At 7:15 PM EST Thursday the stage was 18 feet and rising. - Recent Activity...The maximum river stage in the 24 hours ending at 7:15 PM EST Thursday was 18.0 feet. - Forecast...The river is expected to rise to a crest of 18.3 feet just after midnight tonight. It will then fall below flood stage tomorrow evening. - Flood stage is 16.0 feet. - Flood History...This crest compares to a previous crest of 17.9 feet on 10/09/2005. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 815 AM EST.",
+      "sent": "2026-12-24T20:11:00-05:00",
+      "expires": "2026-12-25T08:15:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.24,
+              40.9
+            ],
+            [
+              -74.25,
+              40.95
+            ],
+            [
+              -74.31,
+              40.96
+            ],
+            [
+              -74.29,
+              40.89
+            ],
+            [
+              -74.24,
+              40.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:08PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Morris, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Rockaway River At Boonton Below Resvr affecting Morris County. For the Rockaway River...including Boonton Below Resvr...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and moderate flooding is forecast. * WHERE...Rockaway River at Boonton Below Resvr. * WHEN...Until further notice. * IMPACTS...At 7.7 feet, Change Bridge Road in Montville, north of Woodmont Road and south of Stiles Lane, floods. River Road in Montville floods near Condurso's Garden Center. Both roads are closed. * ADDITIONAL DETAILS... - At 7:00 PM EST Thursday the stage was 6.2 feet and rising. - Recent Activity...The maximum river stage in the 24 hours ending at 7:00 PM EST Thursday was 6.2 feet. - Forecast...The river is expected to rise to a crest of 7.5 feet tomorrow morning. It will then fall below flood stage late Sunday morning. - Flood stage is 5.0 feet. - Flood History...This crest compares to a previous crest of 7.4 feet on 05/17/1990. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 815 AM EST.",
+      "sent": "2026-12-24T20:08:00-05:00",
+      "expires": "2026-12-25T08:15:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.43,
+              40.87
+            ],
+            [
+              -74.38,
+              40.92
+            ],
+            [
+              -74.3,
+              40.87
+            ],
+            [
+              -74.36,
+              40.82
+            ],
+            [
+              -74.43,
+              40.87
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:05PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Morris, NJ",
+      "description": "...The National Weather Service in Mount Holly has issued a Flood Warning for the following rivers in New Jersey... Rockaway River At Boonton Above Resvr affecting Morris County. For the Rockaway River...including Boonton Above Resvr...Minor flooding is forecast. * WHAT...Minor flooding is forecast. * WHERE...Rockaway River at Boonton Above Resvr. * WHEN...From this evening to Friday morning. * IMPACTS...At 5.0 feet, Savage Road and other roads around Gardner Park in Denville flood. * ADDITIONAL DETAILS... - At 7:30 PM EST Thursday the stage was 4.4 feet and rising. - Forecast...The river is expected to rise to a crest of 4.5 feet just after midnight tonight. - Flood stage is 4.5 feet. - Flood History...This crest compares to a previous crest of 4.7 feet on 01/10/2024. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 700 AM EST.",
+      "sent": "2026-12-24T20:05:00-05:00",
+      "expires": "2026-12-25T07:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.55,
+              40.91
+            ],
+            [
+              -74.43,
+              40.94
+            ],
+            [
+              -74.38,
+              40.92
+            ],
+            [
+              -74.43,
+              40.87
+            ],
+            [
+              -74.45,
+              40.88
+            ],
+            [
+              -74.56,
+              40.85
+            ],
+            [
+              -74.55,
+              40.91
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:03PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Morris, NJ; Somerset, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Chatham affecting Somerset and Morris Counties. For the Passaic River...including Chatham...Minor flooding is forecast. * WHAT...Minor flooding is forecast. * WHERE...Passaic River at Chatham. * WHEN...Until further notice. * IMPACTS...At 6.0 feet, Portions of the Shepard Kolluck Park in Chatham floods. River Road by Henry Drive is subject to closures. * ADDITIONAL DETAILS... - At 7:15 PM EST Thursday the stage was 5.7 feet. - Bankfull stage is 6.0 feet. - Forecast...The river is expected to rise above flood stage Saturday morning and continue rising to 6.2 feet Saturday evening. Additional rises are possible thereafter. - Flood stage is 6.0 feet. - Flood History...This crest compares to a previous crest of 6.2 feet on 05/11/1998. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 815 AM EST.",
+      "sent": "2026-12-24T20:03:00-05:00",
+      "expires": "2026-12-25T08:15:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.3,
+              40.82
+            ],
+            [
+              -74.32,
+              40.74
+            ],
+            [
+              -74.52,
+              40.6
+            ],
+            [
+              -74.52,
+              40.67
+            ],
+            [
+              -74.41,
+              40.75
+            ],
+            [
+              -74.38,
+              40.81
+            ],
+            [
+              -74.3,
+              40.82
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:01PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River Above Singac affecting Essex, Passaic and Morris Counties. For the Passaic River...including Singac...Moderate flooding is forecast. * WHAT...Moderate flooding is forecast. This approaches the flood of record. * WHERE...Passaic River above Singac. * WHEN...From late tonight until further notice. * IMPACTS...At 11.0 feet, Little Falls Road in Fairfield floods. Flooding increases across the Singac section of Little Falls. * ADDITIONAL DETAILS... - At 7:45 PM EST Thursday the stage was 7.9 feet and rising. - Forecast...The river is expected to rise above flood stage late this evening and continue rising to a crest of 11.3 feet Saturday morning. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 11.5 feet on 09/03/2021. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 815 AM EST.",
+      "sent": "2026-12-24T20:01:00-05:00",
+      "expires": "2026-12-25T08:15:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.24,
+              40.93
+            ],
+            [
+              -74.23,
+              40.92
+            ],
+            [
+              -74.25,
+              40.86
+            ],
+            [
+              -74.27,
+              40.88
+            ],
+            [
+              -74.35,
+              40.88
+            ],
+            [
+              -74.33,
+              40.93
+            ],
+            [
+              -74.24,
+              40.93
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 8:00PM EST until December 27 at 10:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Morris, NJ; Somerset, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Millington affecting Somerset and Morris Counties. For the Passaic River...including Millington...Minor flooding is forecast. * WHAT...Minor flooding is forecast. This approaches the flood of record. * WHERE...Passaic River at Millington. * WHEN...From Friday morning to Sunday evening. * IMPACTS...At 8.5 feet, Commercial properties along Valley Road in Long Hill Township begin to flood. * ADDITIONAL DETAILS... - At 7:30 PM EST Thursday the stage was 7.2 feet and rising. - Forecast...The river is expected to rise above flood stage tomorrow morning to a crest of 8.4 feet tomorrow evening. It will then fall below flood stage Sunday afternoon. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 8.4 feet on 09/14/1971. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 800 AM EST.",
+      "sent": "2026-12-24T20:00:00-05:00",
+      "expires": "2026-12-25T08:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.57,
+              40.7
+            ],
+            [
+              -74.48,
+              40.7
+            ],
+            [
+              -74.48,
+              40.62
+            ],
+            [
+              -74.57,
+              40.62
+            ],
+            [
+              -74.57,
+              40.7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 7:58PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. For the Passaic River...including Pine Brook...Major flooding is forecast. * WHAT...Minor flooding is occurring and Major flooding is forecast. * WHERE...Passaic River at Pine Brook. * WHEN...Until further notice. * IMPACTS...At 21.0 feet, Widespread flooding in Fairfield, including Bloomfield Avenue. Residences between Route 80 and Route 46 flood. Route 46 East in Wayne is shut down. Commercial properties on Bloomfield Avenue in West Caldwell are flooded. * ADDITIONAL DETAILS... - At 7:15 PM EST Thursday the stage was 19.0 feet and rising. - Forecast...The river is expected to rise to a crest of 21.2 feet Saturday evening. - Flood stage is 19.0 feet. - Flood History...This crest compares to a previous crest of 21.1 feet on 10/21/1996. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Friday morning by 800 AM EST.",
+      "sent": "2026-12-24T19:58:00-05:00",
+      "expires": "2026-12-25T08:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.27,
+              40.88
+            ],
+            [
+              -74.3,
+              40.82
+            ],
+            [
+              -74.38,
+              40.81
+            ],
+            [
+              -74.35,
+              40.88
+            ],
+            [
+              -74.27,
+              40.88
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 7:37PM EST until December 25 at 1:30AM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Monmouth, NJ; Ocean, NJ",
+      "description": "* WHAT...Flooding caused by excessive rainfall is expected. * WHERE...Southeastern Monmouth County in central New Jersey... Northeastern Ocean County in southern New Jersey... * WHEN...Until 130 AM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 736 PM EST, Allenwood on the Manasquan River was approaching flood stage and expected to go over flood stage. Doppler radar indicated heavy rain. Flooding is ongoing or expected to begin shortly in the warned area. Between 2 and 4 inches of rain have fallen. - Additional rainfall amounts of 0.5 to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Lakewood, Howell, Manasquan, Point Pleasant Beach, Farmingdale, Mantoloking, Ramtown, Freewood Acres, Allenwood and Brick Township. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-24T19:37:00-05:00",
+      "expires": "2026-12-25T01:30:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.4,
+              40.15
+            ],
+            [
+              -74.37,
+              40.2
+            ],
+            [
+              -74.32,
+              40.22
+            ],
+            [
+              -74.17,
+              40.21
+            ],
+            [
+              -74.17,
+              40.2
+            ],
+            [
+              -74.09,
+              40.15
+            ],
+            [
+              -74.03,
+              40.13
+            ],
+            [
+              -74.01,
+              40.13
+            ],
+            [
+              -73.99,
+              40.12
+            ],
+            [
+              -74.04,
+              40.02
+            ],
+            [
+              -74.09,
+              40.03
+            ],
+            [
+              -74.37,
+              40.1
+            ],
+            [
+              -74.4,
+              40.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 7:34PM EST until December 25 at 11:17PM EST by NWS Upton NY",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "area": "Bergen, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Saddle River near Lodi affecting Bergen County. For the Saddle River...including Lodi...Major flooding is occurring and forecast. * WHAT...Major flooding is occurring and major flooding is forecast. * WHERE...Saddle River near Lodi. * WHEN...Until Friday evening. * ADDITIONAL DETAILS... - At 4:00 PM EST Thursday the stage was 8.1 feet. - Bankfull stage is 5.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:00 PM EST Thursday was 8.1 feet. - Forecast...The river is expected to rise to a crest of 9.0 feet this evening. It will then fall below flood stage late tomorrow morning. - Flood stage is 5.5 feet. - Flood History...This crest compares to a previous crest of 9.0 feet on 04/08/2022. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. This warning will be in effect until the river falls below its flood stage. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov. The next statement will be issued late tonight at 430 AM EST.",
-      "sent": "2026-12-24T16:21:00-05:00",
-      "expires": "2026-12-25T04:30:00-05:00",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Saddle River near Lodi affecting Bergen County. For the Saddle River...including Lodi...Major flooding is occurring. * WHAT...Major flooding is occurring and minor flooding is forecast. * WHERE...Saddle River near Lodi. * WHEN...Until Friday evening. * IMPACTS...At 8.5 feet, Flooding at Washington Elementary School next to Main Street. Water begins to overflow into the parking lot at Felician College. At 9.0 feet, Building Complex parking lot along Main Street completely flooded. Flooding at Superstar Auto Collision LLC. Flooding at the T-Mobile store and the senior housing complex as well as flooding along Route 46 by John Street. At 10.0 feet, Basement flooding in Boys and Girls Club. Flooding along the local bridge and flooding into houses along baseball field. Flooding also at Rochelle Park Swim Club, pool and courts totally flooded. * ADDITIONAL DETAILS... - At 7:15 PM EST Thursday the stage was 9.0 feet. - Bankfull stage is 5.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:15 PM EST Thursday was 9.0 feet. - Forecast...The river is expected to fall below flood stage late tomorrow morning and continue falling to 2.8 feet early Sunday afternoon. - Flood stage is 5.5 feet. - Flood History...This crest compares to a previous crest of 9.0 feet on 04/08/2022. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. This warning will be in effect until the river falls below its flood stage. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov. The next statement will be issued Friday morning at 745 AM EST.",
+      "sent": "2026-12-24T19:34:00-05:00",
+      "expires": "2026-12-25T07:45:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -222,54 +908,224 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 4:14PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 24 at 7:32PM EST until December 26 at 11:48AM EST by NWS Upton NY",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
-      "area": "Morris, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Rockaway River At Boonton Below Resvr affecting Morris County. For the Rockaway River...including Boonton Below Resvr...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and moderate flooding is forecast. * WHERE...Rockaway River at Boonton Below Resvr. * WHEN...Until further notice. * IMPACTS...At 7.7 feet, Change Bridge Road in Montville, north of Woodmont Road and south of Stiles Lane, floods. River Road in Montville floods near Condurso's Garden Center. Both roads are closed. * ADDITIONAL DETAILS... - At 4:00 PM EST Thursday the stage was 5.3 feet and rising. - Recent Activity...The maximum river stage in the 24 hours ending at 4:00 PM EST Thursday was 5.3 feet. - Forecast...The river is expected to rise to a crest of 7.2 feet early tomorrow afternoon. - Flood stage is 5.0 feet. - Flood History...This crest compares to a previous crest of 7.2 feet on 04/03/2005. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 415 AM EST.",
-      "sent": "2026-12-24T16:14:00-05:00",
-      "expires": "2026-12-25T04:15:00-05:00",
+      "area": "Bergen, NJ; Passaic, NJ; Orange, NY; Rockland, NY",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey...New York... Ramapo River near Mahwah affecting Orange, Bergen, Passaic and Rockland Counties. For the Ramapo River...including Mahwah...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Ramapo River near Mahwah. * WHEN...Until Saturday morning. * IMPACTS...At 9.0 feet, State Route 202 floods downstream. Moderate flooding along Route 202 and Route 17. Water into backyards. Minor flooding along Brakeshoe Place, Brook Street and Catherine Avenue. * ADDITIONAL DETAILS... - At 6:30 PM EST Thursday the stage was 10.2 feet. - Bankfull stage is 8.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 6:30 PM EST Thursday was 10.2 feet. - Forecast...The river is expected to fall below flood stage early Saturday morning and continue falling to 6.2 feet early Sunday afternoon. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 10.4 feet on 09/22/1938. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Flooding is occurring or is imminent. Most flood related deaths occur in automobiles. Do not attempt to cross water covered bridges, dips, or low water crossings. Never try to cross a flowing stream, even a small one, on foot. To escape rising water find another route over higher ground. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov. The next statement will be issued Friday morning at 745 AM EST.",
+      "sent": "2026-12-24T19:32:00-05:00",
+      "expires": "2026-12-25T07:45:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -74.43,
-              40.87
-            ],
-            [
-              -74.38,
-              40.92
+              -74.25,
+              40.96
             ],
             [
               -74.3,
-              40.87
+              41.02
             ],
             [
-              -74.36,
-              40.82
+              -74.17,
+              41.31
             ],
             [
-              -74.43,
-              40.87
+              -74.11,
+              41.28
+            ],
+            [
+              -74.13,
+              41.08
+            ],
+            [
+              -74.25,
+              40.96
             ]
           ]
         ]
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 3:53PM EST until December 24 at 9:30PM EST by NWS Upton NY",
+      "title": "Flood Warning issued December 24 at 7:07PM EST until December 24 at 10:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
-      "urgency": "Immediate",
+      "urgency": "Expected",
+      "area": "Middlesex, NJ; Somerset, NJ",
+      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall continues. * WHERE...North Central Middlesex County in northern New Jersey... East Central Somerset County in northern New Jersey... * WHEN...Until 1000 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is occurring. Numerous roads remain closed due to flooding. * ADDITIONAL DETAILS... - At 706 PM EST, Bound Brook at Middlesex had crested but was still in flood stage. Doppler radar indicated heavy rain. Flooding is ongoing in the warned area. Between 2 and 4 inches of rain have fallen. - Additional rainfall amounts up to 0.5 inches are possible in the warned area. - Some locations that will experience flooding include... Middlesex, Bound Brook, North Plainfield, Dunellen and Watchung. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-24T19:07:00-05:00",
+      "expires": "2026-12-24T22:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.55,
+              40.57
+            ],
+            [
+              -74.52,
+              40.6
+            ],
+            [
+              -74.45,
+              40.65
+            ],
+            [
+              -74.44,
+              40.65
+            ],
+            [
+              -74.43,
+              40.66
+            ],
+            [
+              -74.42,
+              40.66
+            ],
+            [
+              -74.41,
+              40.67
+            ],
+            [
+              -74.4,
+              40.67
+            ],
+            [
+              -74.4,
+              40.66
+            ],
+            [
+              -74.41,
+              40.65
+            ],
+            [
+              -74.41,
+              40.64
+            ],
+            [
+              -74.43,
+              40.62
+            ],
+            [
+              -74.46,
+              40.6
+            ],
+            [
+              -74.43,
+              40.6
+            ],
+            [
+              -74.44,
+              40.58
+            ],
+            [
+              -74.52,
+              40.56
+            ],
+            [
+              -74.53,
+              40.56
+            ],
+            [
+              -74.53,
+              40.57
+            ],
+            [
+              -74.55,
+              40.57
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 6:47PM EST until December 24 at 10:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Morris, NJ; Somerset, NJ",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...South Central Morris County in northern New Jersey... North Central Somerset County in northern New Jersey... * WHEN...Until 1000 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 646 PM EST, the Lamington River at Burnt Mills had crested but was still in flood stage. Gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 3 and 4 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Mendham, Peapack And Gladstone, Far Hills and Bernardsville. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding.",
+      "sent": "2026-12-24T18:47:00-05:00",
+      "expires": "2026-12-24T22:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.7,
+              40.63
+            ],
+            [
+              -74.7,
+              40.65
+            ],
+            [
+              -74.68,
+              40.68
+            ],
+            [
+              -74.68,
+              40.72
+            ],
+            [
+              -74.69,
+              40.76
+            ],
+            [
+              -74.69,
+              40.78
+            ],
+            [
+              -74.62,
+              40.82
+            ],
+            [
+              -74.59,
+              40.82
+            ],
+            [
+              -74.61,
+              40.74
+            ],
+            [
+              -74.61,
+              40.63
+            ],
+            [
+              -74.63,
+              40.62
+            ],
+            [
+              -74.64,
+              40.61
+            ],
+            [
+              -74.7,
+              40.63
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 6:46PM EST until December 25 at 3:30AM EST by NWS Upton NY",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
       "area": "Bergen, NJ; Essex, NJ; Hudson, NJ; Passaic, NJ; Union, NJ; Bronx, NY; New York, NY; Orange, NY; Putnam, NY; Rockland, NY; Westchester, NY",
-      "description": "* WHAT...Small stream flooding caused by excessive rainfall continues. * WHERE...Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Passaic County in northeastern New Jersey... Union County in northeastern New Jersey... Bronx County in southeastern New York... New York (Manhattan) County in southeastern New York... Southeastern Orange County in southeastern New York... Putnam County in southeastern New York... Rockland County in southeastern New York... Westchester County in southeastern New York... * WHEN...Until 930 PM EST. * IMPACTS...Moderate flooding of numerous rivers, creeks, streams, and other low-lying and flood-prone locations is occurring. Numerous roads remain closed due to flooding. A few streams may continue to rise due to excess runoff from earlier rainfall. * ADDITIONAL DETAILS... - At 347 PM EST, Doppler radar indicated light to moderate rainfall across the warned area. Between 2.5 and 4 inches of rain have fallen. - Additional rainfall amounts up to 1 1/2 inches are possible in the warned area through 900 pm. - Some locations that will experience flooding include... Newark, Yonkers, Paterson, Elizabeth, New Rochelle, Passaic, White Plains, Wayne, Plainfield, Bloomfield, East Tremont, Hackensack, Linden and New City. - http://www.weather.gov/safety/flood",
+      "description": "* WHAT...Small stream flooding caused by excessive rainfall continues. * WHERE...Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Passaic County in northeastern New Jersey... Union County in northeastern New Jersey... Bronx County in southeastern New York... New York (Manhattan) County in southeastern New York... Southeastern Orange County in southeastern New York... Putnam County in southeastern New York... Rockland County in southeastern New York... Westchester County in southeastern New York... * WHEN...Until 330 AM EST Friday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is occurring. Numerous roads remain closed due to flooding. Several streams may experience additional rises due to additional rainfall and continued runoff from earlier heavy rainfall. * ADDITIONAL DETAILS... - At 644 PM EST, Doppler radar indicated heavy rain. Flooding is ongoing or expected to begin shortly in the warned area. Between 2 and 5 inches of rain have fallen. - Additional rainfall amounts of 1/2 to 1 1/2 inches are possible in the warned area through midnight, with peak rainfall rates generally up to 1/3\" per hr. - Some locations that will experience flooding include... Newark, Yonkers, Paterson, Elizabeth, New Rochelle, Passaic, White Plains, Wayne, Plainfield, Bloomfield, East Tremont, Hackensack, Linden and New City. - http://www.weather.gov/safety/flood",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
-      "sent": "2026-12-24T15:53:00-05:00",
-      "expires": "2026-12-24T21:30:00-05:00",
+      "sent": "2026-12-24T18:46:00-05:00",
+      "expires": "2026-12-25T03:30:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -364,329 +1220,94 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 3:33PM EST until December 24 at 7:30PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 24 at 6:13PM EST until December 25 at 1:00AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
-      "area": "Middlesex, NJ; Somerset, NJ",
-      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected. * WHERE...North Central Middlesex County in northern New Jersey... East Central Somerset County in northern New Jersey... * WHEN...Until 730 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Numerous roads remain closed due to flooding. * ADDITIONAL DETAILS... - At 333 PM EST, both Green Brook and Bound Brook were in flood around Plainfield. Doppler radar indicated heavy rain. Flooding is ongoing or expected to begin shortly in the warned area. Between 2 and 4 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Middlesex, Bound Brook, North Plainfield, Dunellen and Watchung. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-24T15:33:00-05:00",
-      "expires": "2026-12-24T19:30:00-05:00",
+      "area": "Burlington, NJ; Camden, NJ",
+      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall continues. * WHERE...Central Burlington County in southern New Jersey... North Central Camden County in southern New Jersey... * WHEN...Until 100 AM EST Friday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. * ADDITIONAL DETAILS... - At 612 PM EST, the South Branch of the Rancocas Creek was still in flood stage, with water levels still rising at Medford and Vincentown. Doppler radar indicated heavy rain. Flooding is ongoing in the warned area. Between 2.5 and 4 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Mount Laurel, Medford, Palmyra, Presidential Lakes Estates, Leisuretowne, Marlton, Ramblewood, Greentree, Barclay- Kingston and Cherry Hill Mall. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-24T18:13:00-05:00",
+      "expires": "2026-12-25T01:00:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -74.55,
-              40.57
+              -75.03,
+              40.01
             ],
             [
-              -74.52,
-              40.6
-            ],
-            [
-              -74.45,
-              40.65
-            ],
-            [
-              -74.44,
-              40.65
-            ],
-            [
-              -74.43,
-              40.66
-            ],
-            [
-              -74.42,
-              40.66
-            ],
-            [
-              -74.41,
-              40.67
-            ],
-            [
-              -74.4,
-              40.67
-            ],
-            [
-              -74.4,
-              40.66
-            ],
-            [
-              -74.41,
-              40.65
-            ],
-            [
-              -74.41,
-              40.64
-            ],
-            [
-              -74.43,
-              40.62
-            ],
-            [
-              -74.46,
-              40.6
-            ],
-            [
-              -74.43,
-              40.6
-            ],
-            [
-              -74.44,
-              40.58
-            ],
-            [
-              -74.52,
-              40.56
-            ],
-            [
-              -74.53,
-              40.56
-            ],
-            [
-              -74.53,
-              40.57
-            ],
-            [
-              -74.55,
-              40.57
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 3:22PM EST until December 26 at 1:00PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Somerset, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Millstone River At Blackwells Mills affecting Somerset County. For the Millstone River...including Blackwells Mills...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Millstone River at Blackwells Mills. * WHEN...From this evening to Saturday afternoon. * IMPACTS...At 13.0 feet, Washington Street and several businesses are flooded. * ADDITIONAL DETAILS... - At 3:15 PM EST Thursday the stage was 10.0 feet and rising. - Recent Activity...The maximum river stage in the 24 hours ending at 3:15 PM EST Thursday was 10.0 feet. - Forecast...The river is expected to rise to a crest of 12.3 feet tomorrow morning. It will then fall below flood stage late Saturday morning. - Flood stage is 9.0 feet. - Flood History...This crest compares to a previous crest of 12.1 feet on 08/19/1955. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 330 AM EST.",
-      "sent": "2026-12-24T15:22:00-05:00",
-      "expires": "2026-12-25T03:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.63,
-              40.45
-            ],
-            [
-              -74.61,
-              40.48
-            ],
-            [
-              -74.6,
-              40.55
-            ],
-            [
-              -74.53,
-              40.54
-            ],
-            [
-              -74.54,
-              40.46
-            ],
-            [
-              -74.56,
-              40.43
-            ],
-            [
-              -74.63,
-              40.45
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:46PM EST until December 26 at 10:00PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Pequannock River Below Macopin Dam affecting Passaic and Morris Counties. For the Pequannock River...including Macopin Dam...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Pequannock River below Macopin Dam. * WHEN...Until Saturday evening. * IMPACTS...At 6.5 feet, Both Main Streets in Butler and Bloomingdale flood. Several commercial properties are also flooded. The Hamburg Turnpike experiences significant flooding. Flooding expands to the east side of Bloomingdale. Sloan Park is flooded. * ADDITIONAL DETAILS... - At 2:25 PM EST Thursday the stage was 6.0 feet and rising. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 2:25 PM EST Thursday was 6.0 feet. - Forecast...The river is expected to rise to a crest of 6.2 feet tomorrow morning. It will then fall below flood stage early Saturday afternoon. - Flood stage is 5.5 feet. - Flood History...This crest compares to a previous crest of 6.1 feet on 04/03/2005. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 300 AM EST.",
-      "sent": "2026-12-24T14:46:00-05:00",
-      "expires": "2026-12-25T03:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.3,
-              41.01
-            ],
-            [
-              -74.28,
-              41.01
-            ],
-            [
-              -74.3,
-              40.97
-            ],
-            [
-              -74.33,
-              40.97
-            ],
-            [
-              -74.41,
-              40.99
-            ],
-            [
-              -74.38,
-              41.04
-            ],
-            [
-              -74.3,
-              41.01
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:46PM EST until December 25 at 4:00AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Hunterdon, NJ; Somerset, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... South Branch Raritan River At Stanton affecting Somerset and Hunterdon Counties. For the Raritan River...including Stanton...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...South Branch Raritan River at Stanton. * WHEN...Until late tonight. * IMPACTS...At 8.0 feet, Right bank and approach to bridge is flooded. * ADDITIONAL DETAILS... - At 2:00 PM EST Thursday the stage was 8.6 feet and cresting. - Recent Activity...The maximum river stage in the 24 hours ending at 2:00 PM EST Thursday was 8.6 feet. - Forecast...The river is expected to fall below flood stage just after midnight tonight and continue falling to 3.7 feet early Sunday afternoon. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 8.6 feet on 08/23/2021. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 300 AM EST.",
-      "sent": "2026-12-24T14:46:00-05:00",
-      "expires": "2026-12-25T03:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.96,
-              40.61
+              -74.99,
+              40.03
             ],
             [
               -74.88,
-              40.63
+              39.98
             ],
             [
               -74.81,
-              40.55
+              39.97
             ],
             [
-              -74.74,
-              40.53
+              -74.69,
+              39.94
             ],
             [
-              -74.75,
-              40.46
+              -74.67,
+              39.92
             ],
             [
-              -74.87,
-              40.5
-            ],
-            [
-              -74.96,
-              40.61
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:43PM EST until December 25 at 9:00PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Middlesex, NJ; Somerset, NJ",
-      "description": "...Forecast flooding changed from Minor to Moderate severity for the following rivers in New Jersey... Raritan River At Bound Brook affecting Middlesex and Somerset Counties. For the Raritan River...including Bound Brook...Moderate flooding is forecast. * WHAT...Moderate flooding is forecast. * WHERE...Raritan River at Bound Brook. * WHEN...Until Friday evening. * IMPACTS...At 30.0 feet, Main Street is protected by flap valves/sluice gates. This level triggers the gate closures to protect Main Street. * ADDITIONAL DETAILS... - At 2:30 PM EST Thursday the stage was 27.21 feet. - Forecast...The river is expected to rise above flood stage this evening to a crest of 30.4 feet just after midnight tonight. It will then fall below flood stage tomorrow afternoon. - Flood stage is 28.0 feet. - Flood History...This crest compares to a previous crest of 30.5 feet on 02/01/1973. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 245 AM EST.",
-      "sent": "2026-12-24T14:43:00-05:00",
-      "expires": "2026-12-25T02:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.56,
-              40.57
-            ],
-            [
-              -74.48,
-              40.56
-            ],
-            [
-              -74.38,
-              40.49
-            ],
-            [
-              -74.42,
-              40.45
-            ],
-            [
-              -74.52,
-              40.51
-            ],
-            [
-              -74.56,
-              40.52
-            ],
-            [
-              -74.56,
-              40.57
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:42PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Burlington, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... North Branch Rancocas Creek At Pemberton affecting Burlington County. For the Rancocas Creek...including Pemberton...Minor flooding is forecast. * WHAT...Minor flooding is forecast. This approaches the flood of record. * WHERE...North Branch Rancocas Creek at Pemberton. * WHEN...Until further notice. * IMPACTS...At 3.5 feet, Lee Street, Joe Road, and Jill Court in Southampton are subject to evacuations. Old Georges Lane, Rancocas Trail in the Ewansville section of Southampton are also flooded as is Mae Avenue. The flooding in Eastampton spreads to West Railroad Avenue. * ADDITIONAL DETAILS... - At 2:15 PM EST Thursday the stage was 2.3 feet. - Forecast...The river is expected to rise above flood stage this evening and continue rising to a crest of 3.1 feet early tomorrow afternoon. - Flood stage is 2.5 feet. - Flood History...This crest compares to a previous crest of 3.1 feet on 09/26/1975. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 245 AM EST.",
-      "sent": "2026-12-24T14:42:00-05:00",
-      "expires": "2026-12-25T02:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.82,
-              40.01
+              -74.67,
+              39.94
             ],
             [
               -74.66,
-              39.98
+              39.93
             ],
             [
-              -74.59,
-              39.98
+              -74.66,
+              39.94
             ],
             [
               -74.57,
               39.93
             ],
             [
-              -74.68,
-              39.93
+              -74.55,
+              39.83
             ],
             [
-              -74.87,
-              39.98
+              -74.65,
+              39.83
             ],
             [
-              -74.82,
+              -74.75,
+              39.87
+            ],
+            [
+              -74.86,
+              39.88
+            ],
+            [
+              -75,
+              39.92
+            ],
+            [
+              -75.04,
+              39.94
+            ],
+            [
+              -75.06,
+              39.97
+            ],
+            [
+              -75.05,
+              39.99
+            ],
+            [
+              -75.03,
               40.01
             ]
           ]
@@ -694,317 +1315,15 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 2:41PM EST until December 26 at 8:00AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Morris, NJ; Passaic, NJ",
-      "description": "...Forecast flooding changed from Minor to Moderate severity for the following rivers in New Jersey... Pompton River At Pompton Plains affecting Passaic and Morris Counties. For the Pompton River...including Pompton Plains...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and Moderate flooding is forecast. * WHERE...Pompton River at Pompton Plains. * WHEN...From this evening to Saturday morning. * IMPACTS...At 18.0 feet, Pequannock Avenue at Shady Street becomes impassable and blocks Roosevelt and Shady Streets. Oakwood at Shady Street becomes impassable. The first evacuations begin. Flooding occurs on West View Road and the Lower Riverview community areas of Wayne. * ADDITIONAL DETAILS... - At 2:15 PM EST Thursday the stage was 16.0 feet and rising. - Forecast...The river is expected to rise to a crest of 18.0 feet tomorrow morning. It will then fall below flood stage early Saturday morning. - Flood stage is 16.0 feet. - Flood History...This crest compares to a previous crest of 17.9 feet on 10/09/2005. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 245 AM EST.",
-      "sent": "2026-12-24T14:41:00-05:00",
-      "expires": "2026-12-25T02:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.24,
-              40.9
-            ],
-            [
-              -74.25,
-              40.95
-            ],
-            [
-              -74.31,
-              40.96
-            ],
-            [
-              -74.29,
-              40.89
-            ],
-            [
-              -74.24,
-              40.9
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:39PM EST until December 25 at 1:00PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Middlesex, NJ; Somerset, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Raritan River At Manville affecting Middlesex and Somerset Counties. For the Raritan River...including Manville...Minor flooding is forecast. * WHAT...Minor flooding is forecast. * WHERE...Raritan River at Manville. * WHEN...Until Friday afternoon. * IMPACTS...At 16.0 feet, Lincoln Avenue in the Lost Valley section of Manville floods. * ADDITIONAL DETAILS... - At 2:15 PM EST Thursday the stage was 13.06 feet. - Forecast...The river is expected to rise above flood stage this evening to a crest of 15.8 feet this evening. It will then fall below flood stage tomorrow morning. - Flood stage is 14.0 feet. - Flood History...This crest compares to a previous crest of 15.7 feet on 12/02/1996. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 245 AM EST.",
-      "sent": "2026-12-24T14:39:00-05:00",
-      "expires": "2026-12-25T02:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.64,
-              40.58
-            ],
-            [
-              -74.56,
-              40.57
-            ],
-            [
-              -74.56,
-              40.52
-            ],
-            [
-              -74.71,
-              40.54
-            ],
-            [
-              -74.64,
-              40.58
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:31PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Morris, NJ; Somerset, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Millington affecting Somerset and Morris Counties. For the Passaic River...including Millington...Minor flooding is forecast. * WHAT...Minor flooding is forecast. This approaches the flood of record. * WHERE...Passaic River at Millington. * WHEN...From Friday morning until further notice. * IMPACTS...At 8.5 feet, Commercial properties along Valley Road in Long Hill Township begin to flood. * ADDITIONAL DETAILS... - At 1:30 PM EST Thursday the stage was 6.8 feet and rising. - Forecast...The river is expected to rise above flood stage tomorrow morning and continue rising to a crest of 8.5 feet Saturday morning. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 8.6 feet on 08/14/1942. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 245 AM EST.",
-      "sent": "2026-12-24T14:31:00-05:00",
-      "expires": "2026-12-25T02:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.57,
-              40.7
-            ],
-            [
-              -74.48,
-              40.7
-            ],
-            [
-              -74.48,
-              40.62
-            ],
-            [
-              -74.57,
-              40.62
-            ],
-            [
-              -74.57,
-              40.7
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:30PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River Above Singac affecting Essex, Passaic and Morris Counties. For the Passaic River...including Singac...Moderate flooding is forecast. * WHAT...Moderate flooding is forecast. This approaches the flood of record. * WHERE...Passaic River above Singac. * WHEN...From late tonight until further notice. * IMPACTS...At 11.0 feet, Little Falls Road in Fairfield floods. Flooding increases across the Singac section of Little Falls. * ADDITIONAL DETAILS... - At 1:45 PM EST Thursday the stage was 7.4 feet and rising. - Forecast...The river is expected to rise above flood stage late this evening and continue rising to a crest of 11.1 feet early Sunday morning. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 11.5 feet on 09/03/2021. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 230 AM EST.",
-      "sent": "2026-12-24T14:30:00-05:00",
-      "expires": "2026-12-25T02:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.24,
-              40.93
-            ],
-            [
-              -74.23,
-              40.92
-            ],
-            [
-              -74.25,
-              40.86
-            ],
-            [
-              -74.27,
-              40.88
-            ],
-            [
-              -74.35,
-              40.88
-            ],
-            [
-              -74.33,
-              40.93
-            ],
-            [
-              -74.24,
-              40.93
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:29PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Morris, NJ; Somerset, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Chatham affecting Somerset and Morris Counties. For the Passaic River...including Chatham...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Passaic River at Chatham. * WHEN...Until further notice. * IMPACTS...At 6.5 feet, The Central and Bridge Avenue bridges in Chatham Township are subject to closures. Edgewood Road is closed. * ADDITIONAL DETAILS... - At 2:15 PM EST Thursday the stage was 6.2 feet. - Bankfull stage is 6.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 2:15 PM EST Thursday was 6.8 feet. - Forecast...The river will fall below flood stage late this afternoon to 5.6 feet just after midnight tonight. It will then rise to 5.9 feet early tomorrow afternoon. It will fall to 5.8 feet tomorrow evening. It will then rise above flood stage early Saturday morning. - Flood stage is 6.0 feet. - Flood History...This crest compares to a previous crest of 6.3 feet on 03/30/2010. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 230 AM EST.",
-      "sent": "2026-12-24T14:29:00-05:00",
-      "expires": "2026-12-25T02:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.3,
-              40.82
-            ],
-            [
-              -74.32,
-              40.74
-            ],
-            [
-              -74.52,
-              40.6
-            ],
-            [
-              -74.52,
-              40.67
-            ],
-            [
-              -74.41,
-              40.75
-            ],
-            [
-              -74.38,
-              40.81
-            ],
-            [
-              -74.3,
-              40.82
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:28PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...Forecast flooding changed from Moderate to Major severity for the following rivers in New Jersey... Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. For the Passaic River...including Pine Brook...Major flooding is forecast. * WHAT...Major flooding is forecast. * WHERE...Passaic River at Pine Brook. * WHEN...From late tonight until further notice. * IMPACTS...At 21.0 feet, Widespread flooding in Fairfield, including Bloomfield Avenue. Residences between Route 80 and Route 46 flood. Route 46 East in Wayne is shut down. Commercial properties on Bloomfield Avenue in West Caldwell are flooded. * ADDITIONAL DETAILS... - At 1:45 PM EST Thursday the stage was 18.4 feet and rising. - Forecast...The river is expected to rise above flood stage late this evening and continue rising to 21.3 feet early Sunday morning. Additional rises are possible thereafter. - Flood stage is 19.0 feet. - Flood History...This crest compares to a previous crest of 21.1 feet on 10/21/1996. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 230 AM EST.",
-      "sent": "2026-12-24T14:28:00-05:00",
-      "expires": "2026-12-25T02:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.27,
-              40.88
-            ],
-            [
-              -74.3,
-              40.82
-            ],
-            [
-              -74.38,
-              40.81
-            ],
-            [
-              -74.35,
-              40.88
-            ],
-            [
-              -74.27,
-              40.88
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:25PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Essex, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. For the Passaic River...including Little Falls...Moderate flooding is forecast. * WHAT...Moderate flooding is forecast. * WHERE...Passaic River at Little Falls. * WHEN...From this evening until further notice. * IMPACTS...At 9.0 feet, Widespread flooding occurs throughout Lincoln Park and Wayne with many evacuations. In Paterson, portions of River Street, Presidential Boulevard, Bridge Street, Tyler Street, Totowa Avenue and Mclean Boulevard are flooded. * ADDITIONAL DETAILS... - At 1:45 PM EST Thursday the stage was 5.9 feet and rising. - Forecast...The river is expected to rise above flood stage late this evening and continue rising to a crest of 8.9 feet Saturday morning. - Flood stage is 7.0 feet. - Flood History...This crest compares to a previous crest of 9.0 feet on 09/27/1975. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 230 AM EST.",
-      "sent": "2026-12-24T14:25:00-05:00",
-      "expires": "2026-12-25T02:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.14,
-              40.95
-            ],
-            [
-              -74.14,
-              40.89
-            ],
-            [
-              -74.25,
-              40.86
-            ],
-            [
-              -74.23,
-              40.92
-            ],
-            [
-              -74.14,
-              40.95
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Watch issued December 24 at 2:25PM EST until December 25 at 7:00AM EST by NWS Upton NY",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Western Passaic; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Orange; Putnam; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey, including the following areas, Eastern Bergen, Eastern Essex, Eastern Passaic, Eastern Union, Hudson, Western Bergen, Western Essex, Western Passaic and Western Union, and southeast New York, including the following areas, Bronx, Kings (Brooklyn), New York (Manhattan), Northeast Suffolk, Northern Nassau, Northern Queens, Northern Westchester, Northwest Suffolk, Orange, Putnam, Richmond (Staten Island), Rockland, Southeast Suffolk, Southern Nassau, Southern Queens, Southern Westchester and Southwest Suffolk. * WHEN...Through Friday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Extensive street flooding and flooding of creeks and rivers are possible. * ADDITIONAL DETAILS... - 2 to 5 inches of rainfall has already fallen across portions of the watch area, with localized amounts 6+ inches possible, through Christmas Day morning. This will continue the potential for both riverine flooding and flash flooding. - http://www.weather.gov/safety/flood",
-      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
-      "sent": "2026-12-24T14:25:00-05:00",
-      "expires": "2026-12-25T03:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:21PM EST until December 24 at 6:15PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 24 at 5:45PM EST until December 25 at 12:15AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "area": "Hunterdon, NJ; Morris, NJ",
-      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected. * WHERE...West Central Morris County in northern New Jersey... North Central Hunterdon County in northwestern New Jersey... * WHEN...Until 615 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 221 PM EST, the South Branch of the Raritan River at High Bridge was in flood stage. Gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 2.5 and 3.5 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... High Bridge, Clinton, Califon, Long Valley, Annandale and Budd Lake. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
-      "sent": "2026-12-24T14:21:00-05:00",
-      "expires": "2026-12-24T18:15:00-05:00",
+      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall continues. * WHERE...West Central Morris County in northern New Jersey... North Central Hunterdon County in northwestern New Jersey... * WHEN...Until 1215 AM EST Friday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 543 PM EST, the South Branch of the Raritan River at High Bridge was still rising and in flood stage. Water levels will remain above flood stage for most of the night. Gauge reports indicated an area of very heavy rainfall across the warned area. Between 3 and 5 inches of rain have fallen.. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... High Bridge, Clinton, Califon, Long Valley, Annandale and Budd Lake. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding.",
+      "sent": "2026-12-24T17:45:00-05:00",
+      "expires": "2026-12-25T00:15:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -1075,295 +1394,66 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 2:18PM EST until December 26 at 1:00PM EST by NWS Upton NY",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Bergen, NJ; Passaic, NJ; Orange, NY; Rockland, NY",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey...New York... Ramapo River near Mahwah affecting Orange, Bergen, Passaic and Rockland Counties. For the Ramapo River...including Mahwah...Moderate flooding is forecast and occurring. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Ramapo River near Mahwah. * WHEN...Until Saturday afternoon. * IMPACTS...At 9.0 feet, State Route 202 floods downstream. Moderate flooding along Route 202 and Route 17. Water into backyards. Minor flooding along Brakeshoe Place, Brook Street and Catherine Avenue. * ADDITIONAL DETAILS... - At 1:30 PM EST Thursday the stage was 9.7 feet. - Bankfull stage is 8.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 1:30 PM EST Thursday was 9.7 feet. - Forecast...The river is expected to rise to a crest of 10.1 feet just after midnight tonight. It will then fall below flood stage Saturday morning. - Flood stage is 8.0 feet. - Flood History...This crest compares to a previous crest of 10.0 feet on 04/05/1987. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Flooding is occurring or is imminent. Most flood related deaths occur in automobiles. Do not attempt to cross water covered bridges, dips, or low water crossings. Never try to cross a flowing stream, even a small one, on foot. To escape rising water find another route over higher ground. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely. Additional information is available at www.weather.gov. The next statement will be issued late tonight at 230 AM EST.",
-      "sent": "2026-12-24T14:18:00-05:00",
-      "expires": "2026-12-25T02:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.25,
-              40.96
-            ],
-            [
-              -74.3,
-              41.02
-            ],
-            [
-              -74.17,
-              41.31
-            ],
-            [
-              -74.11,
-              41.28
-            ],
-            [
-              -74.13,
-              41.08
-            ],
-            [
-              -74.25,
-              40.96
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:13PM EST until December 25 at 4:00PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 24 at 5:19PM EST until December 24 at 11:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
-      "area": "Mercer, NJ",
-      "description": "...Forecast flooding changed from Minor to Moderate severity for the following rivers in New Jersey... Assunpink Creek At Trenton affecting Mercer County. For the Assunpink Creek...including Trenton...Moderate flooding is forecast. * WHAT...Minor flooding is occurring and moderate flooding is forecast. * WHERE...Assunpink Creek at Trenton. * WHEN...Until Friday afternoon. * IMPACTS...At 10.0 feet, Mulberry Street flooding increases. Evacuations possible. * ADDITIONAL DETAILS... - At 1:15 PM EST Thursday the stage was 9.2 feet and rising. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 1:15 PM EST Thursday was 9.2 feet. - Forecast...The river is expected to rise to a crest of 9.7 feet this evening. It will then fall below flood stage tomorrow morning. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 9.7 feet on 04/17/2011. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 215 AM EST.",
-      "sent": "2026-12-24T14:13:00-05:00",
-      "expires": "2026-12-25T02:15:00-05:00",
+      "area": "Somerset, NJ",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...South Central Somerset County in northern New Jersey... * WHEN...Until 1100 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. * ADDITIONAL DETAILS... - At 517 PM EST, the Millstone River at Griggstown was in major flood. The river was cresting though and should see lowering levels as the night goes on. However, the water levels should be above flood stage through most of the night. Doppler radar and automated rain gauges indicated heavy rain. Flooding is ongoing or expected to begin shortly in the warned area. Between 3 and 4.5 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - For Millstone River at Blackwells Mills: At 5 pm the stage was 11.3 feet. Flood Stage is 9.0 feet. Forecast: A crest of 12.3 feet is expected at 7:00am Friday. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-24T17:19:00-05:00",
+      "expires": "2026-12-24T23:00:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -74.79,
-              40.23
+              -74.63,
+              40.45
             ],
             [
-              -74.72,
-              40.27
+              -74.58,
+              40.44
+            ],
+            [
+              -74.61,
+              40.38
+            ],
+            [
+              -74.62,
+              40.38
+            ],
+            [
+              -74.65,
+              40.39
+            ],
+            [
+              -74.66,
+              40.39
             ],
             [
               -74.69,
-              40.25
-            ],
-            [
-              -74.68,
-              40.22
-            ],
-            [
-              -74.75,
-              40.18
-            ],
-            [
-              -74.76,
-              40.21
-            ],
-            [
-              -74.79,
-              40.23
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 2:00PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Somerset, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... North Branch Raritan River At Raritan affecting Somerset County. For the Raritan River...including Raritan...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...North Branch Raritan River at Raritan. * WHEN...Until Friday morning. * IMPACTS...At 12.0 feet, Vaanderveer Avenue in Branchburg begins to flood. * ADDITIONAL DETAILS... - At 1:45 PM EST Thursday the stage was 10.1 feet and rising. - Bankfull stage is 8.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 1:45 PM EST Thursday was 10.1 feet. - Forecast...The river is expected to rise to a crest of 11.4 feet this evening. It will then fall below flood stage just after midnight tonight. - Flood stage is 10.0 feet. - Flood History...This crest compares to a previous crest of 11.4 feet on 01/03/1936. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 200 AM EST.",
-      "sent": "2026-12-24T14:00:00-05:00",
-      "expires": "2026-12-25T02:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.7,
-              40.63
+              40.43
             ],
             [
               -74.63,
-              40.62
-            ],
-            [
-              -74.64,
-              40.58
-            ],
-            [
-              -74.71,
-              40.54
-            ],
-            [
-              -74.7,
-              40.63
+              40.45
             ]
           ]
         ]
       }
     },
     {
-      "title": "Coastal Flood Advisory issued December 24 at 1:53PM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Advisory",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "area": "Ocean; Coastal Ocean",
-      "description": "* WHAT...Up to one foot of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...Ocean and Coastal Ocean. * WHEN...Until 5 PM EST Friday. * IMPACTS...Flooding of lots, parks, and roads with only isolated road closures expected. * ADDITIONAL DETAILS...Due to the water piling up from this morning's high tide cycle, and the runoff from the heavy rainfall, the water levels remain elevated in the back bays including Barnegat Bay.",
-      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T13:53:00-05:00",
-      "expires": "2026-12-25T03:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Warning issued December 24 at 1:53PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Gloucester; Camden; Delaware; Philadelphia",
-      "description": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Gloucester and Camden. In Pennsylvania, Delaware and Philadelphia. * WHEN...Until 5 PM EST this afternoon. * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some roads become impassable. Minor damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Southeasterly winds will push water into the Delaware Bay causing the water levels to funnel into the narrow portions of the Delaware River. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
-      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T13:53:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Warning issued December 24 at 1:53PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Mercer; Northwestern Burlington; Lower Bucks",
-      "description": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...In New Jersey, Mercer and Northwestern Burlington. In Pennsylvania, Lower Bucks. * WHEN...Until 5 PM EST this afternoon. * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some roads become impassable. Minor damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Southeasterly winds will push water into the Delaware Bay causing the water levels to funnel into the narrow portions of the Delaware River. In addition, the coastal flooding aspect of the storm will be impacted by the rainfall from the system potentially causing the flooding to worsen. Water levels are currently forecasted to be below the Thanksgiving levels.",
-      "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-24T13:53:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Flood Advisory issued December 24 at 1:44PM EST until December 24 at 4:45PM EST by NWS Upton NY",
-      "event": "Flood Advisory",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "area": "Hudson, NJ; Bronx, NY; Kings, NY; Nassau, NY; New York, NY; Queens, NY; Richmond, NY; Suffolk, NY",
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected. * WHERE...Hudson County in northeastern New Jersey... Bronx County in southeastern New York... Kings (Brooklyn) County in southeastern New York... Nassau County in southeastern New York... New York (Manhattan) County in southeastern New York... Queens County in southeastern New York... Richmond (Staten Island) County in southeastern New York... Western Suffolk County in southeastern New York... * WHEN...Until 445 PM EST. * IMPACTS...Minor flooding in low-lying and poor drainage areas. * ADDITIONAL DETAILS... - At 143 PM EST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 1.5 and 3 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are expected over the area through 4pm. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Jersey City, Jamaica, Flatbush, Flushing, Bayonne, Brentwood, Mott Haven, Levittown, Hoboken, East Tremont, Freeport, Valley Stream, Commack, Long Beach and Huntington Station. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
-      "sent": "2026-12-24T13:44:00-05:00",
-      "expires": "2026-12-24T16:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -73.92,
-              40.91
-            ],
-            [
-              -73.76,
-              40.89
-            ],
-            [
-              -73.76,
-              40.85
-            ],
-            [
-              -73.66,
-              40.87
-            ],
-            [
-              -73.58,
-              40.93
-            ],
-            [
-              -73.49,
-              40.91
-            ],
-            [
-              -73.48,
-              40.96
-            ],
-            [
-              -73.2,
-              40.92
-            ],
-            [
-              -73.16,
-              40.93
-            ],
-            [
-              -73.16,
-              40.98
-            ],
-            [
-              -73.09,
-              40.99
-            ],
-            [
-              -73.37,
-              40.6
-            ],
-            [
-              -73.76,
-              40.58
-            ],
-            [
-              -73.93,
-              40.53
-            ],
-            [
-              -73.94,
-              40.57
-            ],
-            [
-              -74.01,
-              40.56
-            ],
-            [
-              -74.04,
-              40.61
-            ],
-            [
-              -74.13,
-              40.52
-            ],
-            [
-              -74.26,
-              40.5
-            ],
-            [
-              -73.92,
-              40.91
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Watch issued December 24 at 1:36PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of Delaware, including the following areas, Delaware Beaches, Inland Sussex, Kent and New Castle, northeast Maryland, including the following areas, Caroline, Kent MD, Queen Annes and Talbot, New Jersey, including the following areas, Atlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal Atlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester, Hunterdon, Mercer, Middlesex, Morris, Northwestern Burlington, Ocean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and Western Monmouth, and Pennsylvania, including the following areas, Berks, Carbon, Delaware, Eastern Chester, Eastern Montgomery, Lehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper Bucks, Western Chester and Western Montgomery. * WHEN...Through early Friday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Low-water crossings may be flooded. * ADDITIONAL DETAILS... - A widespread 1.5 to 3.5 inches of rain has fallen across the area, and an additional 0.75 to 1.5 inches of rain is expected into early Christmas Day morning. Several areas of flooding are ongoing, and additional rainfall and associated runoff will maintain or worsen some of the flooding through tonight. - http://www.weather.gov/safety/flood",
-      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop. Do not drive through flooded roadways, and do not drive around barricades.",
-      "sent": "2026-12-24T13:36:00-05:00",
-      "expires": "2026-12-25T07:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Flood Warning issued December 24 at 1:20PM EST until December 24 at 5:15PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 24 at 5:05PM EST until December 24 at 9:15PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "area": "Hunterdon, NJ; Mercer, NJ; Somerset, NJ",
-      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected. * WHERE...Northwestern Mercer County in central New Jersey... Southwestern Somerset County in northern New Jersey... Southeastern Hunterdon County in northwestern New Jersey... * WHEN...Until 515 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Numerous roads remain closed due to flooding. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 119 PM EST, the Neshanic Creek at Reaville was above flood stage. gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 2.5 and 3.5 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Flemington, Skillman and Sand Brook. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-24T13:20:00-05:00",
-      "expires": "2026-12-24T17:15:00-05:00",
+      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall continues. * WHERE...Northwestern Mercer County in central New Jersey... Southwestern Somerset County in northern New Jersey... Southeastern Hunterdon County in northwestern New Jersey... * WHEN...Until 915 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Numerous roads remain closed due to flooding. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 504 PM EST, the Neshanic River at Reaville has crested but remains in flood stage. Gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 3 and 4 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Flemington, Skillman and Sand Brook. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-24T17:05:00-05:00",
+      "expires": "2026-12-24T21:15:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -1422,169 +1512,15 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 1:18PM EST until December 24 at 5:15PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Mercer, NJ; Middlesex, NJ",
-      "description": "* WHAT...Small stream flooding caused by excessive rainfall is expected. * WHERE...Northeastern Mercer County in central New Jersey... Southwestern Middlesex County in northern New Jersey... * WHEN...Until 515 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. * ADDITIONAL DETAILS... - At 117 PM EST, creeks and streams around Princeton were in flood with Stony Brook at Princeton above flood stage.Gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 2.5 and 3.5 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Princeton, Hightstown, Cranbury, Pennington, Plainsboro Center, Princeton Meadows, Lawrenceville, Twin Rivers, Clearbrook Park, Princeton Junction and Princeton North. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-24T13:18:00-05:00",
-      "expires": "2026-12-24T17:15:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.8,
-              40.4
-            ],
-            [
-              -74.76,
-              40.37
-            ],
-            [
-              -74.69,
-              40.37
-            ],
-            [
-              -74.64,
-              40.36
-            ],
-            [
-              -74.6,
-              40.34
-            ],
-            [
-              -74.5,
-              40.32
-            ],
-            [
-              -74.41,
-              40.29
-            ],
-            [
-              -74.41,
-              40.27
-            ],
-            [
-              -74.46,
-              40.25
-            ],
-            [
-              -74.59,
-              40.27
-            ],
-            [
-              -74.71,
-              40.3
-            ],
-            [
-              -74.8,
-              40.31
-            ],
-            [
-              -74.83,
-              40.35
-            ],
-            [
-              -74.84,
-              40.38
-            ],
-            [
-              -74.8,
-              40.38
-            ],
-            [
-              -74.8,
-              40.4
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 1:13PM EST until December 24 at 7:15PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Morris, NJ; Somerset, NJ",
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected. * WHERE...South Central Morris County in northern New Jersey... North Central Somerset County in northern New Jersey... * WHEN...Until 715 PM EST Thursday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 112 PM EST, multiple gauges along the North Branch of the Raritan River were in flood stage. Gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 3 and 4 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Mendham, Peapack And Gladstone, Far Hills and Bernardsville. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "sent": "2026-12-24T13:13:00-05:00",
-      "expires": "2026-12-24T19:15:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.7,
-              40.63
-            ],
-            [
-              -74.7,
-              40.65
-            ],
-            [
-              -74.68,
-              40.68
-            ],
-            [
-              -74.68,
-              40.72
-            ],
-            [
-              -74.69,
-              40.76
-            ],
-            [
-              -74.69,
-              40.78
-            ],
-            [
-              -74.62,
-              40.82
-            ],
-            [
-              -74.59,
-              40.82
-            ],
-            [
-              -74.61,
-              40.74
-            ],
-            [
-              -74.61,
-              40.63
-            ],
-            [
-              -74.63,
-              40.62
-            ],
-            [
-              -74.64,
-              40.61
-            ],
-            [
-              -74.7,
-              40.63
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 24 at 1:09PM EST until December 24 at 5:15PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued December 24 at 5:02PM EST until December 24 at 10:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "area": "Morris, NJ",
-      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected. * WHERE...Central Morris County in northern New Jersey... * WHEN...Until 515 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. * ADDITIONAL DETAILS... - At 109 PM EST, the Whippany River was above flood stage. gauge reports indicated heavy rain. Flooding is ongoing or expected to begin shortly in the warned area. Between 3 and 4 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Morristown, Morris Plains and Hanover Township. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-24T13:09:00-05:00",
-      "expires": "2026-12-24T17:15:00-05:00",
+      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall continues. * WHERE...Central Morris County in northern New Jersey... * WHEN...Until 1000 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. * ADDITIONAL DETAILS... - At 502 PM EST, the Whippany River at Morristown remained in flood stage. Gauge reports indicated heavy rain. Flooding is ongoing or expected to begin shortly in the warned area. Between 3 and 5 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Morristown, Morris Plains and Hanover Township. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-24T17:02:00-05:00",
+      "expires": "2026-12-24T22:00:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -1647,94 +1583,106 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 1:05PM EST until December 24 at 7:00PM EST by NWS Mount Holly NJ",
+      "title": "Coastal Flood Advisory issued December 24 at 4:55PM EST until December 25 at 5:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "area": "Ocean; Coastal Ocean",
+      "description": "* WHAT...Up to one foot of inundation above ground level in low- lying areas near shorelines and tidal waterways. * WHERE...Ocean and Coastal Ocean. * WHEN...Until 5 PM EST Friday. * IMPACTS...At this level, flooding begins on the most vulnerable roads in coastal and bayside communities, and along inland tidal waterways. Some partial or full road closures are possible. * ADDITIONAL DETAILS...Due to the water piling up from this morning's high tide cycle, and the runoff from the heavy rainfall, the water levels remain elevated in the back bays including Barnegat Bay.",
+      "instruction": "A Coastal Flood Advisory means that minor tidal flooding is expected. Minor tidal flooding often results in some road closures. Usually, the most vulnerable roadways will flood. Do not leave your vehicle at a location that is prone to tidal flooding. Do not drive your vehicle through flood waters. The water may be deeper than you think it is. You will be putting yourself in danger and your vehicle may be damaged, leading to costly repairs. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-24T16:55:00-05:00",
+      "expires": "2026-12-25T06:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Flood Warning issued December 24 at 4:27PM EST until December 25 at 4:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Burlington, NJ; Camden, NJ",
-      "description": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected. * WHERE...Central Burlington County in southern New Jersey... North Central Camden County in southern New Jersey... * WHEN...Until 700 PM EST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. * ADDITIONAL DETAILS... - At 104 PM EST, the Pennsauken River and the South Branch of the Rancocas Creek were rising. Both bodies of water could reach flood stage over the next few hours. Doppler radar indicated heavy rain. Flooding is ongoing or expected to begin shortly in the warned area. Between 2 and 3 inches of rain have fallen. - Additional rainfall amounts up to 1 inch are possible in the warned area. - Some locations that will experience flooding include... Mount Laurel, Medford, Palmyra, Presidential Lakes Estates, Leisuretowne, Marlton, Ramblewood, Greentree, Barclay- Kingston and Cherry Hill Mall. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-24T13:05:00-05:00",
-      "expires": "2026-12-24T19:00:00-05:00",
+      "urgency": "Immediate",
+      "area": "Mercer, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Assunpink Creek At Trenton affecting Mercer County. For the Assunpink Creek...including Trenton...Moderate flooding is forecast. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Assunpink Creek at Trenton. * WHEN...Until Friday afternoon. * IMPACTS...At 10.0 feet, Mulberry Street flooding increases. Evacuations possible. * ADDITIONAL DETAILS... - At 4:15 PM EST Thursday the stage was 9.6 feet and cresting. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 4:15 PM EST Thursday was 9.6 feet. - Forecast...The river is expected to rise to a crest of 9.7 feet this evening. It will then fall below flood stage tomorrow morning. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 9.7 feet on 04/17/2011. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 430 AM EST.",
+      "sent": "2026-12-24T16:27:00-05:00",
+      "expires": "2026-12-25T04:30:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -75.03,
-              40.01
+              -74.79,
+              40.23
             ],
             [
-              -74.99,
-              40.03
-            ],
-            [
-              -74.88,
-              39.98
-            ],
-            [
-              -74.81,
-              39.97
+              -74.72,
+              40.27
             ],
             [
               -74.69,
-              39.94
+              40.25
             ],
             [
-              -74.67,
-              39.93
+              -74.68,
+              40.22
             ],
             [
-              -74.67,
-              39.94
+              -74.75,
+              40.18
+            ],
+            [
+              -74.76,
+              40.21
+            ],
+            [
+              -74.79,
+              40.23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 24 at 2:42PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "area": "Burlington, NJ",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... North Branch Rancocas Creek At Pemberton affecting Burlington County. For the Rancocas Creek...including Pemberton...Minor flooding is forecast. * WHAT...Minor flooding is forecast. This approaches the flood of record. * WHERE...North Branch Rancocas Creek at Pemberton. * WHEN...Until further notice. * IMPACTS...At 3.5 feet, Lee Street, Joe Road, and Jill Court in Southampton are subject to evacuations. Old Georges Lane, Rancocas Trail in the Ewansville section of Southampton are also flooded as is Mae Avenue. The flooding in Eastampton spreads to West Railroad Avenue. * ADDITIONAL DETAILS... - At 2:15 PM EST Thursday the stage was 2.3 feet. - Forecast...The river is expected to rise above flood stage this evening and continue rising to a crest of 3.1 feet early tomorrow afternoon. - Flood stage is 2.5 feet. - Flood History...This crest compares to a previous crest of 3.1 feet on 09/26/1975. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued late tonight by 245 AM EST.",
+      "sent": "2026-12-24T14:42:00-05:00",
+      "expires": "2026-12-25T02:45:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.82,
+              40.01
             ],
             [
               -74.66,
-              39.93
+              39.98
             ],
             [
-              -74.66,
-              39.94
+              -74.59,
+              39.98
             ],
             [
               -74.57,
               39.93
             ],
             [
-              -74.55,
-              39.83
+              -74.68,
+              39.93
             ],
             [
-              -74.65,
-              39.83
+              -74.87,
+              39.98
             ],
             [
-              -74.75,
-              39.87
-            ],
-            [
-              -74.86,
-              39.88
-            ],
-            [
-              -75,
-              39.92
-            ],
-            [
-              -75.04,
-              39.94
-            ],
-            [
-              -75.06,
-              39.97
-            ],
-            [
-              -75.05,
-              39.99
-            ],
-            [
-              -75.03,
+              -74.82,
               40.01
             ]
           ]
@@ -1742,93 +1690,158 @@
       }
     },
     {
-      "title": "Flood Warning issued December 24 at 10:10AM EST until December 24 at 5:45PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
+      "title": "Flood Watch issued December 24 at 2:25PM EST until December 25 at 7:00AM EST by NWS Upton NY",
+      "event": "Flood Watch",
       "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Somerset, NJ",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...South Central Somerset County in northern New Jersey... * WHEN...Until 545 PM EST Thursday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. * ADDITIONAL DETAILS... - At 1010 AM EST, the Millstone River at Griggstown was in flood stage. Doppler radar and automated rain gauges indicated an area of very heavy rainfall across the warned area. Between 2 and 3.5 inches of rain have fallen. - Additional rainfall amounts of 1 to 2 inches are possible in the warned area. - For Millstone River at Blackwells Mills: At 8:15am the stage was 4.8 feet. Flood Stage is 9.0 feet. Forecast: A crest of 10.4 feet is expected at 1:00pm Friday. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
-      "sent": "2026-12-24T10:10:00-05:00",
-      "expires": "2026-12-24T17:45:00-05:00",
+      "urgency": "Future",
+      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Western Passaic; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Orange; Putnam; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey, including the following areas, Eastern Bergen, Eastern Essex, Eastern Passaic, Eastern Union, Hudson, Western Bergen, Western Essex, Western Passaic and Western Union, and southeast New York, including the following areas, Bronx, Kings (Brooklyn), New York (Manhattan), Northeast Suffolk, Northern Nassau, Northern Queens, Northern Westchester, Northwest Suffolk, Orange, Putnam, Richmond (Staten Island), Rockland, Southeast Suffolk, Southern Nassau, Southern Queens, Southern Westchester and Southwest Suffolk. * WHEN...Through Friday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Extensive street flooding and flooding of creeks and rivers are possible. * ADDITIONAL DETAILS... - 2 to 5 inches of rainfall has already fallen across portions of the watch area, with localized amounts 6+ inches possible, through Christmas Day morning. This will continue the potential for both riverine flooding and flash flooding. - http://www.weather.gov/safety/flood",
+      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
+      "sent": "2026-12-24T14:25:00-05:00",
+      "expires": "2026-12-25T03:00:00-05:00",
       "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.63,
-              40.45
-            ],
-            [
-              -74.58,
-              40.44
-            ],
-            [
-              -74.61,
-              40.38
-            ],
-            [
-              -74.62,
-              40.38
-            ],
-            [
-              -74.65,
-              40.39
-            ],
-            [
-              -74.66,
-              40.39
-            ],
-            [
-              -74.69,
-              40.43
-            ],
-            [
-              -74.63,
-              40.45
-            ]
-          ]
-        ]
-      }
+      "geometry": null
+    },
+    {
+      "title": "Flood Watch issued December 24 at 1:36PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of Delaware, including the following areas, Delaware Beaches, Inland Sussex, Kent and New Castle, northeast Maryland, including the following areas, Caroline, Kent MD, Queen Annes and Talbot, New Jersey, including the following areas, Atlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal Atlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester, Hunterdon, Mercer, Middlesex, Morris, Northwestern Burlington, Ocean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and Western Monmouth, and Pennsylvania, including the following areas, Berks, Carbon, Delaware, Eastern Chester, Eastern Montgomery, Lehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper Bucks, Western Chester and Western Montgomery. * WHEN...Through early Friday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Low-water crossings may be flooded. * ADDITIONAL DETAILS... - A widespread 1.5 to 3.5 inches of rain has fallen across the area, and an additional 0.75 to 1.5 inches of rain is expected into early Christmas Day morning. Several areas of flooding are ongoing, and additional rainfall and associated runoff will maintain or worsen some of the flooding through tonight. - http://www.weather.gov/safety/flood",
+      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop. Do not drive through flooded roadways, and do not drive around barricades.",
+      "sent": "2026-12-24T13:36:00-05:00",
+      "expires": "2026-12-25T07:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
     }
   ],
   "traffic": [
     {
       "type": "incident",
-      "title": "I-91 southbound : Crash",
-      "description": "ConnDOT: Crash (2 Vehicle) on I-91 Southbound between Exits 29A and 27. The right lane is closed. Reported Thursday, December 24 at 4:22 pm.",
-      "published": "Thu, 24 Dec 2026 16:22:15 -0500",
+      "title": "I-87 - NYS Thruway northbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at After Exit 17 (I-87) - Newburgh (I-84 - Rte 17K) starting 8:37 PM, 12/24/2026 [CARS CAD-263580327]",
+      "published": "Thu, 24 Dec 2026 20:37:38 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.758123,
-      "longitude": -72.663896
+      "latitude": 41.577089,
+      "longitude": -74.085721
     },
     {
       "type": "incident",
-      "title": "NJ 139 Lower westbound : Crash",
-      "description": "NJ DOT - STMC: Crash on NJ 139 Lower Westbound East of Tonnelle Avenue (Jersey City), 1 right lane of 2 lanes closed",
-      "published": "Thu, 24 Dec 2026 16:20:38 -0500",
+      "title": "I-495 westbound : Crash",
+      "description": "NYSDOT - Region 10: Crash on I-495 westbound between Exit 50 - Bagatelle Road (Huntington) and Exit 49S - NY 110 (Huntington) left shoulder blocked",
+      "published": "Thu, 24 Dec 2026 20:36:10 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7371940612793,
-      "longitude": -74.0590896606445
+      "latitude": 40.7879087505491,
+      "longitude": -73.3786003385393
     },
     {
       "type": "incident",
-      "title": "Garden State Parkway northbound : Disabled vehicle",
-      "description": "NJ Turnpike Auth.: Disabled vehicle on Garden State Parkway northbound Entrance ramp Exit 123 - US 9 (Sayreville) left lane blocked",
-      "published": "Thu, 24 Dec 2026 16:11:23 -0500",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: RT 85 CLOSED in both directions at North Pond road due to flooding. Reported Thursday, December 24 at 8:24 pm.",
+      "published": "Thu, 24 Dec 2026 20:30:52 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.472598009566,
-      "longitude": -74.2965865900483
+      "latitude": 41.634243,
+      "longitude": -72.343872
     },
     {
       "type": "incident",
-      "title": "Sprain Brook State Pkwy northbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Sprain Brook State Pkwy northbound at Exit - Jackson Avenue (Greenburgh) left shoulder of 3 lanes blocked MM 4.1 CAD #101694080",
-      "published": "Thu, 24 Dec 2026 16:09:52 -0500",
+      "title": "NJ 49 westbound : Utility Pole Down",
+      "description": "NJ DOT - TOC South: Utility Pole Down on NJ 49 Westbound East of NJ 55 (Millville), All lanes closed",
+      "published": "Thu, 24 Dec 2026 20:06:53 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.9897,
-      "longitude": -73.8388
+      "latitude": 39.3917617797852,
+      "longitude": -75.0078430175781
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: CANTERBURY BUTTS BRIDGE RD (CT-668, Both Directions) CLOSED, Trees Down. Reported Thursday, December 24 at 7:45 pm.",
+      "published": "Thu, 24 Dec 2026 20:14:53 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.649084,
+      "longitude": -71.963508
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: RT 155 CLOSED in both directions at Milbrook road due to flooding. Reported Thursday, December 24 at 7:44 pm.",
+      "published": "Thu, 24 Dec 2026 19:45:54 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.533462,
+      "longitude": -72.633665
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: RT 163 CLOSED in both directions between Caroline road & bishop road due to flooding. Reported Thursday, December 24 at 7:20 pm.",
+      "published": "Thu, 24 Dec 2026 19:24:54 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.54345,
+      "longitude": -72.18106
+    },
+    {
+      "type": "incident",
+      "title": "Palisades Interstate Parkway northbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on Palisades Interstate Parkway northbound at Exit 14 -Willow Grove Road; CR 98 (Haverstraw) right lane and shoulder of 2 lanes blocked MM 27.2",
+      "published": "Thu, 24 Dec 2026 19:14:48 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.2173004150391,
+      "longitude": -74.0329971313476
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: RT 82 CLOSED in both directions at Ray Hill road due to flooding. Reported Thursday, December 24 at 7:10 pm.",
+      "published": "Thu, 24 Dec 2026 19:13:34 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.455797,
+      "longitude": -72.458055
+    },
+    {
+      "type": "incident",
+      "title": "RT 169 : Other",
+      "description": "ConnDOT: RT 169 CLOSED in both directions between RT 197 and Woodstock road due to tree in wires. Reported Thursday, December 24 at 6:43 pm.",
+      "published": "Thu, 24 Dec 2026 18:45:33 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.991342,
+      "longitude": -71.997155
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Debris spill",
+      "description": "ConnDOT: Route 32 (Both Directions) CLOSED between Scotch Cap Road and I395 Connector because of tree down with wires. Reported Thursday, December 24 at 6:34 pm.",
+      "published": "Thu, 24 Dec 2026 18:38:20 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.40894,
+      "longitude": -72.106791
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: SR528 Turnpike Rd CLOSED in both directions at Rosehaven Rd due to wires down in roadway. Reported Thursday, December 24 at 6:10 pm.",
+      "published": "Thu, 24 Dec 2026 18:12:35 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.008759,
+      "longitude": -72.439459
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway westbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at Before Exit 59 (I-90) - Dunkirk (Rte 60) starting 5:58 PM, 12/24/2026 [CARS CAD-263580304]",
+      "published": "Thu, 24 Dec 2026 17:58:04 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.489036,
+      "longitude": -79.24953
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Other",
+      "description": "ConnDOT: RT 207 CLOSED in both directions between Clubhouse road and Mack road due to wires down in roadway. Reported Thursday, December 24 at 4:52 pm.",
+      "published": "Thu, 24 Dec 2026 16:54:58 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.620181,
+      "longitude": -72.256894
     },
     {
       "type": "incident",
@@ -1838,60 +1851,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.615719,
       "longitude": -72.027337
-    },
-    {
-      "type": "incident",
-      "title": "Sprain Brook State Pkwy northbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on Sprain Brook State Pkwy northbound area of Exit - Grasslands Road; NY 100C (Greenburgh) right shoulder of 3 lanes blocked MM 10.5 CAD 101696080",
-      "published": "Thu, 24 Dec 2026 16:08:22 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.0753,
-      "longitude": -73.801
-    },
-    {
-      "type": "incident",
-      "title": "NJ 29 southbound : Crash",
-      "description": "NJ DOT - TOC South: Crash on NJ 29 Southbound At South Warren St (Trenton), 1 left lane of 3 lanes closed",
-      "published": "Thu, 24 Dec 2026 16:09:54 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.2070808410645,
-      "longitude": -74.7645416259766
-    },
-    {
-      "type": "incident",
-      "title": "OTHER unknown : Other",
-      "description": "ConnDOT: RT 70 CLOSED in both directions between Hanover road and River street due to tree down in wires. Reported Thursday, December 24 at 3:56 pm.",
-      "published": "Thu, 24 Dec 2026 15:58:40 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.519418,
-      "longitude": -72.832432
-    },
-    {
-      "type": "incident",
-      "title": "I-295 northbound : Jack-knifed tractor trailer",
-      "description": "NJ DOT - TOC South: Crash on I-295 Northbound North of Exit 26S - NJ 42/I-76/I-676 (Bellmawr), 2 right lanes of 4 lanes closed",
-      "published": "Thu, 24 Dec 2026 16:06:44 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 39.8748893737793,
-      "longitude": -75.0988311767578
-    },
-    {
-      "type": "incident",
-      "title": "George Washington Bridge eastbound : Disabled vehicle",
-      "description": "Port Authority NY/NJ: Disabled vehicle on George Washington Bridge Upper Level eastbound Exit 1B - Harlem River Drive/Amsterdam Avenue (New York) 1 Right lane of 2 lanes blocked",
-      "published": "Thu, 24 Dec 2026 16:23:54 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.8463329530279,
-      "longitude": -73.9321495134413
-    },
-    {
-      "type": "incident",
-      "title": "Taconic State Parkway southbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway southbound south of Exit 25 - Peekskill Hollow Rd. - CR 21 (Putnam Valley) left lane of 2 lanes blocked mm 25.1 CAD #101678080",
-      "published": "Thu, 24 Dec 2026 15:57:13 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.4061,
-      "longitude": -73.7876
     },
     {
       "type": "incident",
@@ -1922,15 +1881,6 @@
     },
     {
       "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway northbound at After Exit 12 (I-87) - West Nyack (Rte 303) starting 3:44 PM, 12/24/2026 [CARS CAD-263580238]",
-      "published": "Thu, 24 Dec 2026 15:44:41 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.100976,
-      "longitude": -73.964903
-    },
-    {
-      "type": "incident",
       "title": "OTHER : Other",
       "description": "ConnDOT: WOODSTOCK (CT-169, Both Directions) CLOSED between Fairfield Drive & County Road, Tree Down in Wires. Reported Thursday, December 24 at 2:51 pm.",
       "published": "Thu, 24 Dec 2026 14:52:45 -0500",
@@ -1940,30 +1890,12 @@
     },
     {
       "type": "incident",
-      "title": "Taconic State Parkway northbound : Crash with Property Damage",
-      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway northbound at Exit 25 - Peekskill Hollow Rd. - CR 21 (Putnam Valley) right shoulder of 2 lanes blocked MM 25.8 CAD 101674080",
-      "published": "Thu, 24 Dec 2026 14:36:55 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.4104,
-      "longitude": -73.7867
-    },
-    {
-      "type": "incident",
       "title": "OTHER : Other",
       "description": "ConnDOT: PLAINFIELD (CT-14A, Both Directions) CLOSED @ Exley Road, Tree Down in Wires. Reported Thursday, December 24 at 2:07 pm.",
       "published": "Thu, 24 Dec 2026 14:08:27 -0500",
       "link": "https://511nj.org/",
       "latitude": 41.688598,
       "longitude": -71.949634
-    },
-    {
-      "type": "incident",
-      "title": "OTHER : Debris spill",
-      "description": "ConnDOT: PROVIDENCE NEW LONDON TURNPIKE (CT-184, Both Directions) CLOSED between at Boom Bridge Rd because of accident. Reported Thursday, December 24 at 1:47 pm.",
-      "published": "Thu, 24 Dec 2026 13:50:26 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.436823,
-      "longitude": -71.812052
     },
     {
       "type": "incident",
@@ -1995,15 +1927,6 @@
     {
       "type": "incident",
       "title": "OTHER : Debris spill",
-      "description": "ConnDOT: (CT-148, Both Directions) CLOSED between Bunker Hill Road and Bunker Hill Brook because of tree down on wires (In Roadway). Reported Thursday, December 24 at 1:16 pm.",
-      "published": "Thu, 24 Dec 2026 13:18:26 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.425865,
-      "longitude": -72.63473
-    },
-    {
-      "type": "incident",
-      "title": "OTHER : Debris spill",
       "description": "ConnDOT: CHESTER (CT-148, B/D) CLOSED AT BUTTER JONES RD BECAUSE OF WIRES DOWN IN ROADWAY 12/24 13:10",
       "published": "Thu, 24 Dec 2026 13:12:34 -0500",
       "link": "https://511nj.org/",
@@ -2027,24 +1950,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.714768,
       "longitude": -72.177187
-    },
-    {
-      "type": "incident",
-      "title": "RT 169 : Other",
-      "description": "ConnDOT: RT 169 CLOSED at RT 14 due to tree down in wires. Reported Thursday, December 24 at 11:26 am.",
-      "published": "Thu, 24 Dec 2026 12:38:46 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.651298,
-      "longitude": -71.972641
-    },
-    {
-      "type": "incident",
-      "title": "OTHER : Other",
-      "description": "ConnDOT: (CT-70, B/D) CLSD FROM SUMMIT RD TO OLD WATERBURY RD WATER OVER THE ROAD ( ). Reported Thursday, December 24 at 12:14 pm.",
-      "published": "Thu, 24 Dec 2026 12:15:45 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.539653,
-      "longitude": -72.948045
     },
     {
       "type": "incident",
@@ -2072,15 +1977,6 @@
       "link": "https://511nj.org/",
       "latitude": 41.341785,
       "longitude": -73.381939
-    },
-    {
-      "type": "incident",
-      "title": "OTHER : Other",
-      "description": "ConnDOT: RT 10 CLOSED between East Johnson road and Schoolhouse road due to Pole and wires down. Reported Thursday, December 24 at 10:57 am.",
-      "published": "Thu, 24 Dec 2026 11:01:19 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.548678,
-      "longitude": -72.891428
     },
     {
       "type": "incident",
@@ -2129,15 +2025,6 @@
     },
     {
       "type": "incident",
-      "title": "NY 108 northbound : Downed pole",
-      "description": "NYSDOT - Region 10: Downed pole on NY 108 northbound at North Hempstead Turnpike (NY 25A) (Huntington) All lanes closed",
-      "published": "Thu, 24 Dec 2026 12:31:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.8582401329843,
-      "longitude": -73.4615152754674
-    },
-    {
-      "type": "incident",
       "title": "OTHER : Other",
       "description": "ConnDOT: (CT-171, Both Directions) CLOSED between Hall road ands the Eastford town line ( ). Reported Thursday, December 24 at 9:20 am.",
       "published": "Thu, 24 Dec 2026 09:23:08 -0500",
@@ -2149,7 +2036,7 @@
       "type": "incident",
       "title": "NY 11B both directions : Downed pole",
       "description": "NYSDOT - Region 7: Downed pole and Downed wires on NY 11B both directions Meehan Rd (Malone) to Finney Boulevard; Start of NY 30 OLAP; Franklin Street (Malone) All lanes closed",
-      "published": "Thu, 24 Dec 2026 15:52:59 -0500",
+      "published": "Thu, 24 Dec 2026 19:43:57 -0500",
       "link": "https://511nj.org/",
       "latitude": 44.833038010577,
       "longitude": -74.3268839769573
@@ -2201,30 +2088,39 @@
     },
     {
       "type": "construction",
-      "title": "Taconic State Parkway both directions : Construction",
-      "description": "NYSDOT - Region 8: Construction, guard rail repairs on Taconic State Parkway both directions at Exit 25 - Peekskill Hollow Rd. - CR 21 (Putnam Valley) left lane closure until 6:00 P.M. Res 8-3 RW/29961009 - This work is weather permitting, Plan travel accordingly; delays may exist",
-      "published": "Thu, 24 Dec 2026 15:06:57 -0500",
+      "title": "Northern State Parkway westbound : Roadwork",
+      "description": "NYSDOT - Region 10: Roadwork, roadwork on Northern State Parkway westbound between Exit 31A - Meadowbrook State Parkway (North Hempstead) and Exit 25 - Lakeville Road; Marcus Avenue (North Hempstead) 1 Left lane of 4 lanes closed Moving Roadwork until 9:00 P.M.",
+      "published": "Thu, 24 Dec 2026 20:13:35 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.4110353957603,
-      "longitude": -73.7863781443139
+      "latitude": 40.7579351822886,
+      "longitude": -73.6223564049453
+    },
+    {
+      "type": "construction",
+      "title": "NY 7 westbound : Construction",
+      "description": "NYSDOT TMC - Albany: Construction , utility work on NY 7 westbound Burdett Avenue (Troy) 1 Right lane of 2 lanes closed until 6:00 AM",
+      "published": "Thu, 24 Dec 2026 19:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.7382795564126,
+      "longitude": -73.670116572279
+    },
+    {
+      "type": "construction",
+      "title": "CT 2 both directions : Construction",
+      "description": "TRANSCOM, Jersey City: Construction , construction on CT 2 both directions between Exit 25 - CT 149/Westchester Road (Colchester) and Exit 20 - CT 354/Parum Road (Colchester) All lanes of 3 lanes open until 6:00 AM motorists can expect lane closures. Traffic control signing patterns with State Troopers will guide motorists through the work zone. Motorists should be aware that modifications or extensions to this schedule may become necessary due to weather delays or other unforeseen conditions. Motorists are advised to maintain a safe speed when driving in this area",
+      "published": "Thu, 24 Dec 2026 18:56:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.591173,
+      "longitude": -72.394053
     },
     {
       "type": "construction",
       "title": "Garden State Parkway southbound : Emergency maintenance",
       "description": "NJ Turnpike Auth.: Emergency maintenance on Garden State Parkway southbound North of Exit 137 - NJ 28 (Cranford Twp) to North of Exit 136 - Stiles St (Cranford Twp) 1 Right lane of 5 lanes blocked until further notice",
-      "published": "Thu, 24 Dec 2026 15:55:02 -0500",
+      "published": "Thu, 24 Dec 2026 16:45:53 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.6659966968363,
       "longitude": -74.2858796444713
-    },
-    {
-      "type": "construction",
-      "title": "I-278 eastbound : Construction",
-      "description": "NYSDOT - Region 11: Construction on I-278 eastbound approaching Exit 28B - Brooklyn Bridge (New York) 2 Right lanes of 3 lanes closed until further notice",
-      "published": "Thu, 24 Dec 2026 12:14:57 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7015371676147,
-      "longitude": -73.9901001733031
     },
     {
       "type": "construction",
@@ -2234,78 +2130,6 @@
       "link": "https://511nj.org/",
       "latitude": 40.8335304260254,
       "longitude": -73.9734115600586
-    },
-    {
-      "type": "construction",
-      "title": "I-684 southbound : Construction",
-      "description": "NYSDOT - Region 8: Construction, guard rail repairs on I-684 southbound between Exit 4 - NY 172 (Bedford) and Hutchinson River Parkway (Harrison) various lane closures until 6:00 P.M. D265824/32851609 - This work is weather permitting, Plan travel accordingly; delays may exist",
-      "published": "Thu, 24 Dec 2026 10:00:49 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.1901666734509,
-      "longitude": -73.6877027167861
-    },
-    {
-      "type": "construction",
-      "title": "I-481 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-481 southbound Exit 89B - Kirkville Road; CR 53 (De Witt) to Exit 88 - I-690 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Thu, 24 Dec 2026 09:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.083364,
-      "longitude": -76.053714
-    },
-    {
-      "type": "construction",
-      "title": "I-690 eastbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-690 eastbound between Willis Ave; State Fair Blvd - On Ramp (Geddes) and Exit 15 and Exit 15B - West Street Arterial; West Genesee Street (Syracuse) All lanes of 3 lanes open until 5:00 PM ; Alternating left and right lane closures",
-      "published": "Thu, 24 Dec 2026 09:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.062878,
-      "longitude": -76.192121
-    },
-    {
-      "type": "construction",
-      "title": "I-81 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-81 southbound between Exit 4A - N Clinton St (Syracuse) and I-690 (Syracuse) All lanes of 4 lanes open until 5:00 PM ; Alternating lane closures",
-      "published": "Thu, 24 Dec 2026 09:00:09 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.058778,
-      "longitude": -76.154549
-    },
-    {
-      "type": "construction",
-      "title": "I-481 northbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 northbound between START ROUTE I-481; I-81 (Syracuse) and Exit 86B (Old Exit 3W) - NY 5; NY 92 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Thu, 24 Dec 2026 07:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.007106707602,
-      "longitude": -76.1299400264631
-    },
-    {
-      "type": "construction",
-      "title": "I-481 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , installation of sign structure on I-481 southbound between Exit 86 (Old Exit 3W) - NY 5; NY 92 (De Witt) and I-481; I-81 (Onondaga) All lanes of 2 lanes open until 7:00 PM ; Alternating left and right lane closures",
-      "published": "Thu, 24 Dec 2026 07:00:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 43.0376361561872,
-      "longitude": -76.0561814225072
-    },
-    {
-      "type": "construction",
-      "title": "I-787 both directions : Construction",
-      "description": "NYSDOT TMC - Albany: Construction, bridge work on I-787 both directions Exit 7W; NY 378 westbound (Colonie) All lanes of 4 lanes open northbound 1 Right lane and shoulder of 4 lanes closed southbound until 5:00 PM",
-      "published": "Thu, 24 Dec 2026 10:00:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.7001069278678,
-      "longitude": -73.7080322624359
-    },
-    {
-      "type": "construction",
-      "title": "I-787 both directions : Construction",
-      "description": "NYSDOT TMC - Albany: Construction, bridge work on I-787 both directions Exit 9E; NY 7 eastbound (Colonie) All lanes of 2 lanes open northbound 1 Right lane and shoulder of 2 lanes closed southbound until 5:00 PM",
-      "published": "Thu, 24 Dec 2026 10:00:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.7385748515558,
-      "longitude": -73.6988234601169
     },
     {
       "type": "construction",
@@ -2324,15 +2148,6 @@
       "link": "https://511nj.org/",
       "latitude": 42.39327,
       "longitude": -79.470169
-    },
-    {
-      "type": "construction",
-      "title": "Taconic State Parkway both directions : Construction",
-      "description": "NYSDOT - Region 8: Construction, road rehabilitation on Taconic State Parkway both directions between Sprain Brook State Pkwy Merge (Mount Pleasant) and Exit 4 - NY 117 (Mount Pleasant) various lane closures until 5:00 P.M. D265686/NIGHT/32826009 - This work is weather permitting, Plan travel accordingly; delays may exist",
-      "published": "Wed, 23 Dec 2026 21:00:01 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.1028682480902,
-      "longitude": -73.7963221486206
     },
     {
       "type": "construction",
@@ -3046,131 +2861,11 @@
       "longitude": -74.1505620476053
     }
   ],
-  "news": [
-    {
-      "title": "Scan here for prices : Holiday catalogs keep shoppers guessing about costs",
-      "url": "https://www.columbian.com/news/2026/dec/24/scan-here-for-prices-holiday-catalogs-keep-shoppers-guessing-about-costs/",
-      "domain": "columbian.com",
-      "seenDate": "20261224T164500Z",
-      "image": "https://www.columbian.com/wp-content/uploads/2026/12/HOLIDAY-CATALOG-PRICES-1-0-scaled.jpg"
-    },
-    {
-      "title": "Santa Tracker LIVE : NORAD updates on Father Christmas journey | united kingdom | News",
-      "url": "https://www.express.co.uk/news/uk/2276547/norad-santa-tracker-live-follow-father-christmas",
-      "domain": "express.co.uk",
-      "seenDate": "20261224T164500Z",
-      "image": "https://cdn.images.express.co.uk/img/dynamic/1/1200x630/7285752.jpg"
-    },
-    {
-      "title": "Top 5 hot tub dealers in Monmouth County , NJ",
-      "url": "https://azbigmedia.com/lifestyle/home-and-design/top-5-hot-tub-dealers-in-monmouth-county-nj/",
-      "domain": "azbigmedia.com",
-      "seenDate": "20261224T164500Z",
-      "image": "https://azbigmedia.com/wp-content/uploads/2026/12/hot-tub-dealers.jpeg"
-    },
-    {
-      "title": "Column : A $25 Federal Minimum Wage Would Do More Harm Than Good",
-      "url": "https://www.cpapracticeadvisor.com/2026/12/24/column-a-25-federal-minimum-wage-would-do-more-harm-than-good/196718/",
-      "domain": "cpapracticeadvisor.com",
-      "seenDate": "20261224T164500Z",
-      "image": "https://www.cpapracticeadvisor.com/wp-content/uploads/2025/05/CPAPA_OGImage.jpg"
-    },
-    {
-      "title": "The weather outside is frightful : Christmas Eve travelers face delayed flights and flooded roads",
-      "url": "https://www.nvdaily.com/associated_press_national/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads/article_cd9f9bb9-3ecf-569e-a3cd-e78fe5483a3f.html",
-      "domain": "nvdaily.com",
-      "seenDate": "20261224T164500Z",
-      "image": "https://bloximages.newyork1.vip.townnews.com/nvdaily.com/content/tncms/assets/v3/editorial/9/ca/9cab741f-7034-5bca-8536-77bc736a0826/6b2bf0ac4d2df.image.jpg?crop=1763%2C926%2C0%2C124"
-    },
-    {
-      "title": "Storm drenches East Coast , with rainfall predicted into Christmas morning",
-      "url": "https://www.columbian.com/news/2026/dec/24/storm-drenches-east-coast-with-rainfall-predicted-into-christmas-morning/",
-      "domain": "columbian.com",
-      "seenDate": "20261224T164500Z",
-      "image": "https://www.columbian.com/wp-content/themes/columbian3/static/img/og/default-2026-4.jpg"
-    },
-    {
-      "title": "DraftKings Promo Code : $150 in Bonus Bets Over 14 Days ! ",
-      "url": "https://www.rotowire.com/news/draftkings-promo-code-bet-5-get-150-in-bonus-bets-1224-153302",
-      "domain": "rotowire.com",
-      "seenDate": "20261224T164500Z",
-      "image": "https://res.cloudinary.com/rotowire/image/upload/ar_16:7,c_fill,dpr_auto,f_auto,g_auto:custom_no_override,q_auto,w_800/pvxj39yuvuipdcqmb4ve.jpg"
-    },
-    {
-      "title": "Ground stops at JFK , LaGuardia , Newark airports ground stops spark NYC travel chaos",
-      "url": "https://nypost.com/2026/12/24/us-news/ground-stops-at-jfk-laguardia-newark-airports-ground-stops-spark-nyc-travel-chaos/",
-      "domain": "nypost.com",
-      "seenDate": "20261224T160000Z",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/jfk-newark-laguardia-grounstop-winds-comp.jpg?quality=75&strip=all"
-    },
-    {
-      "title": "New Jersey declares state of emergency as severe weather chaos hits Christmas travel",
-      "url": "https://www.aol.co.uk/articles/jersey-declares-state-emergency-severe-150305000.html",
-      "domain": "aol.co.uk",
-      "seenDate": "20261224T160000Z",
-      "image": "https://hermes.media.static.aol.com/media/2026/12/24/6394e017-9513-3033-b0dc-f0b67d54fcc7/8f663244-0209-438a-8426-cb418855f065.jpg"
-    },
-    {
-      "title": "Adults Can Build a Free Mini Ferrari F80 at Select LEGO Stores Near Philly on Jan . 24",
-      "url": "https://wmgk.com/2026/12/24/adults-can-build-a-free-mini-ferrari-f80-at-select-lego-stores-near-philly-on-jan-24/",
-      "domain": "wmgk.com",
-      "seenDate": "20261224T160000Z",
-      "image": "https://wmgk.com/uploads/2026/12/GettyImages-2169345081.jpg?auto=webp"
-    },
-    {
-      "title": "How a 3 - person nonprofit became New Jersey  first responder for homelessness  ",
-      "url": "https://www.airforcetimes.com/veterans/2026/12/24/how-a-3-person-nonprofit-became-new-jerseys-first-responder-for-homelessness/",
-      "domain": "airforcetimes.com",
-      "seenDate": "20261224T160000Z",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/910319528_1579810514185076_827626400043847983_n.jpg"
-    },
-    {
-      "title": "Latest Dispatches",
-      "url": "https://newsroomamerica.com/?before=133449",
-      "domain": "newsroomamerica.com",
-      "seenDate": "20261224T160000Z",
-      "image": null
-    },
-    {
-      "title": "Melissa Gorga Gives Updates on Kids Antonia & Gino Relationships",
-      "url": "https://www.bravotv.com/the-daily-dish/melissa-gorga-kids-relationships-dating-updates-december-2026",
-      "domain": "bravotv.com",
-      "seenDate": "20261224T011500Z",
-      "image": "https://www.bravotv.com/sites/bravo/files/2025/09/melissa-gorga-joe-gorga-children.jpg"
-    },
-    {
-      "title": "SantaCon organizer pleads guilty to tax charge over alleged $1 . 4M charity theft",
-      "url": "https://local12.com/news/nation-world/santacon-organizer-stefan-pildes-pleads-guilty-to-tax-charge-over-alleged-million-dollar-charity-theft-new-york-city-bar-crawl-christmas-justice-department-plea-deal",
-      "domain": "local12.com",
-      "seenDate": "20261224T011500Z",
-      "image": "https://local12.com/resources/media2/16x9/1024/1320/0x53/90/e50ebc20-dc37-4b09-866d-af10f9802726-AP26356658926059.jpg"
-    },
-    {
-      "title": "Bad weather threatens havoc on US holiday travel – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/24/bad-weather-threatens-havoc-on-us-holiday-travel-8/",
-      "domain": "ghanamma.com",
-      "seenDate": "20261224T011500Z",
-      "image": null
-    },
-    {
-      "title": "Healey says yes to federal scholarship tax credit , but not until 2028",
-      "url": "https://www.wcvb.com/article/healey-says-yes-to-federal-scholarship-tax-credit-but-not-until-2028/74785257",
-      "domain": "wcvb.com",
-      "seenDate": "20261224T011500Z",
-      "image": "https://kubrick.htvapps.com/htv-prod/ibmig/cms/image/wcvb/19142480-capitol.jpg?crop=1.00xw%3A1.00xh%3B0%2C0"
-    },
-    {
-      "title": "Healey says yes to federal scholarship tax credit , but not until 2028",
-      "url": "https://www.wgbh.org/news/politics/2026-12-23/healey-says-yes-to-federal-scholarship-tax-credit-but-not-until-2028",
-      "domain": "wgbh.org",
-      "seenDate": "20261224T011500Z",
-      "image": "https://k1-prod-gbh.s3.us-east-2.amazonaws.com/brightspot/9b/5f/b6a24d3e4a9197c9ae3e9b5f8985/healeyshns.jpg"
-    }
-  ],
+  "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 45 records",
-    "construction": "available: 94 records",
-    "news": "available: 17 records"
+    "incidents": "available: 41 records",
+    "construction": "available: 86 records",
+    "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
