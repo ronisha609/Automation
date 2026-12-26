@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:13:02.330832+00:00",
+  "generatedAt": "2026-12-26T16:52:23.495310+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -8,16 +8,6 @@
   "weather": {
     "location": "Trenton, NJ",
     "periods": [
-      {
-        "startTime": "2026-12-26T10:00:00-05:00",
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "startTime": "2026-12-26T11:00:00-05:00",
         "temperature": 41,
@@ -127,10 +117,122 @@
         "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0,
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2026-12-26T22:00:00-05:00",
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Partly Cloudy",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ]
   },
   "alerts": [
+    {
+      "title": "Flood Warning issued December 26 at 10:33AM EST until December 26 at 5:00PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Somerset, NJ",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...South Central Somerset County in northern New Jersey... * WHEN...Until 500 PM EST Saturday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may not be passable. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 1032 AM EST, gauge reports indicate Moderate Flooding is already occurring in the warned area. The gage at Griggstown crested earlier, but still remain around 12.5 ft. Flood stage there is 10.0 feet. Between 4 and 5 inches of rain have fallen over the past few days. - Flooding impacts will continue, but no additional rainfall is expected. - For Millstone River at Blackwells Mills: At 7:45am the stage was 10.01 feet. Flood Stage is 9.0 feet. Forecast: A crest of 9.9 feet is expected at 1:00am Tuesday. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-26T10:33:00-05:00",
+      "expires": "2026-12-26T17:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.63,
+              40.45
+            ],
+            [
+              -74.58,
+              40.44
+            ],
+            [
+              -74.61,
+              40.38
+            ],
+            [
+              -74.62,
+              40.38
+            ],
+            [
+              -74.65,
+              40.39
+            ],
+            [
+              -74.66,
+              40.39
+            ],
+            [
+              -74.69,
+              40.43
+            ],
+            [
+              -74.63,
+              40.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Flood Warning issued December 26 at 10:31AM EST until December 26 at 4:45PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Cumberland, NJ; Salem, NJ",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey... * WHEN...Until 445 PM EST Saturday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 1031 AM EST, Flooding continues across the region from rainfall on Christmas Eve. Between 3 and 4.5 inches of rain have fallen. The stream gage along the Maurice River at Norma is above flood stage and continues to slowly rise. - Flooding impacts will continue, but no additional rainfall is expected. - Some locations that will experience flooding include... Vineland, Millville and Rosenhayn. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-26T10:31:00-05:00",
+      "expires": "2026-12-26T16:45:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.06,
+              39.36
+            ],
+            [
+              -75.14,
+              39.5
+            ],
+            [
+              -75.11,
+              39.6
+            ],
+            [
+              -75.08,
+              39.58
+            ],
+            [
+              -75.03,
+              39.55
+            ],
+            [
+              -75.05,
+              39.46
+            ],
+            [
+              -75.02,
+              39.39
+            ],
+            [
+              -75.06,
+              39.36
+            ]
+          ]
+        ]
+      }
+    },
     {
       "title": "Flood Warning issued December 26 at 9:47AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
@@ -541,108 +643,6 @@
       "geometry": null
     },
     {
-      "title": "Flood Warning issued December 25 at 11:56PM EST until December 26 at 11:00AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Somerset, NJ",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues along the Millstone River at Griggstown. * WHERE...South Central Somerset County in northern New Jersey... * WHEN...Until 1100 AM EST Saturday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may not be passable. * ADDITIONAL DETAILS... - At 1156 PM EST, gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 4 and 5 inches of rain have fallen. - Flooding impacts will continue, but no additional rainfall is expected. - For Millstone River at Blackwells Mills: At 11:30pm the stage was 11.46 feet. Flood Stage is 9.0 feet. Forecast: A crest of 11.2 feet is expected at 1:00am Saturday. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-25T23:56:00-05:00",
-      "expires": "2026-12-26T11:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.63,
-              40.45
-            ],
-            [
-              -74.58,
-              40.44
-            ],
-            [
-              -74.61,
-              40.38
-            ],
-            [
-              -74.62,
-              40.38
-            ],
-            [
-              -74.65,
-              40.39
-            ],
-            [
-              -74.66,
-              40.39
-            ],
-            [
-              -74.69,
-              40.43
-            ],
-            [
-              -74.63,
-              40.45
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued December 25 at 11:55PM EST until December 26 at 10:45AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Cumberland, NJ; Salem, NJ",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues along the Maurice River at Norma. * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey... * WHEN...Until 1045 AM EST Saturday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from earlier rainfall. * ADDITIONAL DETAILS... - At 1155 PM EST, gauge reports indicated heavy rain. Flooding is already occurring in the warned area. Between 3 and 4.5 inches of rain have fallen. - Flooding impacts will continue, but no additional rainfall is expected. - Some locations that will experience flooding include... Vineland, Millville and Rosenhayn. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-25T23:55:00-05:00",
-      "expires": "2026-12-26T10:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -75.06,
-              39.36
-            ],
-            [
-              -75.14,
-              39.5
-            ],
-            [
-              -75.11,
-              39.6
-            ],
-            [
-              -75.08,
-              39.58
-            ],
-            [
-              -75.03,
-              39.55
-            ],
-            [
-              -75.05,
-              39.46
-            ],
-            [
-              -75.02,
-              39.39
-            ],
-            [
-              -75.06,
-              39.36
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "title": "Flood Warning issued December 25 at 7:56PM EST until December 26 at 8:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -701,12 +701,48 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "I-495 westbound : Crash",
-      "description": "NYSDOT - Region 11: Crash on I-495 westbound at Bell Boulevard (New York) 2 Right lanes of 3 lanes blocked",
-      "published": "Sat, 26 Dec 2026 10:12:25 -0500",
+      "title": "I-87 - NYS Thruway southbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at After Exit 13 (I-87) - Palisades Interstate Parkway starting 11:45 AM, 12/26/2026 [CARS CAD-263600114]",
+      "published": "Sat, 26 Dec 2026 11:45:58 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7475263654597,
-      "longitude": -73.7616715093776
+      "latitude": 41.102529,
+      "longitude": -73.99977
+    },
+    {
+      "type": "incident",
+      "title": "NJ 17 southbound : Crash with Injuries",
+      "description": "NJ DOT - STMC: Crash on NJ 17 Southbound North of Central Ave (Rochelle Park Twp), 1 left lane of 2 lanes closed",
+      "published": "Sat, 26 Dec 2026 11:49:56 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.9023742675781,
+      "longitude": -74.0725936889648
+    },
+    {
+      "type": "incident",
+      "title": "Taconic State Parkway northbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway northbound at Exit 19 - Old Yorktown Road; NY 132; Taconic State Parkway (Yorktown) right shoulder of 2 lanes blocked MM 19.7",
+      "published": "Sat, 26 Dec 2026 11:36:38 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.3282,
+      "longitude": -73.819
+    },
+    {
+      "type": "incident",
+      "title": "Southern State Parkway westbound : Crash",
+      "description": "NYSDOT - Region 10: Crash on Southern State Parkway westbound at Exit 28S - Wantagh Avenue (Hempstead) 1 Right lane of 4 lanes closed",
+      "published": "Sat, 26 Dec 2026 11:35:32 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.6991425229554,
+      "longitude": -73.5101463039562
+    },
+    {
+      "type": "incident",
+      "title": "NY 9G both directions : Downed pole",
+      "description": "NYSDOT - Region 8: Downed pole and Downed wires and Road Closure on NY 9G both directions at West Market Street; NY 199 (Red Hook) all lanes of 2 lanes closed 4283 NY 9G CAD # 101803080",
+      "published": "Sat, 26 Dec 2026 11:19:28 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.0003,
+      "longitude": -73.9089
     },
     {
       "type": "incident",
@@ -725,15 +761,6 @@
       "link": "https://511nj.org/",
       "latitude": 44.8445737131054,
       "longitude": -74.3008524110298
-    },
-    {
-      "type": "incident",
-      "title": "NY 22 northbound : Crash with Injuries",
-      "description": "NYSDOT - Region 8: Crash with injuries on NY 22 northbound at Mahopac Avenue; CR 136 (North Salem) right shoulder of 1 lane blocked CAD 101799080",
-      "published": "Sat, 26 Dec 2026 09:35:43 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.3508,
-      "longitude": -73.6634
     },
     {
       "type": "incident",
@@ -756,8 +783,8 @@
     {
       "type": "incident",
       "title": "NJ 35 both directions : Traffic Signal Down",
-      "description": "NJ DOT - STMC: Traffic Signal Down on NJ 35 Both Directions At Miller Av (Hazlet Twp), All lanes closed southbound; 1 left lane of 2 lanes closed northbound",
-      "published": "Sat, 26 Dec 2026 09:06:39 -0500",
+      "description": "NJ DOT - STMC: Traffic Signal Down on NJ 35 Both Directions At Miller Av (Hazlet Twp), 1 left lane of 2 lanes closed southbound; 1 left lane of 2 lanes closed northbound",
+      "published": "Sat, 26 Dec 2026 11:28:14 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.4170417785645,
       "longitude": -74.1699981689453
@@ -766,7 +793,7 @@
       "type": "incident",
       "title": "US 206 both directions : Downed pole",
       "description": "NJ DOT - STMC: Downed Pole on US 206 Both Directions South of CR 533/Quaker Rd (Princeton Twp), All lanes closed northbound; All lanes closed southbound",
-      "published": "Sat, 26 Dec 2026 09:31:06 -0500",
+      "published": "Sat, 26 Dec 2026 11:05:55 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.3305397033691,
       "longitude": -74.6885833740234
@@ -775,7 +802,7 @@
       "type": "incident",
       "title": "NJ 88 both directions : Utility Pole Down",
       "description": "NJ DOT - STMC: Utility Pole Down on NJ 88 Both Directions West of CR 623/New Hampshire Av (Lakewood Twp), All lanes closed westbound; All lanes closed eastbound",
-      "published": "Sat, 26 Dec 2026 04:12:31 -0500",
+      "published": "Sat, 26 Dec 2026 10:31:04 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.0860824584961,
       "longitude": -74.1778259277344
@@ -896,15 +923,6 @@
       "link": "https://511nj.org/",
       "latitude": 43.043027,
       "longitude": -76.136618
-    },
-    {
-      "type": "construction",
-      "title": "G.E. Access Rd westbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , bridge work on G.E. Access Rd westbound under I-890 (Rotterdam) left shoulder of 3 lanes closed until 11:30 AM",
-      "published": "Sat, 26 Dec 2026 08:30:08 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.813699,
-      "longitude": -73.956518
     },
     {
       "type": "construction",
@@ -1747,8 +1765,8 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 15 records",
-    "construction": "available: 101 records",
+    "incidents": "available: 18 records",
+    "construction": "available: 100 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }

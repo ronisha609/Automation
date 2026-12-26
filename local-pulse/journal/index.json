@@ -2,24 +2,58 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 55,
-    "briefsSent": 53,
+    "dayNumber": 56,
+    "briefsSent": 54,
     "writtenByAI": 0,
     "daysWith": {
-      "crash or closure": 26,
-      "weather alert": 14,
-      "flooding": 11,
+      "crash or closure": 27,
+      "weather alert": 15,
+      "flooding": 12,
       "rain": 12,
-      "cold or frost": 19,
-      "construction": 51,
+      "cold or frost": 20,
+      "construction": 52,
       "quiet day": 0
     },
-    "screenshots": 53,
+    "screenshots": 54,
     "townRequests": 0,
     "areasCovered": 68,
-    "areaMessagesLastRun": 68
+    "areaMessagesLastRun": 67
   },
   "entries": [
+    {
+      "date": "2026-12-26",
+      "sentAt": "2026-12-26T16:52:36.223306+00:00",
+      "message": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a closure at US 206 both directions : Downed pole (8.3 mi away). It's 41°F, Sunny, up to 46°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "weather alert",
+        "flooding",
+        "crash or closure",
+        "construction",
+        "cold or frost"
+      ],
+      "nearbyIncidents": 1,
+      "nearbyConstruction": 3,
+      "weatherAlerts": [
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Watch",
+        "Flood Watch"
+      ],
+      "weather": {
+        "now": "41°F, Sunny",
+        "low": 35,
+        "high": 46,
+        "maxRainChance": 0,
+        "wettestHour": "11 AM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-26.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-25",
       "sentAt": "2026-12-25T17:48:55.108130+00:00",

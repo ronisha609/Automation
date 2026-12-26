@@ -1,13 +1,14 @@
 # Local Pulse: 90-Day Log
 
-Started 2026-11-01. Day 55 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
+Started 2026-11-01. Day 56 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 53 | 26 | 14 | 12 | 19 | 0 |
+| 54 | 27 | 15 | 12 | 20 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2026-12-26 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a closure at US 206 both directions : Downed pole (8.3 mi away). It's 41°F, Sunny, up to 46°. Watch for frost or slick spots early. | weather alert, flooding, crash or closure, construction, cold or frost | [view](screens/2026-12-26.jpg) |
 | 2026-12-25 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 3 construction zones could slow you down. It's 38°F, Mostly Cloudy, up to 38°. Watch for frost or slick spots early. | weather alert, flooding, construction, cold or frost | [view](screens/2026-12-25.jpg) |
 | 2026-12-24 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 4 construction zones could slow you down. It's 66°F, Rain, up to 68°. Rain is likely around 7 PM, so bring an umbrella. | weather alert, flooding, construction, rain | [view](screens/2026-12-24.jpg) |
 | 2026-12-23 | Good morning, Central New Jersey. The weather service has a Coastal Flood Advisory for parts of the area, so check it before you head out. No crashes nearby right now, but 16 construction zones could slow you down. It's 62°F, Mostly Cloudy, up to 65°. Rain is likely around 11 PM, so bring an umbrella. | weather alert, flooding, construction, rain | [view](screens/2026-12-23.jpg) |
