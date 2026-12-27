@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:24:07.464066+00:00",
+  "generatedAt": "2026-12-27T17:59:02.111597+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -131,6 +131,57 @@
     ]
   },
   "alerts": [
+    {
+      "title": "Flood Warning issued December 27 at 12:44PM EST until December 27 at 10:45PM EST by NWS Mount Holly NJ",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "area": "Cumberland, NJ; Salem, NJ",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey... * WHEN...Until 1045 PM EST Sunday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams are expected to rise with incoming rainfall. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 1238 PM EST, gauge reports indicated elevated water levels due to excessive runoff. Flooding is already occurring in the warned area. Between 3 and 4.5 inches of rain have fallen. - Additional rainfall amounts of 1 to 3 inches are possible in the warned area beginning Sunday night through Monday. This may cause ongoing flooding impacts to worsen. - Some locations that will experience flooding include... Vineland, Millville and Rosenhayn. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
+      "sent": "2026-12-27T12:44:00-05:00",
+      "expires": "2026-12-27T22:45:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.06,
+              39.36
+            ],
+            [
+              -75.14,
+              39.5
+            ],
+            [
+              -75.11,
+              39.6
+            ],
+            [
+              -75.08,
+              39.58
+            ],
+            [
+              -75.03,
+              39.55
+            ],
+            [
+              -75.05,
+              39.46
+            ],
+            [
+              -75.02,
+              39.39
+            ],
+            [
+              -75.06,
+              39.36
+            ]
+          ]
+        ]
+      }
+    },
     {
       "title": "Flood Warning issued December 27 at 9:48AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
@@ -437,57 +488,6 @@
       }
     },
     {
-      "title": "Flood Warning issued December 27 at 9:35AM EST until December 27 at 4:45PM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "area": "Cumberland, NJ; Salem, NJ",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey... * WHEN...Until 445 PM EST Sunday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams are expected to rise with incoming rainfall. Expect many areas of slow moving or standing water. * ADDITIONAL DETAILS... - At 931 AM EST, gauge reports indicated elevated water levels due to excessive runoff. Flooding is already occurring in the warned area. Between 3 and 4.5 inches of rain have fallen. - Additional rainfall amounts of 1 to 3 inches are possible in the warned area beginning Sunday night through Monday. This may cause ongoing flooding impacts to worsen. - Some locations that will experience flooding include... Vineland, Millville and Rosenhayn. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads.",
-      "sent": "2026-12-27T09:35:00-05:00",
-      "expires": "2026-12-27T16:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -75.06,
-              39.36
-            ],
-            [
-              -75.14,
-              39.5
-            ],
-            [
-              -75.11,
-              39.6
-            ],
-            [
-              -75.08,
-              39.58
-            ],
-            [
-              -75.03,
-              39.55
-            ],
-            [
-              -75.05,
-              39.46
-            ],
-            [
-              -75.02,
-              39.39
-            ],
-            [
-              -75.06,
-              39.36
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "title": "Flood Warning issued December 27 at 9:35AM EST until December 27 at 5:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -701,48 +701,21 @@
   "traffic": [
     {
       "type": "incident",
+      "title": "I-87 - NYS Thruway southbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-87 - NYS Thruway southbound at After Exit 16 (I-87) - Harriman (Rte 17N - US6) starting 12:32 PM, 12/27/2026 [CARS CAD-263610139]",
+      "published": "Sun, 27 Dec 2026 12:32:06 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.363355,
+      "longitude": -74.103366
+    },
+    {
+      "type": "incident",
       "title": "I-684 northbound : Disabled vehicle",
       "description": "NYSDOT - Region 8: Disabled Vehicle on I-684 northbound north of Exit 4 - NY 172 - Mount Kisco - Bedford (Bedford) right shoulder of 3 lanes blocked MM 15.0 CAD#101893080",
       "published": "Sun, 27 Dec 2026 12:14:07 -0500",
       "link": "https://511nj.org/",
       "latitude": 41.2263,
       "longitude": -73.6826
-    },
-    {
-      "type": "incident",
-      "title": "Garden State Parkway northbound : Crash",
-      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway northbound Exit 147 - Clinton Ave (East Orange) 1 Left lane of 3 lanes blocked",
-      "published": "Sun, 27 Dec 2026 12:13:20 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7751946928958,
-      "longitude": -74.2030506410337
-    },
-    {
-      "type": "incident",
-      "title": "Taconic State Parkway northbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway northbound north of Exit 28 - Pudding St. (Putnam Valley) right shoulder of 2 lanes blocked MM 30.0 CAD#101892080",
-      "published": "Sun, 27 Dec 2026 12:12:54 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.453,
-      "longitude": -73.8191
-    },
-    {
-      "type": "incident",
-      "title": "I-495 westbound : Crash",
-      "description": "NYSDOT - Region 10: Crash on Long Island Expressway/I-495 HOV Lane westbound Exit 40W - Jericho Turnpike; NY 25 (Jericho) to Exit 39 - Glen Cove Road (North Hempstead) 1 Right lane of 4 lanes closed",
-      "published": "Sun, 27 Dec 2026 12:08:10 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7792188834878,
-      "longitude": -73.5729251431699
-    },
-    {
-      "type": "incident",
-      "title": "US 1 southbound : Disabled vehicle",
-      "description": "NJ DOT - STMC: Disabled Vehicle on US 1 Southbound At Adams Ln/Cozzens Ln (North Brunswick Twp), 1 center lane of 3 lanes closed",
-      "published": "Sun, 27 Dec 2026 12:14:52 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.449405670166,
-      "longitude": -74.4939117431641
     },
     {
       "type": "incident",
@@ -757,7 +730,7 @@
       "type": "incident",
       "title": "NY 147 both directions : Crash",
       "description": "NYSDOT TMC - Albany: Crash and Downed pole and Downed wires on NY 147 both directions between West Glenville Rd (Charlton) and Dawson Road (Charlton) All lanes closed",
-      "published": "Sun, 27 Dec 2026 09:17:18 -0500",
+      "published": "Sun, 27 Dec 2026 12:31:51 -0500",
       "link": "https://511nj.org/",
       "latitude": 42.9284802583052,
       "longitude": -74.0131732993288
@@ -1657,7 +1630,7 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 14 records",
+    "incidents": "available: 11 records",
     "construction": "available: 92 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
