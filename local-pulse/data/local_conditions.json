@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:21:57.432616+00:00",
+  "generatedAt": "2026-12-27T11:59:25.147137+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -9,93 +9,33 @@
     "location": "Trenton, NJ",
     "periods": [
       {
-        "startTime": "2026-12-27T00:00:00-05:00",
-        "temperature": 34,
+        "startTime": "2026-12-27T06:00:00-05:00",
+        "temperature": 30,
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Partly Sunny",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       },
       {
-        "startTime": "2026-12-27T01:00:00-05:00",
-        "temperature": 33,
+        "startTime": "2026-12-27T07:00:00-05:00",
+        "temperature": 30,
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
+        "shortForecast": "Partly Sunny",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       },
       {
-        "startTime": "2026-12-27T02:00:00-05:00",
+        "startTime": "2026-12-27T08:00:00-05:00",
         "temperature": 31,
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Mostly Cloudy",
         "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-27T03:00:00-05:00",
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-27T04:00:00-05:00",
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-27T05:00:00-05:00",
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-27T06:00:00-05:00",
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Sunny",
-        "probabilityOfPrecipitation": 0,
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
-      {
-        "startTime": "2026-12-27T07:00:00-05:00",
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 1,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "startTime": "2026-12-27T08:00:00-05:00",
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 1,
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       },
       {
@@ -105,18 +45,18 @@
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 2,
+        "probabilityOfPrecipitation": 0,
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       },
       {
         "startTime": "2026-12-27T10:00:00-05:00",
-        "temperature": 40,
+        "temperature": 41,
         "temperatureUnit": "F",
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 2,
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+        "shortForecast": "Cloudy",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
       },
       {
         "startTime": "2026-12-27T11:00:00-05:00",
@@ -125,12 +65,163 @@
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Cloudy",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "startTime": "2026-12-27T12:00:00-05:00",
+        "temperature": 47,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Cloudy",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "startTime": "2026-12-27T13:00:00-05:00",
+        "temperature": 48,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Cloudy",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "startTime": "2026-12-27T14:00:00-05:00",
+        "temperature": 49,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Cloudy",
         "probabilityOfPrecipitation": 3,
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "startTime": "2026-12-27T15:00:00-05:00",
+        "temperature": 49,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Cloudy",
+        "probabilityOfPrecipitation": 7,
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "startTime": "2026-12-27T16:00:00-05:00",
+        "temperature": 49,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Cloudy",
+        "probabilityOfPrecipitation": 10,
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "startTime": "2026-12-27T17:00:00-05:00",
+        "temperature": 47,
+        "temperatureUnit": "F",
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Cloudy",
+        "probabilityOfPrecipitation": 7,
         "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
       }
     ]
   },
   "alerts": [
+    {
+      "title": "Flood Watch issued December 27 at 3:32AM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of Delaware, including the following areas, Delaware Beaches, Inland Sussex, Kent and New Castle, northeast Maryland, including the following areas, Caroline, Kent MD, Queen Annes and Talbot, New Jersey, including the following areas, Atlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal Atlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester, Hunterdon, Mercer, Middlesex, Morris, Northwestern Burlington, Ocean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and Western Monmouth, and Pennsylvania, including the following areas, Berks, Carbon, Delaware, Eastern Chester, Eastern Montgomery, Lehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper Bucks, Western Chester and Western Montgomery. * WHEN...From this evening through late Monday night. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Low-water crossings may be flooded. Area creeks and streams are running high and could flood with more heavy rain. * ADDITIONAL DETAILS... - A strong coastal storm will lift north through the region beginning tonight and continuing through Monday night. Another round of heavy rain is expected with storm total rainfall of 1 to 3 inches. Locally higher amounts are possible. - http://www.weather.gov/safety/flood",
+      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
+      "sent": "2026-12-27T03:32:00-05:00",
+      "expires": "2026-12-27T18:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Watch issued December 27 at 2:58AM EST until December 28 at 4:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "area": "Middlesex; Western Monmouth; Eastern Monmouth",
+      "description": "* WHAT...One to two feet of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...Middlesex, Western Monmouth and Eastern Monmouth. * WHEN...From Monday morning through Monday afternoon. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Significant beach erosion and breaching of dunes are possible.",
+      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-27T02:58:00-05:00",
+      "expires": "2026-12-27T18:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Watch issued December 27 at 2:58AM EST until December 28 at 4:00PM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "area": "Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Southeastern Burlington",
+      "description": "* WHAT...One to two feet of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...Atlantic, Cape May, Atlantic Coastal Cape May, Coastal Atlantic and Southeastern Burlington. * WHEN...From Monday morning through Monday afternoon. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Significant beach erosion and breaching of dunes are possible.",
+      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-27T02:58:00-05:00",
+      "expires": "2026-12-27T18:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Coastal Flood Watch issued December 27 at 2:58AM EST until December 29 at 5:00AM EST by NWS Mount Holly NJ",
+      "event": "Coastal Flood Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "area": "Ocean; Coastal Ocean",
+      "description": "* WHAT...One to two feet of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...Ocean and Coastal Ocean. * WHEN...From Monday morning through late Monday night. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Significant beach erosion and breaching of dunes are possible flooding impacts may linger on Barnegat Bay into Monday night.",
+      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
+      "sent": "2026-12-27T02:58:00-05:00",
+      "expires": "2026-12-27T18:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "Flood Watch issued December 27 at 1:58AM EST until December 29 at 7:00AM EST by NWS Upton NY",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Western Passaic; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Orange; Putnam; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey, including the following areas, Eastern Bergen, Eastern Essex, Eastern Passaic, Eastern Union, Hudson, Western Bergen, Western Essex, Western Passaic and Western Union, and southeast New York, including the following areas, Bronx, Kings (Brooklyn), New York (Manhattan), Northeast Suffolk, Northern Nassau, Northern Queens, Northern Westchester, Northwest Suffolk, Orange, Putnam, Richmond (Staten Island), Rockland, Southeast Suffolk, Southern Nassau, Southern Queens, Southern Westchester and Southwest Suffolk. * WHEN...From late tonight through Tuesday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Area creeks and streams are running high and could flood with more heavy rain. * ADDITIONAL DETAILS... - A strong coastal storm will bring between 1.5 and 3 inches of rain from late Sunday night through late Monday night. Locally higher amounts of up to 3.5 inches are possible. With antecedent wet conditions, and some rivers still flooding, flash flood guidance is low across much of the forecast area, meaning it will not take much rain to cause additional flooding, especially across northeast NJ, the Lower Hudson Valley, and southern CT. - http://www.weather.gov/safety/flood",
+      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
+      "sent": "2026-12-27T01:58:00-05:00",
+      "expires": "2026-12-27T15:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "High Wind Watch issued December 27 at 1:52AM EST until December 28 at 7:00PM EST by NWS Upton NY",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
+      "description": "* WHAT...Northeast winds 20 to 35 mph with gusts up to 60 mph possible. * WHERE...Portions of southern Connecticut, northeast New Jersey, and southeast New York. * WHEN...From late tonight through Monday evening. * IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile vehicles. * ADDITIONAL DETAILS...Wind gusts may only briefly reach peak speeds for this watch, but given saturated soils with more rain on the way, trees may be more vulnerable to strong winds, potentially leading to more power outages and damage across the forecast area than otherwise would occur with these gusts.",
+      "instruction": "Monitor the latest forecasts and warnings for updates. Fasten loose objects or shelter objects in a safe location prior to the onset of winds.",
+      "sent": "2026-12-27T01:52:00-05:00",
+      "expires": "2026-12-27T15:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
+    {
+      "title": "High Wind Watch issued December 27 at 1:16AM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Delaware; Philadelphia; Eastern Chester; Eastern Montgomery; Lower Bucks",
+      "description": "* WHAT...North winds 20 to 30 mph with gusts up to 60 mph possible. * WHERE...Portions of Delaware, northeast Maryland, New Jersey, and southeast Pennsylvania. * WHEN...From Monday morning through Monday evening. * IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile vehicles.",
+      "instruction": "Monitor the latest forecasts and warnings for updates.",
+      "sent": "2026-12-27T01:16:00-05:00",
+      "expires": "2026-12-27T17:00:00-05:00",
+      "url": "http://www.weather.gov",
+      "geometry": null
+    },
     {
       "title": "Flood Warning issued December 26 at 10:15PM EST until December 27 at 11:00AM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
@@ -633,58 +724,6 @@
       }
     },
     {
-      "title": "Flood Watch issued December 26 at 4:43PM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of Delaware, including the following areas, Delaware Beaches, Inland Sussex, Kent and New Castle, northeast Maryland, including the following areas, Caroline, Kent MD, Queen Annes and Talbot, New Jersey, including the following areas, Atlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal Atlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester, Hunterdon, Mercer, Middlesex, Morris, Northwestern Burlington, Ocean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and Western Monmouth, and Pennsylvania, including the following areas, Berks, Carbon, Delaware, Eastern Chester, Eastern Montgomery, Lehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper Bucks, Western Chester and Western Montgomery. * WHEN...From Sunday evening through late Monday night. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Low-water crossings may be flooded. Area creeks and streams are running high and could flood with more heavy rain. * ADDITIONAL DETAILS... - A strong coastal storm will lift north through the region beginning Sunday night through Monday night. Another round of heavy rain is expected with storm total rainfall of 1 to 3 inches. Locally higher amounts are possible. - http://www.weather.gov/safety/flood",
-      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
-      "sent": "2026-12-26T16:43:00-05:00",
-      "expires": "2026-12-27T04:45:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Watch issued December 26 at 4:14PM EST until December 28 at 4:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "area": "Middlesex; Western Monmouth; Eastern Monmouth",
-      "description": "* WHAT...One to two feet of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...Middlesex, Western Monmouth and Eastern Monmouth. * WHEN...From Monday morning through Monday afternoon. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Significant beach erosion and breaching of dunes are possible.",
-      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-26T16:14:00-05:00",
-      "expires": "2026-12-27T05:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Watch issued December 26 at 4:14PM EST until December 28 at 4:00PM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "area": "Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Southeastern Burlington",
-      "description": "* WHAT...One to two feet of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...Atlantic, Cape May, Atlantic Coastal Cape May, Coastal Atlantic and Southeastern Burlington. * WHEN...From Monday morning through Monday afternoon. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Significant beach erosion and breaching of dunes are possible.",
-      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-26T16:14:00-05:00",
-      "expires": "2026-12-27T05:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "Coastal Flood Watch issued December 26 at 4:14PM EST until December 29 at 5:00AM EST by NWS Mount Holly NJ",
-      "event": "Coastal Flood Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "area": "Ocean; Coastal Ocean",
-      "description": "* WHAT...One to two feet of inundation above ground level possible in low-lying areas near shorelines and tidal waterways. * WHERE...Ocean and Coastal Ocean. * WHEN...From Monday morning through late Monday night. * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many roads become impassable. Some damage to vulnerable structures may begin to occur. * ADDITIONAL DETAILS...Significant beach erosion and breaching of dunes are possible flooding impacts may linger on Barnegat Bay into Monday night.",
-      "instruction": "A Coastal Flood Watch means that conditions favorable for flooding are expected to develop. Be prepared to begin taking appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Be sure to check the latest forecast from time to time in case a warning is issued or any new information becomes available. Visit the National Water Prediction Service at https://water.noaa.gov/wfo/phi for additional water level and flood impact information for your local tide gauge.",
-      "sent": "2026-12-26T16:14:00-05:00",
-      "expires": "2026-12-27T05:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
       "title": "Coastal Flood Watch issued December 26 at 2:33PM EST until December 28 at 2:00PM EST by NWS Upton NY",
       "event": "Coastal Flood Watch",
       "severity": "Moderate",
@@ -696,101 +735,98 @@
       "expires": "2026-12-27T20:30:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": null
-    },
-    {
-      "title": "Flood Watch issued December 26 at 1:26PM EST until December 29 at 7:00AM EST by NWS Upton NY",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Western Passaic; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Orange; Putnam; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey, including the following areas, Eastern Bergen, Eastern Essex, Eastern Passaic, Eastern Union, Hudson, Western Bergen, Western Essex, Western Passaic and Western Union, and southeast New York, including the following areas, Bronx, Kings (Brooklyn), New York (Manhattan), Northeast Suffolk, Northern Nassau, Northern Queens, Northern Westchester, Northwest Suffolk, Orange, Putnam, Richmond (Staten Island), Rockland, Southeast Suffolk, Southern Nassau, Southern Queens, Southern Westchester and Southwest Suffolk. * WHEN...From late Sunday night through Tuesday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Area creeks and streams are running high and could flood with more heavy rain. * ADDITIONAL DETAILS... - A strong coastal storm will bring between 1 and 2 inches of rain from late Sunday night through late Monday night. Locally higher amounts of up to 3 inches are possible. With antecedent wet conditions, and some rivers still flooding, flash flood guidance is low across much of the forecast area, meaning it will not take much rain to cause additional flooding, especially across northeast NJ, the Lower Hudson Valley, and southern CT. - http://www.weather.gov/safety/flood",
-      "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
-      "sent": "2026-12-26T13:26:00-05:00",
-      "expires": "2026-12-27T13:30:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "High Wind Watch issued December 26 at 1:25PM EST until December 28 at 7:00PM EST by NWS Upton NY",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
-      "description": "* WHAT...Northeast winds 20 to 35 mph with gusts up to 60 mph possible. * WHERE...Portions of southern Connecticut, northeast New Jersey, and southeast New York. * WHEN...From late Sunday night through Monday evening. * IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile vehicles. * ADDITIONAL DETAILS...Wind gusts may only briefly reach peak speeds for this watch, but given saturated soils with more rain on the way, trees may be more vulnerable to strong winds.",
-      "instruction": "Monitor the latest forecasts and warnings for updates. Fasten loose objects or shelter objects in a safe location prior to the onset of winds.",
-      "sent": "2026-12-26T13:25:00-05:00",
-      "expires": "2026-12-28T19:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
-    },
-    {
-      "title": "High Wind Watch issued December 26 at 1:10PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Delaware; Philadelphia; Eastern Chester; Eastern Montgomery; Lower Bucks",
-      "description": "* WHAT...North winds 20 to 30 mph with gusts up to 60 mph possible. * WHERE...Portions of central, northern, and southern Delaware, northeast Maryland, central, northern, and southern New Jersey, and southeast Pennsylvania. * WHEN...From Monday morning through Monday evening. * IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile vehicles. * ADDITIONAL DETAILS...Soils are very saturated from previous rainfall. As much as 2 to 4 inches of additional rainfall are expected with this storm. As a result, trees will be uprooted more easily than is typical, leading to increased wind impacts across the area.",
-      "instruction": "Monitor the latest forecasts and warnings for updates.",
-      "sent": "2026-12-26T13:10:00-05:00",
-      "expires": "2026-12-27T02:15:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": null
     }
   ],
   "traffic": [
     {
       "type": "incident",
-      "title": "I-278 eastbound : Disabled truck",
-      "description": "NYSDOT - Region 11: Disabled truck on I-278 eastbound approaching Northern Blvd (New York) 1 Center lane of 4 lanes blocked",
-      "published": "Sun, 27 Dec 2026 00:16:43 -0500",
+      "title": "NY 147 both directions : Crash",
+      "description": "NYSDOT TMC - Albany: Crash and Downed pole and Downed wires on NY 147 both directions between West Glenville Rd (Charlton) and Dawson Road (Charlton) All lanes closed",
+      "published": "Sun, 27 Dec 2026 06:55:44 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7519039995464,
-      "longitude": -73.8973831427707
+      "latitude": 42.9284802583052,
+      "longitude": -74.0131732993288
     },
     {
       "type": "incident",
-      "title": "I-87 - NYS Thruway northbound : Debris spill",
-      "description": "NYSTA - Statewide Ops.: debris on roadway on I-87 - NYS Thruway northbound at After Exit 22 (I-87) - Selkirk (Rte 396) starting 12:14 AM, 12/27/2026 [CARS CAD-263610001]",
-      "published": "Sun, 27 Dec 2026 00:14:49 -0500",
+      "title": "New Jersey Turnpike southbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike outer roadway southbound South of Interchange 13 - I-278/Goethals Bridge (Linden) all lanes open to traffic",
+      "published": "Sun, 27 Dec 2026 06:48:01 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.549589,
-      "longitude": -73.781764
+      "latitude": 40.6265086509,
+      "longitude": -74.2150096278
     },
     {
       "type": "incident",
-      "title": "Garden State Parkway southbound : Crash",
-      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway Express Lanes southbound South of Exit 123 - US 9 (Sayreville) 1 Center lane of 3 lanes blocked",
-      "published": "Sat, 26 Dec 2026 23:42:56 -0500",
+      "title": "Taconic State Parkway northbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 8: Crash with property damage on Taconic State Parkway northbound north of Exit 25 - Peekskill Hollow Rd. - CR 21 (Putnam Valley) right shoulder of 2 lanes blocked MM 26.6 CAD#101880080",
+      "published": "Sun, 27 Dec 2026 06:39:03 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.467424977539,
-      "longitude": -74.2916078434115
+      "latitude": 41.4184,
+      "longitude": -73.787
     },
     {
       "type": "incident",
-      "title": "I-90 - NYS Thruway eastbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 25 (I-90) - Schenectady (I-890) starting 11:31 PM, 12/26/2026 [CARS CAD-263600352]",
-      "published": "Sat, 26 Dec 2026 23:31:58 -0500",
+      "title": "I-495 eastbound : Crash",
+      "description": "NYSDOT - Region 10: Crash on I-495 eastbound at Exit 35 - Shelter Rock Road; East Bound (North Hempstead) 1 Right lane of 4 lanes closed",
+      "published": "Sun, 27 Dec 2026 06:33:36 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.738879,
-      "longitude": -73.908721
+      "latitude": 40.7743279722153,
+      "longitude": -73.6707388581528
     },
     {
       "type": "incident",
-      "title": "I-278 westbound : Crash",
-      "description": "NYSDOT - Region 11: Crash on I-278 westbound 26th Street (New York) 2 Left lanes of 3 lanes blocked",
-      "published": "Sat, 26 Dec 2026 23:24:32 -0500",
+      "title": "Garden State Parkway northbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway northbound exiting at Exit 50 - US 9 (Bass River Twp)",
+      "published": "Sun, 27 Dec 2026 06:33:57 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.661199976751,
-      "longitude": -74.0006489331854
+      "latitude": 39.5800167909,
+      "longitude": -74.4573132173
     },
     {
       "type": "incident",
-      "title": "Pulaski Skyway northbound : Crash investigation",
-      "description": "NJ DOT - STMC: Crash on Pulaski Skyway Northbound At US 1&9 Truck Route/Raymond Blvd (Newark), All lanes closed",
-      "published": "Sat, 26 Dec 2026 21:33:53 -0500",
+      "title": "I-91 northbound : Crash",
+      "description": "ConnDOT: I-91 Northbound CLOSED between Exits 45 and 46 because of Crash (2 Vehicle). Reported Sunday, December 27 at 5:45 am.",
+      "published": "Sun, 27 Dec 2026 05:52:07 -0500",
       "link": "https://511nj.org/",
-      "latitude": 40.7350082397461,
-      "longitude": -74.120361328125
+      "latitude": 41.938823,
+      "longitude": -72.606967
+    },
+    {
+      "type": "incident",
+      "title": "NY 17 [Delaware] westbound : Crash",
+      "description": "NYSDOT - Region 9: Crash on NY 17 [Delaware] westbound just past Exit 90 - CR 17; NY 30 (Hancock) Broome 911 reported a crash on NY 17Wb by exit 90. DOT responsing",
+      "published": "Sun, 27 Dec 2026 05:27:01 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.9929008483887,
+      "longitude": -75.1376037597656
+    },
+    {
+      "type": "incident",
+      "title": "OTHER : Crash",
+      "description": "ConnDOT: Beach Pond Rd (CT-165, Both Directions) CLOSED at Pachaug Trail because of Crash (1 Vehicle). Reported Sunday, December 27 at 5:08 am.",
+      "published": "Sun, 27 Dec 2026 05:49:23 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.572978,
+      "longitude": -71.796474
+    },
+    {
+      "type": "incident",
+      "title": "CR-105 eastbound : Crash with Property Damage",
+      "description": "NYSDOT - Region 4: Crash with Property Damage on CR-105 eastbound between HOGAN POINT RD (Greece) and northbound CR-144 at ANGLERS CV (Greece) All lanes blocked",
+      "published": "Sun, 27 Dec 2026 03:05:16 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.2966217830332,
+      "longitude": -77.7315338783901
+    },
+    {
+      "type": "incident",
+      "title": "NJ 17 southbound : Downed pole",
+      "description": "NJ DOT - STMC: Downed Pole on NJ 17 Southbound South of Highland Cross (Rutherford), 2 right lanes of 3 lanes, right shoulder closed",
+      "published": "Sun, 27 Dec 2026 05:46:22 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.8177528381348,
+      "longitude": -74.1022491455078
     },
     {
       "type": "incident",
@@ -813,8 +849,8 @@
     {
       "type": "incident",
       "title": "NJ 35 northbound : Watermain break",
-      "description": "NJ DOT - STMC: Water Main Break on NJ 35 Northbound South of NJ 138 (Wall Twp), 1 right lane of 2 lanes, right shoulder closed",
-      "published": "Sat, 26 Dec 2026 21:21:27 -0500",
+      "description": "NJ DOT - STMC: Water Main Break on NJ 35 Northbound South of NJ 138 (Wall Twp), 1 left lane of 2 lanes closed",
+      "published": "Sun, 27 Dec 2026 02:12:28 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.1716384887695,
       "longitude": -74.0448608398438
@@ -848,12 +884,12 @@
     },
     {
       "type": "construction",
-      "title": "NY 7 westbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , utility work on NY 7 westbound Burdett Avenue (Troy) 1 Right lane of 2 lanes closed until 6:00 AM",
-      "published": "Sat, 26 Dec 2026 19:00:08 -0500",
+      "title": "TOWN LINE RD both directions : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , construction on TOWN LINE RD both directions between BROOKSIDE DR (Southington) and RED STONE HL at CHIMNEY CREST LN (Bristol) All lanes of 1 lane open until 9:00 PM There may be lane and shoulder closures on Town Line Road and Red Stone Hill Road",
+      "published": "Sun, 27 Dec 2026 06:00:07 -0500",
       "link": "https://511nj.org/",
-      "latitude": 42.7382795564126,
-      "longitude": -73.670116572279
+      "latitude": 41.6497127490642,
+      "longitude": -72.8818944527624
     },
     {
       "type": "construction",
@@ -1579,7 +1615,7 @@
   "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 12 records",
+    "incidents": "available: 16 records",
     "construction": "available: 81 records",
     "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
