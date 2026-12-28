@@ -2,24 +2,66 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 57,
-    "briefsSent": 55,
+    "dayNumber": 58,
+    "briefsSent": 56,
     "writtenByAI": 0,
     "daysWith": {
-      "crash or closure": 28,
-      "weather alert": 16,
-      "flooding": 13,
-      "rain": 12,
+      "crash or closure": 29,
+      "weather alert": 17,
+      "flooding": 14,
+      "rain": 13,
       "cold or frost": 20,
-      "construction": 53,
+      "construction": 54,
       "quiet day": 0
     },
-    "screenshots": 55,
+    "screenshots": 56,
     "townRequests": 0,
     "areasCovered": 68,
     "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-28",
+      "sentAt": "2026-12-28T21:32:22.032689+00:00",
+      "message": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a crash or incident at NJ 91 both directions : Jack-knifed tractor trailer (21.8 mi away). It's 47°F, Light Rain, up to 47°. Rain is likely around 4 PM, so bring an umbrella.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "weather alert",
+        "flooding",
+        "crash or closure",
+        "construction",
+        "rain"
+      ],
+      "nearbyIncidents": 1,
+      "nearbyConstruction": 3,
+      "weatherAlerts": [
+        "Flood Warning",
+        "Coastal Flood Warning",
+        "Coastal Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Watch",
+        "Flood Warning",
+        "Flood Warning",
+        "Wind Advisory",
+        "High Wind Warning",
+        "Flood Warning",
+        "Wind Advisory",
+        "Wind Advisory",
+        "High Wind Warning",
+        "Flood Watch"
+      ],
+      "weather": {
+        "now": "47°F, Light Rain",
+        "low": 40,
+        "high": 47,
+        "maxRainChance": 89,
+        "wettestHour": "4 PM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-28.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-27",
       "sentAt": "2026-12-27T17:24:19.689778+00:00",
