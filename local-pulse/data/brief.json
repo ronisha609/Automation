@@ -1,151 +1,86 @@
 {
-  "generatedAt": "2026-12-28T21:32:22.032689+00:00",
+  "generatedAt": "2026-12-29T18:53:56.855858+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a crash or incident at NJ 91 both directions : Jack-knifed tractor trailer (21.8 mi away). It's 47°F, Light Rain, up to 47°. Rain is likely around 4 PM, so bring an umbrella.",
+  "text": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a closure at US 202 southbound : Downed pole (21.5 mi away). It's 47°F, Mostly Cloudy, up to 48°.",
   "source": "rules",
-  "fingerprint": "bc5fac79b18214a7",
+  "fingerprint": "e5fc416bc38cf14e",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Monday, December 28",
+    "date": "Tuesday, December 29",
     "special": "",
     "weather": {
-      "now": "47°F, Light Rain",
-      "low": 40,
-      "high": 47,
-      "maxRainChance": 89,
-      "wettestHour": "4 PM",
+      "now": "47°F, Mostly Cloudy",
+      "low": 37,
+      "high": 48,
+      "maxRainChance": 47,
+      "wettestHour": "12 AM",
       "hoursCovered": 12
     },
     "weatherAlerts": [
       {
         "event": "Flood Warning",
-        "headline": "Flood Warning issued December 28 at 4:18PM EST until December 28 at 11:00PM EST by NWS Mount Holly NJ",
+        "headline": "Flood Warning issued December 29 at 11:33AM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information i"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 29 at 11:06AM EST until December 30 at 11:00PM EST by NWS Mount Holly NJ",
+        "severity": "Severe",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information i"
+      },
+      {
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued December 29 at 10:29AM EST until December 29 at 5:00PM EST by NWS Mount Holly NJ",
         "severity": "Severe",
         "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads."
-      },
-      {
-        "event": "Coastal Flood Warning",
-        "headline": "Coastal Flood Warning issued December 28 at 3:52PM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood wate"
-      },
-      {
-        "event": "Coastal Flood Warning",
-        "headline": "Coastal Flood Warning issued December 28 at 3:52PM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "A Coastal Flood Warning means that moderate or major tidal flooding is occurring or imminent. Be prepared for rising water levels and take appropriate action to protect life and property. Follow the recommendations of local emergency management officials. Do not drive your vehicle through flood wate"
-      },
-      {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued December 28 at 3:38PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information i"
-      },
-      {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued December 28 at 2:40PM EST until December 28 at 7:15PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads."
-      },
-      {
-        "event": "Flood Watch",
-        "headline": "Flood Watch issued December 28 at 2:40PM EST until December 29 at 7:00AM EST by NWS Upton NY",
-        "severity": "Severe",
-        "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action and move to higher ground should flooding develop."
-      },
-      {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued December 28 at 2:34PM EST until December 29 at 11:12PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information i"
-      },
-      {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued December 28 at 2:33PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information i"
-      },
-      {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 28 at 2:28PM EST until December 28 at 7:00PM EST by NWS Upton NY",
-        "severity": "Moderate",
-        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution when driving."
-      },
-      {
-        "event": "High Wind Warning",
-        "headline": "High Wind Warning issued December 28 at 2:28PM EST until December 28 at 7:00PM EST by NWS Upton NY",
-        "severity": "Severe",
-        "instruction": "People are urged to secure loose objects that could be blown around or damaged by the wind. Winds this strong can also make driving difficult, especially for high profile vehicles."
-      },
-      {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued December 28 at 2:02PM EST until December 28 at 6:00PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads."
-      },
-      {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 28 at 1:35PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
-        "severity": "Moderate",
-        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution."
-      },
-      {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 28 at 1:35PM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
-        "severity": "Moderate",
-        "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution."
-      },
-      {
-        "event": "High Wind Warning",
-        "headline": "High Wind Warning issued December 28 at 1:35PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "People are urged to secure loose objects that could be blown around or damaged by the wind."
-      },
-      {
-        "event": "Flood Watch",
-        "headline": "Flood Watch issued December 28 at 1:29PM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
       }
     ],
     "roads": [
       {
-        "what": "crash or incident",
-        "where": "NJ 91 both directions : Jack-knifed tractor trailer",
-        "detail": "NJ DOT - STMC: Crash on NJ 91 Both Directions South of Airport Rd (North Brunswick Twp), All lanes closed northbound; All lanes closed southbound",
-        "milesAway": 21.8
+        "what": "closure",
+        "where": "US 202 southbound : Downed pole",
+        "detail": "NJ DOT - STMC: Downed Pole/Wires on US 202 Southbound South of CR 613/River Av/Main St (Readington Twp), 1 right lane of 2 lanes, right shoulder closed",
+        "milesAway": 21.5
       },
       {
         "what": "construction",
-        "where": "New Jersey Turnpike southbound : Emergency maintenance",
-        "detail": "NJ Turnpike Auth.: Emergency maintenance on New Jersey Turnpike outer roadway southbound North of Interchange 8A - NJ 32 (South Brunswick Twp) left shoulder closed for repairs until further notice",
-        "milesAway": 18.0
+        "where": "I-295 northbound",
+        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound between Exit 43 - CR 838/Creek Rd (Mount Laurel Twp) and South of Exit 52 - Columbus Rd (Mansfield Twp), Tuesday December 29, 2026 07:00 AM thru 03:00 P",
+        "milesAway": 17.1
       },
       {
         "what": "construction",
-        "where": "New Jersey Turnpike southbound : Emergency maintenance",
-        "detail": "NJ Turnpike Auth.: Emergency maintenance on New Jersey Turnpike inner roadway southbound North of Interchange 8A - NJ 32 (South Brunswick Twp) right shoulder closed for repairs",
-        "milesAway": 18.0
+        "where": "NJ 33 eastbound",
+        "detail": "NJDOT - TOC South: Roadwork on NJ 33 Eastbound near West of Dugan's Grove Rd (Millstone Twp), Tuesday December 29, 2026 07:00 AM thru 03:00 PM, right shoulder",
+        "milesAway": 17.8
       },
       {
         "what": "construction",
-        "where": "NJ 73 both directions : Emergency maintenance",
-        "detail": "NJ DOT - TOC South: Emergency Maintenance on NJ 73 Both Directions At Remington Av (Pennsauken Twp), All lanes open southbound; 1 left lane of 3 lanes closed northbound",
-        "milesAway": 21.6
+        "where": "US 206 northbound",
+        "detail": "NJDOT - STMC: Roadwork on US 206 between North of CR 514/Amwell Rd (Hillsborough Twp) and South of Brooks Blvd (Hillsborough Twp), Tuesday December 29, 2026 07:00 AM thru 04:00 PM, right shoulder",
+        "milesAway": 21.3
+      },
+      {
+        "what": "construction",
+        "where": "US 206 northbound",
+        "detail": "NJDOT - STMC: Roadwork on US 206 between South of Brooks Blvd (Hillsborough Twp) and North of CR 514/Amwell Rd (Hillsborough Twp), Tuesday December 29, 2026 07:00 AM thru 04:00 PM, right shoulder",
+        "milesAway": 22.8
+      },
+      {
+        "what": "construction",
+        "where": "NJ 18 northbound",
+        "detail": "NJDOT - STMC: Roadwork on NJ 18 Northbound near South of CR 606/Milltown Rd (East Brunswick Twp), Tuesday December 29, 2026 07:00 AM thru 03:00 PM, right shoulder",
+        "milesAway": 24.0
       }
     ],
     "roadCounts": {
       "incidents": 1,
-      "construction": 3
+      "construction": 5
     },
-    "headlines": [
-      "Longtime 6abc reporter Nora Muchanic has died :  She was a poet  ",
-      "  Avengers : Doomsday  fights off newcomers  Jumanji  and  Werwulf  at the box office - Las Vegas Sun News",
-      "More than half a million people lose power as powerful storms slam East Coast",
-      "Powerful US storms bring heavy rain and snow to the East and West coasts"
-    ]
+    "headlines": []
   },
   "ntfyTopic": "local-pulse-nj"
 }
