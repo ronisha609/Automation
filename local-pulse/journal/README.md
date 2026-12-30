@@ -1,13 +1,14 @@
 # Local Pulse: 90-Day Log
 
-Started 2026-11-01. Day 59 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
+Started 2026-11-01. Day 60 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 57 | 30 | 18 | 13 | 20 | 0 |
+| 58 | 30 | 19 | 13 | 21 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2026-12-30 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 8 construction zones could slow you down. It's 42°F, Mostly Sunny, up to 43°. Watch for frost or slick spots early. | weather alert, flooding, construction, cold or frost | [view](screens/2026-12-30.jpg) |
 | 2026-12-29 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a closure at US 202 southbound : Downed pole (21.5 mi away). It's 47°F, Mostly Cloudy, up to 48°. | weather alert, flooding, crash or closure, construction | [view](screens/2026-12-29.jpg) |
 | 2026-12-28 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a crash or incident at NJ 91 both directions : Jack-knifed tractor trailer (21.8 mi away). It's 47°F, Light Rain, up to 47°. Rain is likely around 4 PM, so bring an umbrella. | weather alert, flooding, crash or closure, construction, rain | [view](screens/2026-12-28.jpg) |
 | 2026-12-27 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a crash or incident at US 1 southbound : Disabled vehicle (20.7 mi away). It's 47°F, Cloudy, up to 49°. | weather alert, flooding, crash or closure, construction | [view](screens/2026-12-27.jpg) |

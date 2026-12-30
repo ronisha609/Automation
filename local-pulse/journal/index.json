@@ -2,24 +2,52 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 59,
-    "briefsSent": 57,
+    "dayNumber": 60,
+    "briefsSent": 58,
     "writtenByAI": 0,
     "daysWith": {
       "crash or closure": 30,
-      "weather alert": 18,
-      "flooding": 15,
+      "weather alert": 19,
+      "flooding": 16,
       "rain": 13,
-      "cold or frost": 20,
-      "construction": 55,
+      "cold or frost": 21,
+      "construction": 56,
       "quiet day": 0
     },
-    "screenshots": 57,
+    "screenshots": 58,
     "townRequests": 0,
     "areasCovered": 68,
     "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-30",
+      "sentAt": "2026-12-30T18:29:52.824881+00:00",
+      "message": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 8 construction zones could slow you down. It's 42°F, Mostly Sunny, up to 43°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "weather alert",
+        "flooding",
+        "construction",
+        "cold or frost"
+      ],
+      "nearbyIncidents": 0,
+      "nearbyConstruction": 8,
+      "weatherAlerts": [
+        "Flood Warning",
+        "Flood Warning"
+      ],
+      "weather": {
+        "now": "42°F, Mostly Sunny",
+        "low": 28,
+        "high": 43,
+        "maxRainChance": 0,
+        "wettestHour": "1 PM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-30.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-29",
       "sentAt": "2026-12-29T18:53:56.855858+00:00",
