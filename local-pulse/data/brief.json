@@ -1,78 +1,35 @@
 {
-  "generatedAt": "2026-12-30T18:29:52.824881+00:00",
+  "generatedAt": "2026-12-31T18:50:35.571012+00:00",
   "area": "Central New Jersey",
-  "text": "Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 8 construction zones could slow you down. It's 42°F, Mostly Sunny, up to 43°. Watch for frost or slick spots early.",
+  "text": "Good morning, Central New Jersey. Watch for a crash or incident at I-195 eastbound (10.7 mi away). It's 44°F, Sunny, up to 45°. Watch for frost or slick spots early.",
   "source": "rules",
-  "fingerprint": "8bc9c8831e7408f1",
+  "fingerprint": "5029ab1d92f30eb5",
   "channelUrl": "",
   "facts": {
     "area": "Central New Jersey",
     "trafficAvailable": true,
-    "date": "Wednesday, December 30",
+    "date": "Thursday, December 31",
     "special": "",
     "weather": {
-      "now": "42°F, Mostly Sunny",
-      "low": 28,
-      "high": 43,
+      "now": "44°F, Sunny",
+      "low": 29,
+      "high": 45,
       "maxRainChance": 0,
       "wettestHour": "1 PM",
       "hoursCovered": 12
     },
-    "weatherAlerts": [
-      {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued December 30 at 10:54AM EST until December 30 at 11:00PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be especially cautious at night when it is harder to recognize the dangers of flooding. Be aware of your surroundings and do not drive on flooded roads."
-      },
-      {
-        "event": "Flood Warning",
-        "headline": "Flood Warning issued December 30 at 9:43AM EST until December 30 at 7:00PM EST by NWS Mount Holly NJ",
-        "severity": "Severe",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information i"
-      }
-    ],
+    "weatherAlerts": [],
     "roads": [
       {
-        "what": "construction",
-        "where": "I-295 southbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Southbound between North of Exit 57 - US 130 (Bordentown Twp) and South of Exit 40 - NJ 38 (Mount Laurel Twp), Wednesday December 30, 2026 09:00 AM thru 03:00 PM, ",
-        "milesAway": 5.5
-      },
-      {
-        "what": "construction",
-        "where": "I-295 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound between Exit 43 - CR 838/Creek Rd (Mount Laurel Twp) and South of Exit 52 - Columbus Rd (Mansfield Twp), Wednesday December 30, 2026 07:00 AM thru 03:00",
-        "milesAway": 17.1
-      },
-      {
-        "what": "construction",
-        "where": "US 1 southbound",
-        "detail": "NJDOT - STMC: Roadwork on US 1 Southbound between North of Finnegan Ln (North Brunswick Twp) and South of Deans Ln (South Brunswick Twp), Wednesday December 30, 2026 10:00 AM thru 02:59 PM, right shou",
-        "milesAway": 19.3
-      },
-      {
-        "what": "construction",
-        "where": "I-295 northbound",
-        "detail": "NJDOT - TOC South: Roadwork on I-295 Northbound between South of Exit 40 - NJ 38 (Mount Laurel Twp) and North of Exit 57 - US 130 (Bordentown Twp), Wednesday December 30, 2026 09:00 AM thru 03:00 PM, ",
-        "milesAway": 19.9
-      },
-      {
-        "what": "construction",
-        "where": "US 206 northbound",
-        "detail": "NJDOT - STMC: Roadwork on US 206 between North of CR 514/Amwell Rd (Hillsborough Twp) and South of Brooks Blvd (Hillsborough Twp), Wednesday December 30, 2026 07:00 AM thru 04:00 PM, right shoulder",
-        "milesAway": 21.3
-      },
-      {
-        "what": "construction",
-        "where": "NJ 73 southbound : Emergency maintenance",
-        "detail": "NJ DOT - TOC South: Emergency Maintenance on NJ 73 Southbound North of Remington Av (Pennsauken Twp), 1 left lane of 2 lanes closed",
-        "milesAway": 21.6
+        "what": "crash or incident",
+        "where": "I-195 eastbound",
+        "detail": "NJ DOT - TOC South: Crash on I-195 Eastbound West of Exit 11 - CR 524 (Upper Freehold Twp), right shoulder closed",
+        "milesAway": 10.7
       }
     ],
     "roadCounts": {
-      "incidents": 0,
-      "construction": 8
+      "incidents": 1,
+      "construction": 0
     },
     "headlines": []
   },

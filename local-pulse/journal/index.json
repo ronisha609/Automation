@@ -2,24 +2,47 @@
   "summary": {
     "start": "2026-11-01",
     "plannedDays": 90,
-    "dayNumber": 60,
-    "briefsSent": 58,
+    "dayNumber": 61,
+    "briefsSent": 59,
     "writtenByAI": 0,
     "daysWith": {
-      "crash or closure": 30,
+      "crash or closure": 31,
       "weather alert": 19,
       "flooding": 16,
       "rain": 13,
-      "cold or frost": 21,
+      "cold or frost": 22,
       "construction": 56,
       "quiet day": 0
     },
-    "screenshots": 58,
+    "screenshots": 59,
     "townRequests": 0,
     "areasCovered": 68,
     "areaMessagesLastRun": 68
   },
   "entries": [
+    {
+      "date": "2026-12-31",
+      "sentAt": "2026-12-31T18:50:35.571012+00:00",
+      "message": "Good morning, Central New Jersey. Watch for a crash or incident at I-195 eastbound (10.7 mi away). It's 44°F, Sunny, up to 45°. Watch for frost or slick spots early.",
+      "writtenBy": "built-in rules",
+      "flags": [
+        "crash or closure",
+        "cold or frost"
+      ],
+      "nearbyIncidents": 1,
+      "nearbyConstruction": 0,
+      "weatherAlerts": [],
+      "weather": {
+        "now": "44°F, Sunny",
+        "low": 29,
+        "high": 45,
+        "maxRainChance": 0,
+        "wettestHour": "1 PM",
+        "hoursCovered": 12
+      },
+      "screenshot": "screens/2026-12-31.jpg",
+      "hasScreenshot": true
+    },
     {
       "date": "2026-12-30",
       "sentAt": "2026-12-30T18:29:52.824881+00:00",
