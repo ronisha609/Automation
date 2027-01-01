@@ -1,13 +1,14 @@
 # Local Pulse: 90-Day Log
 
-Started 2026-11-01. Day 61 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
+Started 2026-11-01. Day 62 of 90. Covering 68 areas, with 0 town requests so far. Each morning GitHub Actions collects public data, writes one plain-language message, posts it, takes a screenshot and saves the entry here.
 
 | Briefs sent | Days with a crash or closure nearby | Weather alerts | Rain | Cold or frost | Quiet days |
 | --- | --- | --- | --- | --- | --- |
-| 59 | 31 | 19 | 13 | 22 | 0 |
+| 60 | 31 | 19 | 13 | 23 | 0 |
 
 | Date | Message | Flagged | Screenshot |
 | --- | --- | --- | --- |
+| 2027-01-01 | Good morning, Central New Jersey. Roads nearby look clear right now. It's 45°F, Sunny, up to 45°. Watch for frost or slick spots early. | cold or frost | [view](screens/2027-01-01.jpg) |
 | 2026-12-31 | Good morning, Central New Jersey. Watch for a crash or incident at I-195 eastbound (10.7 mi away). It's 44°F, Sunny, up to 45°. Watch for frost or slick spots early. | crash or closure, cold or frost | [view](screens/2026-12-31.jpg) |
 | 2026-12-30 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. No crashes nearby right now, but 8 construction zones could slow you down. It's 42°F, Mostly Sunny, up to 43°. Watch for frost or slick spots early. | weather alert, flooding, construction, cold or frost | [view](screens/2026-12-30.jpg) |
 | 2026-12-29 | Good morning, Central New Jersey. The weather service has a Flood Warning for parts of the area, so check it before you head out. Watch for a closure at US 202 southbound : Downed pole (21.5 mi away). It's 47°F, Mostly Cloudy, up to 48°. | weather alert, flooding, crash or closure, construction | [view](screens/2026-12-29.jpg) |
