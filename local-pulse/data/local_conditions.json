@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:57:53.647402+00:00",
+  "generatedAt": "2027-01-02T14:23:08.493760+00:00",
   "defaultLocation": {
     "label": "Central New Jersey",
     "latitude": 40.2171,
@@ -9,177 +9,138 @@
     "location": "Trenton, NJ",
     "periods": [
       {
-        "startTime": "2027-01-02T01:00:00-05:00",
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Cloudy",
-        "probabilityOfPrecipitation": 12,
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
-      {
-        "startTime": "2027-01-02T02:00:00-05:00",
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Slight Chance Light Snow",
-        "probabilityOfPrecipitation": 20,
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
-      {
-        "startTime": "2027-01-02T03:00:00-05:00",
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Chance Light Snow",
-        "probabilityOfPrecipitation": 29,
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
-      {
-        "startTime": "2027-01-02T04:00:00-05:00",
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "N",
-        "shortForecast": "Chance Light Snow",
-        "probabilityOfPrecipitation": 40,
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
-      {
-        "startTime": "2027-01-02T05:00:00-05:00",
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "NE",
-        "shortForecast": "Light Snow Likely",
-        "probabilityOfPrecipitation": 55,
-        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
-      },
-      {
-        "startTime": "2027-01-02T06:00:00-05:00",
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow Likely",
-        "probabilityOfPrecipitation": 57,
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
-      {
-        "startTime": "2027-01-02T07:00:00-05:00",
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "NE",
-        "shortForecast": "Light Snow Likely",
-        "probabilityOfPrecipitation": 61,
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
-      {
-        "startTime": "2027-01-02T08:00:00-05:00",
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "NE",
-        "shortForecast": "Light Snow Likely",
-        "probabilityOfPrecipitation": 66,
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
-      },
-      {
         "startTime": "2027-01-02T09:00:00-05:00",
-        "temperature": 34,
+        "temperature": 37,
         "temperatureUnit": "F",
         "windSpeed": "5 mph",
         "windDirection": "N",
-        "shortForecast": "Light Snow Likely",
-        "probabilityOfPrecipitation": 71,
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+        "shortForecast": "Light Snow",
+        "probabilityOfPrecipitation": 80,
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       },
       {
         "startTime": "2027-01-02T10:00:00-05:00",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow Likely",
-        "probabilityOfPrecipitation": 55,
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
-      {
-        "startTime": "2027-01-02T11:00:00-05:00",
         "temperature": 38,
         "temperatureUnit": "F",
         "windSpeed": "10 mph",
         "windDirection": "N",
-        "shortForecast": "Light Snow Likely",
-        "probabilityOfPrecipitation": 55,
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+        "shortForecast": "Light Snow",
+        "probabilityOfPrecipitation": 80,
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "startTime": "2027-01-02T11:00:00-05:00",
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Light Rain Likely",
+        "probabilityOfPrecipitation": 70,
+        "icon": "https://api.weather.gov/icons/land/day/rain,70?size=small"
       },
       {
         "startTime": "2027-01-02T12:00:00-05:00",
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 10,
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2027-01-02T13:00:00-05:00",
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "startTime": "2027-01-02T14:00:00-05:00",
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "startTime": "2027-01-02T15:00:00-05:00",
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "startTime": "2027-01-02T16:00:00-05:00",
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "startTime": "2027-01-02T17:00:00-05:00",
         "temperature": 40,
         "temperatureUnit": "F",
         "windSpeed": "10 mph",
         "windDirection": "N",
-        "shortForecast": "Chance Rain And Snow",
-        "probabilityOfPrecipitation": 40,
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+        "shortForecast": "Mostly Sunny",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "startTime": "2027-01-02T18:00:00-05:00",
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "probabilityOfPrecipitation": 0,
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "startTime": "2027-01-02T19:00:00-05:00",
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Clear",
+        "probabilityOfPrecipitation": 1,
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "startTime": "2027-01-02T20:00:00-05:00",
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "windSpeed": "10 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Clear",
+        "probabilityOfPrecipitation": 1,
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ]
   },
   "alerts": [
     {
-      "title": "Flood Warning issued January 1 at 9:04PM EST until January 2 at 7:00AM EST by NWS Mount Holly NJ",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "area": "Essex, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Pine Brook affecting Essex, Morris and Passaic Counties. Passaic River Above Singac affecting Essex, Morris and Passaic Counties. .After 4 to 6 inches of rain between December 24 and December 28, minor river flooding is occurring across the Passaic River. The river has crested and will slowly recede as the weekend goes on. For the Passaic River...including Little Falls, Pine Brook, Singac... Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Passaic River at Little Falls. * WHEN...Until Saturday morning. * IMPACTS...At 7.0 feet, Minor flooding begins in Lincoln Park, Wayne and Little Falls. * ADDITIONAL DETAILS... - At 8:30 PM EST Friday the stage was 7.1 feet and falling. - Recent Activity...The maximum river stage in the 24 hours ending at 8:30 PM EST Friday was 7.9 feet. - Forecast...The river is expected to fall below flood stage just after midnight tonight and continue falling to 5.1 feet Monday evening. - Flood stage is 7.0 feet. - Flood History...This crest compares to a previous crest of 7.1 feet on 10/10/2005. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Saturday morning by 700 AM EST.",
-      "sent": "2027-01-01T21:04:00-05:00",
-      "expires": "2027-01-02T07:00:00-05:00",
-      "url": "http://www.weather.gov",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -74.14,
-              40.89
-            ],
-            [
-              -74.25,
-              40.86
-            ],
-            [
-              -74.23,
-              40.92
-            ],
-            [
-              -74.14,
-              40.95
-            ],
-            [
-              -74.14,
-              40.89
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "title": "Flood Warning issued January 1 at 9:04PM EST until January 2 at 1:00PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued January 2 at 9:01AM EST until January 2 at 2:45PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Pine Brook affecting Essex, Morris and Passaic Counties. Passaic River Above Singac affecting Essex, Morris and Passaic Counties. .After 4 to 6 inches of rain between December 24 and December 28, minor river flooding is occurring across the Passaic River. The river has crested and will slowly recede as the weekend goes on. For the Passaic River...including Little Falls, Pine Brook, Singac... Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Passaic River above Singac. * WHEN...Until Saturday afternoon. * IMPACTS...At 9.0 feet, Two Bridges Road in Fairfield is subject to closures. * ADDITIONAL DETAILS... - At 8:45 PM EST Friday the stage was 8.9 feet and falling. - Recent Activity...The maximum river stage in the 24 hours ending at 8:45 PM EST Friday was 9.8 feet. - Forecast...The river is expected to fall below flood stage late tomorrow morning and continue falling to 6.5 feet Monday evening. - Flood stage is 8.5 feet.s approaches the flood of record. - Flood History...This crest compares to a previous crest of 8.9 feet on 08/24/2021. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Saturday morning by 700 AM EST.",
-      "sent": "2027-01-01T21:04:00-05:00",
-      "expires": "2027-01-02T09:15:00-05:00",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. For the Passaic River...including Pine Brook, Singac...Minor flooding is forecast. * WHAT...Minor flooding is occurring. This approaches the flood of record. * WHERE...Passaic River above Singac. * WHEN...Until this afternoon. * IMPACTS...At 8.5 feet, Portions of the Wayne Town Center parking lot begin to flood. Hobson Avenue and Riverlawn Drive in Wayne begin to flood. Fairfield Road, Fayette Avenue, and Riversedge Road in Wayne can flood as water backs up the Pompton River. Lincoln Boulevard in Lincoln Park can also flood due to backwater up the Pompton river. The Pequannock River Park also floods. * ADDITIONAL DETAILS... - At 8:45 AM EST Saturday the stage was 8.5 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 8:45 AM EST Saturday was 9.4 feet. - Forecast...The river is expected to fall to 6.5 feet Tuesday morning. - Flood stage is 8.5 feet. - Flood History...This crest compares to a previous crest of 8.3 feet on 01/26/2019. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 245 PM EST.",
+      "sent": "2027-01-02T09:01:00-05:00",
+      "expires": "2027-01-02T14:45:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -218,15 +179,15 @@
       }
     },
     {
-      "title": "Flood Warning issued January 1 at 9:04PM EST until January 3 at 1:00PM EST by NWS Mount Holly NJ",
+      "title": "Flood Warning issued January 2 at 9:01AM EST until January 3 at 1:00PM EST by NWS Mount Holly NJ",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
-      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River At Little Falls affecting Essex and Passaic Counties. Passaic River At Pine Brook affecting Essex, Morris and Passaic Counties. Passaic River Above Singac affecting Essex, Morris and Passaic Counties. .After 4 to 6 inches of rain between December 24 and December 28, minor river flooding is occurring across the Passaic River. The river has crested and will slowly recede as the weekend goes on. For the Passaic River...including Little Falls, Pine Brook, Singac... Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Passaic River at Pine Brook. * WHEN...Until Sunday afternoon. * IMPACTS...At 19.5 feet, Horseneck Road in Fairfield is subject to flooding and closures. * ADDITIONAL DETAILS... - At 8:15 PM EST Friday the stage was 19.7 feet and falling. - Recent Activity...The maximum river stage in the 24 hours ending at 8:15 PM EST Friday was 20.1 feet. - Forecast...The river is expected to fall below flood stage Sunday morning and continue falling to 18.2 feet Monday evening. - Flood stage is 19.0 feet. - Flood History...This crest compares to a previous crest of 19.6 feet on 12/08/1996. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Be especially cautious at night when it is harder to recognize the dangers of flooding. Additional information is available at www.weather.gov/phi. The next statement will be issued Saturday morning by 700 AM EST.",
-      "sent": "2027-01-01T21:04:00-05:00",
-      "expires": "2027-01-02T09:15:00-05:00",
+      "description": "...The Flood Warning continues for the following rivers in New Jersey... Passaic River Above Singac affecting Essex, Passaic and Morris Counties. Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties. For the Passaic River...including Pine Brook, Singac...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Passaic River at Pine Brook. * WHEN...Until Sunday afternoon. * IMPACTS...At 19.0 feet, Street flooding begins in Fairfield including Camp Lane Road. Two Bridges Road is closed going into Lincoln Park and Wayne. * ADDITIONAL DETAILS... - At 8:15 AM EST Saturday the stage was 19.5 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 8:15 AM EST Saturday was 19.9 feet. - Forecast...The river is expected to fall below flood stage tomorrow morning and continue falling to 18.0 feet Tuesday morning. - Flood stage is 19.0 feet. - Flood History...This crest compares to a previous crest of 19.4 feet on 06/06/2003. - http://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Motorists should not attempt to drive around barricades or drive cars through flooded areas. Additional information is available at www.weather.gov/phi. The next statement will be issued this afternoon by 245 PM EST.",
+      "sent": "2027-01-02T09:01:00-05:00",
+      "expires": "2027-01-02T18:00:00-05:00",
       "url": "http://www.weather.gov",
       "geometry": {
         "type": "Polygon",
@@ -260,48 +221,102 @@
   "traffic": [
     {
       "type": "incident",
-      "title": "I-90 - NYS Thruway eastbound : Crash",
-      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 34A (I-90) - East Syracuse (I-481) starting 1:50 AM, 01/02/2027 [CARS CAD-270020016]",
-      "published": "Sat, 02 Jan 2027 01:50:31 -0500",
+      "title": "I-95 northbound : Crash",
+      "description": "ConnDOT: Crash (1 Vehicle) on I-95 Northbound between Exits 44 and 46. The left and center lanes are closed. Reported Saturday, January 2 at 9:14 am.",
+      "published": "Sat, 02 Jan 2027 09:14:38 -0500",
       "link": "https://511nj.org/",
-      "latitude": 43.093837,
-      "longitude": -75.980644
+      "latitude": 41.286467,
+      "longitude": -72.925485
     },
     {
       "type": "incident",
-      "title": "New Jersey Turnpike northbound : Crash",
-      "description": "NJ Turnpike Auth.: Crash and Overturned vehicle on New Jersey Turnpike Inner Roadway northbound North of Interchange 14 - I-78/US 1&9 (Newark) 1 Left lane and shoulder of 3 lanes blocked",
-      "published": "Sat, 02 Jan 2027 01:25:13 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 40.7073661325525,
-      "longitude": -74.151032730149
-    },
-    {
-      "type": "incident",
-      "title": "Sprain Brook State Pkwy northbound : Disabled vehicle",
-      "description": "NYSDOT - Region 8: Disabled Vehicle on Sprain Brook State Pkwy northbound at Exit - Jackson Avenue (Greenburgh) right shoulder of 3 lanes blocked mm 4.0 CAD #102363080",
-      "published": "Sat, 02 Jan 2027 00:24:47 -0500",
+      "title": "Sprain Brook State Pkwy northbound : Vehicle fire",
+      "description": "NYSDOT - Region 8: Vehicle Fire on Sprain Brook State Pkwy northbound at Exit - Jackson Avenue (Greenburgh) right shoulder of 3 lanes blocked mm 4.0 CAD#10238080",
+      "published": "Sat, 02 Jan 2027 09:06:48 -0500",
       "link": "https://511nj.org/",
       "latitude": 40.9883,
       "longitude": -73.8389
     },
     {
       "type": "incident",
-      "title": "US 30 both directions : Downed pole",
-      "description": "NJ DOT - TOC South: Downed Pole/Wires on US 30 Both Directions West of CR 646/Delilah Rd (Absecon City), All lanes closed eastbound; All lanes closed westbound",
-      "published": "Sat, 02 Jan 2027 01:15:01 -0500",
+      "title": "I-90 - NYS Thruway westbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway westbound at After Exit 51 (I-90)- Buffalo - Airport (Rte 33) starting 8:58 AM, 01/02/2027 [CARS CAD-270020075]",
+      "published": "Sat, 02 Jan 2027 08:58:32 -0500",
       "link": "https://511nj.org/",
-      "latitude": 39.4015197753906,
-      "longitude": -74.4922485351562
+      "latitude": 42.929262,
+      "longitude": -78.766439
     },
     {
       "type": "incident",
-      "title": "RTLND : Other",
-      "description": "ConnDOT: PRTLND CT-17A, B/D) CLSD FROM INDIAN HILL AVE TO RT 17 GLASTONBURY TPKE WATER OVER ROAD Reported Saturday, January 1 at 6:14 am.",
-      "published": "Fri, 01 Jan 2027 06:14:28 -0500",
+      "title": "Garden State Parkway northbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on Garden State Parkway inner roadway northbound Asbury Toll Plaza (Tinton Falls) right shoulder blocked",
+      "published": "Sat, 02 Jan 2027 09:01:46 -0500",
       "link": "https://511nj.org/",
-      "latitude": 41.601504,
-      "longitude": -72.616077
+      "latitude": 40.2514240145859,
+      "longitude": -74.0819058392472
+    },
+    {
+      "type": "incident",
+      "title": "New Jersey Turnpike : Crash",
+      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike entering at Interchange 13 - I-278/Goethals Bridge (Linden) -Right Shoulder Inside entry",
+      "published": "Sat, 02 Jan 2027 09:09:15 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.63876,
+      "longitude": -74.20853
+    },
+    {
+      "type": "incident",
+      "title": "New Jersey Turnpike southbound : Crash",
+      "description": "NJ Turnpike Auth.: Crash on New Jersey Turnpike southbound Entrance ramp From the Garden State Parkwy to Interchange 11 (Woodbridge Twp) All lanes open -Vehicle on left shoulder",
+      "published": "Sat, 02 Jan 2027 08:47:31 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.5387427546305,
+      "longitude": -74.3072280241415
+    },
+    {
+      "type": "incident",
+      "title": "NJ 33 Business eastbound : Fuel spill",
+      "description": "NJ DOT - TOC South: Debris on NJ 33 Business Eastbound At CR 55/Kozloski Rd/Halls Mill Rd (Freehold Twp), ramp lane closed",
+      "published": "Sat, 02 Jan 2027 08:35:27 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.2492065429688,
+      "longitude": -74.2472915649414
+    },
+    {
+      "type": "incident",
+      "title": "I-90 - NYS Thruway eastbound : Crash",
+      "description": "NYSTA - Statewide Ops.: crash on I-90 - NYS Thruway eastbound at Before Exit 58 (I-90) - Silver Creek (Rte 438) starting 8:06 AM, 01/02/2027 [CARS CAD-270020056]",
+      "published": "Sat, 02 Jan 2027 08:06:32 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.573708,
+      "longitude": -79.081556
+    },
+    {
+      "type": "incident",
+      "title": "Taconic State Parkway northbound : Disabled vehicle",
+      "description": "NYSDOT - Region 8: Disabled Vehicle on Taconic State Parkway northbound at Exit 23 - Bryant Pond Rd. - CR 30 (Putnam Valley) right shoulder of 2 lanes blocked MM 23.1 CAD # 102377080",
+      "published": "Sat, 02 Jan 2027 07:46:16 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.3742,
+      "longitude": -73.8003
+    },
+    {
+      "type": "incident",
+      "title": "I-91 northbound : Crash",
+      "description": "ConnDOT: I-91 Northbound CLOSED between Exits 2 and 3 because of Crash (3 Vehicle). Reported Saturday, January 2 at 2:51 am.",
+      "published": "Sat, 02 Jan 2027 02:53:05 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.305247,
+      "longitude": -72.914048
+    },
+    {
+      "type": "incident",
+      "title": "US 30 both directions : Traffic Signal Down",
+      "description": "NJ DOT - TOC South: Traffic Signal Down on US 30 Both Directions West of CR 646/Delilah Rd (Absecon City), 1 left lane of 2 lanes closed eastbound; 1 left lane of 2 lanes closed westbound",
+      "published": "Sat, 02 Jan 2027 06:38:46 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 39.4015197753906,
+      "longitude": -74.4922485351562
     },
     {
       "type": "incident",
@@ -323,48 +338,120 @@
     },
     {
       "type": "construction",
+      "title": "CR-210/Gillett Rd both directions : Construction",
+      "description": "NYSDOT - Region 4: Construction , bridge work on CR-210/Gillett Rd both directions from CR-11/Lyell Rd (Ogden) to BIG RIDGE RD (Ogden) All lanes closed until 3:00 PM detour in place",
+      "published": "Sat, 02 Jan 2027 09:00:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.1671890056194,
+      "longitude": -77.7742123167729
+    },
+    {
+      "type": "construction",
+      "title": "I-481 northbound : Construction",
+      "description": "NYSDOT - Region 3: Construction , bridge work on I-481 northbound between Exit 86A - NY 92; NY 5 (De Witt) and Exit 89B - Kirkville Road; CR 53 (De Witt) All lanes of 3 lanes open until 3:00 PM ; Alternating lane closures",
+      "published": "Sat, 02 Jan 2027 09:00:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.029501,
+      "longitude": -76.062008
+    },
+    {
+      "type": "construction",
+      "title": "I-481 southbound : Construction",
+      "description": "NYSDOT - Region 3: Construction , bridge work on I-481 southbound between Exit 89B - Kirkville Road; CR 53 (De Witt) and Exit 88 - I-690 (De Witt) All lanes of 2 lanes open until 7:00 PM ; Alternating lane closures",
+      "published": "Sat, 02 Jan 2027 09:00:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.083267,
+      "longitude": -76.053713
+    },
+    {
+      "type": "construction",
+      "title": "NY 19 southbound : Construction",
+      "description": "NYSDOT - Region 4: Construction , gas main repairs on NY 19 southbound from 1250 Fox Rd (Middlebury) to 1266 Fox Rd (Middlebury) right shoulder of 1 lane closed intermittently until 3:30 PM",
+      "published": "Sat, 02 Jan 2027 09:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.8206364559781,
+      "longitude": -78.0947233434996
+    },
+    {
+      "type": "construction",
+      "title": "NY 144 northbound : Construction",
+      "description": "NYSDOT TMC - Albany: Construction , roadwork on NY 144 northbound area of Glenmont Road (Bethlehem) All lanes of 1 lane open until 4:00 PM electric line construction, various closures",
+      "published": "Sat, 02 Jan 2027 07:30:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.6050355928927,
+      "longitude": -73.7698540678512
+    },
+    {
+      "type": "construction",
+      "title": "NJ 12 westbound : Construction",
+      "description": "NJ DOT - STMC: Roadwork on NJ 12 Westbound from In the vicinity of Horseshoe Bend Rd (Frenchtown) to CR 519 (Kingwood Twp) Saturday January 2, 2027 07:30 AM thru 03:00 PM, right shoulder closed",
+      "published": "Sat, 02 Jan 2027 07:30:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 40.522819519043,
+      "longitude": -75.0479583740234
+    },
+    {
+      "type": "construction",
+      "title": "NY 21 both directions : Construction",
+      "description": "NYSDOT - Region 6: Construction , roadwork on NY 21 both directions CR 66 (Hornellsville) to Town of Almond; Town of Hornellsville Line (Hornellsville) All lanes of 1 lane open until 3:30 PM Alternating shoulder closure",
+      "published": "Sat, 02 Jan 2027 07:00:09 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.3395902280769,
+      "longitude": -77.7195004402066
+    },
+    {
+      "type": "construction",
+      "title": "I-787 both directions : Construction",
+      "description": "NYSDOT TMC - Albany: Construction , bridge work on I-787 both directions Exit 7W; NY 378 westbound (Colonie) 1 Right lane and shoulder of 4 lanes closed northbound; All lanes of 4 lanes open southbound until 3:00 PM",
+      "published": "Sat, 02 Jan 2027 07:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.700107,
+      "longitude": -73.708032
+    },
+    {
+      "type": "construction",
+      "title": "NY 259 northbound : Construction",
+      "description": "NYSDOT - Region 4: Construction , construction on NY 259 northbound between NY 531 (Ogden) and Nichols Street -NY-31 (Ogden) right shoulder of 3 lanes closed until 4:00 PM",
+      "published": "Sat, 02 Jan 2027 07:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 43.1758801968334,
+      "longitude": -77.8045751372333
+    },
+    {
+      "type": "construction",
+      "title": "NY 54 both directions : Construction",
+      "description": "NYSDOT - Region 6: Construction , utility work on NY 54 both directions Liberty Street; End NY 415 overlap (Bath) to West Morris Street; start NY 415 overlap (Bath) All lanes of 1 lane open until 3:30 PM 2 lanes reduced to 1",
+      "published": "Sat, 02 Jan 2027 07:00:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.3370234114342,
+      "longitude": -77.3183358538004
+    },
+    {
+      "type": "construction",
+      "title": "I-787 both directions : Construction",
+      "description": "NYSDOT TMC - Albany: Construction , bridge work on I-787 both directions Exit 9E; NY 7 eastbound (Colonie) 1 Right lane and shoulder of 2 lanes closed northbound; All lanes of 2 lanes open southbound until 3:00 PM",
+      "published": "Sat, 02 Jan 2027 07:00:07 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 42.738575,
+      "longitude": -73.698823
+    },
+    {
+      "type": "construction",
+      "title": "TOWN LINE RD both directions : Construction",
+      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , construction on TOWN LINE RD both directions between BROOKSIDE DR (Southington) and RED STONE HL at CHIMNEY CREST LN (Bristol) All lanes of 1 lane open until 9:00 PM There may be lane and shoulder closures on Town Line Road and Red Stone Hill Road",
+      "published": "Sat, 02 Jan 2027 06:00:08 -0500",
+      "link": "https://511nj.org/",
+      "latitude": 41.6497127490642,
+      "longitude": -72.8818944527624
+    },
+    {
+      "type": "construction",
       "title": "Bear Mountain Bridge both directions : Construction",
       "description": "NYS Bridge Authority: Construction, construction on Bear Mountain Bridge both directions Rockland/Orange County Side (Bear Mountain) All lanes open . Active plows and sanders, use caution.",
       "published": "Fri, 01 Jan 2027 23:42:56 -0500",
       "link": "https://511nj.org/",
       "latitude": 41.3200053753857,
       "longitude": -73.9868602708262
-    },
-    {
-      "type": "construction",
-      "title": "I-95 both directions : Construction",
-      "description": "CT DOT-Bridgeport-Oper: Construction , bridge work on I-95 both directions between Exit 62 - Duck Hole Road (Madison) and Exit 63 - CT 81 (Clinton) 1 Left lane of 2 lanes closed until 5:30 AM",
-      "published": "Fri, 01 Jan 2027 19:26:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.290560084293,
-      "longitude": -72.5696520230314
-    },
-    {
-      "type": "construction",
-      "title": "NY 7 westbound : Construction",
-      "description": "NYSDOT TMC - Albany: Construction , utility work on NY 7 westbound Burdett Avenue (Troy) 1 Right lane of 2 lanes closed until 6:00 AM",
-      "published": "Fri, 01 Jan 2027 19:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 42.7382795564126,
-      "longitude": -73.670116572279
-    },
-    {
-      "type": "construction",
-      "title": "I-84 both directions : Construction",
-      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , construction on I-84 both directions between Exit 33 - CT 72 (Plainville) and Exit 40 - CT 71/New Britain Avenue (West Hartford) All lanes of 3 lanes open until 6:00 AM Motorists can expect lane closures",
-      "published": "Fri, 01 Jan 2027 18:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.6531748340362,
-      "longitude": -72.8544672851119
-    },
-    {
-      "type": "construction",
-      "title": "GRAVEL ST both directions : Construction",
-      "description": "CT DOT-Newington-HWY-Oper Ctr: Construction , reconstruction on GRAVEL ST both directions between HORSESHOE DR (Meriden) and BALDWIN AVE (Meriden) All lanes of 3 lanes open until 6:00 AM There will be lane closures",
-      "published": "Fri, 01 Jan 2027 18:00:07 -0500",
-      "link": "https://511nj.org/",
-      "latitude": 41.5396481489067,
-      "longitude": -72.7739282824416
     },
     {
       "type": "construction",
@@ -782,15 +869,6 @@
     },
     {
       "type": "construction",
-      "title": "I-81 southbound : Construction",
-      "description": "NYSDOT - Region 3: Construction , roadwork on I-81 southbound between Exit 73 - US 20 (La Fayette) and LaFayette Weigh Station (La Fayette) right shoulder of 3 lanes closed until 3:00 PM on December 31,2026",
-      "published": "Fri, 24 Jul 2026 07:16:07 -0400",
-      "link": "https://511nj.org/",
-      "latitude": 42.892885,
-      "longitude": -76.110214
-    },
-    {
-      "type": "construction",
       "title": "Port Street westbound : Construction",
       "description": "Port Authority NY/NJ: Construction on Port Street westbound Outer Port Street (Newark) to Brewster Road (Newark) 1 Left lane of 3 lanes closed until further notice",
       "published": "Fri, 18 Dec 2026 10:46:01 -0500",
@@ -943,152 +1021,11 @@
       "longitude": -74.1505620476053
     }
   ],
-  "news": [
-    {
-      "title": "Joint Effort Witherspoon - Jackson Community Princeton Safe Streets ⋆ Princeton , NJ local news",
-      "url": "https://planetprinceton.com/event/joint-effort-witherspoon-jackson-community-princeton-safe-streets/2027-01-02/",
-      "domain": "planetprinceton.com",
-      "seenDate": "20270102T061500Z",
-      "image": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=196954&type=planetprinceton-com&hash=a67b2210c69bcf2af1f65e55535e2e83"
-    },
-    {
-      "title": "Devils Allow Two Goals on First Three Shots in Third Period , Lose 3 - 1 to Ducks",
-      "url": "https://www.allaboutthejersey.com/devils-game-recaps/76951/devils-allow-two-goals-on-three-shots-in-third-period-lose-3-1-to-ducks",
-      "domain": "allaboutthejersey.com",
-      "seenDate": "20270102T033000Z",
-      "image": "https://platform.allaboutthejersey.com/wp-content/uploads/sites/6/2027/01/gettyimages-2311919080.jpg?quality=90&strip=all&crop=0%2C25.313769375792%2C100%2C49.372461248417"
-    },
-    {
-      "title": "Ducks mount third - period rally , deal Devils sixth straight loss",
-      "url": "https://www.640wxsm.com/2027/01/01/ducks-mount-third-period-rally-deal-devils-sixth-straight-loss/",
-      "domain": "640wxsm.com",
-      "seenDate": "20270102T030000Z",
-      "image": "https://v4.dailysportspage.com/cumulus/image/890547/600/400/"
-    },
-    {
-      "title": "New federal scholarship tax credit : What families need to know",
-      "url": "https://www.nbcphiladelphia.com/news/local/federal-scholarship-tax-credit-pennsylvania-new-jersey-delaware/4520058/",
-      "domain": "nbcphiladelphia.com",
-      "seenDate": "20270102T024500Z",
-      "image": "https://media.nbcphiladelphia.com/2027/01/1.png"
-    },
-    {
-      "title": "Ducks mount third - period rally , deal Devils sixth straight loss",
-      "url": "https://www.joxfm.com/2027/01/01/ducks-mount-third-period-rally-deal-devils-sixth-straight-loss/",
-      "domain": "joxfm.com",
-      "seenDate": "20270102T020000Z",
-      "image": "https://v4.dailysportspage.com/cumulus/image/890547/600/400/"
-    },
-    {
-      "title": "  Dont Screw It Up ! Maplewood Mayor Warns Washington Dems in Swearing - In Speech",
-      "url": "https://villagegreennj.com/election/dont-screw-it-up-maplewood-mayor-warns-washington-dems-in-swearing-in-speech/",
-      "domain": "villagegreennj.com",
-      "seenDate": "20270102T020000Z",
-      "image": "https://villagegreennj.com/wp-content/uploads/2027/01/IMG_4487-scaled-e1798849737214.jpg"
-    },
-    {
-      "title": "Ducks mount third - period rally , deal Devils sixth straight loss",
-      "url": "http://www.heraldglobe.com/news/279538056/ducks-mount-third-period-rally-deal-devils-sixth-straight-loss",
-      "domain": "heraldglobe.com",
-      "seenDate": "20270102T020000Z",
-      "image": "https://chitra-api.kreatio.com/api/v1/wps/2711400/a3475aca-1ddb-4e7c-af2d-27e6d56bc607/0/MjZjM2NiOTMtNjd-600x315.jpg"
-    },
-    {
-      "title": "Mayor Breaks News With 2027 State of the Township Address : Major Development Coming to Village",
-      "url": "https://villagegreennj.com/election/mayor-breaks-news-with-2027-state-of-the-township-address-major-development-coming-to-village/",
-      "domain": "villagegreennj.com",
-      "seenDate": "20270102T020000Z",
-      "image": "https://villagegreennj.com/wp-content/uploads/2026/04/Rendering-on-Maplewood-Ave-771x514.png"
-    },
-    {
-      "title": "Turizmus - 24hod . sk",
-      "url": "https://www.24hod.sk/spravy/turizmus.html",
-      "domain": "24hod.sk",
-      "seenDate": "20270102T020000Z",
-      "image": "https://www.24hod.sk/images/24hod-og.jpg"
-    },
-    {
-      "title": "Will Toledo , Roberto Bolaño , and Some Notes on Growing Up",
-      "url": "https://nassauweekly.com/will-toledo-roberto-bolano-and-some-notes-on-growing-up/",
-      "domain": "nassauweekly.com",
-      "seenDate": "20270102T014500Z",
-      "image": "https://i0.wp.com/nassauweekly.com/wp-content/uploads/2022/04/pexels-pixabay-159490.jpg?fit=2200%2C1470"
-    },
-    {
-      "title": "Latest Dispatches",
-      "url": "https://newsroomamerica.com/?before=134642",
-      "domain": "newsroomamerica.com",
-      "seenDate": "20270102T001500Z",
-      "image": null
-    },
-    {
-      "title": "Latest Dispatches",
-      "url": "https://newsroomamerica.com/?before=134640",
-      "domain": "newsroomamerica.com",
-      "seenDate": "20270101T234500Z",
-      "image": null
-    },
-    {
-      "title": "Фрэнк Синатра : человек , который пел так , будто разговаривает с вами наедине",
-      "url": "https://vestikavkaza.ru/articles/frenk-sinatra-celovek-kotoryj-pel-tak-budto-razgovarivaet-s-vami-naedine.html",
-      "domain": "vestikavkaza.ru",
-      "seenDate": "20270101T224500Z",
-      "image": "https://vestikavkaza.ru/upload/2027-01-01/17988095676b37a7dfc8e3d7.90940717.jpg"
-    },
-    {
-      "title": "Latest Dispatches",
-      "url": "https://newsroomamerica.com/?before=134627",
-      "domain": "newsroomamerica.com",
-      "seenDate": "20270101T224500Z",
-      "image": null
-    },
-    {
-      "title": "Latest Dispatches",
-      "url": "https://newsroomamerica.com/?before=134620",
-      "domain": "newsroomamerica.com",
-      "seenDate": "20270101T211500Z",
-      "image": null
-    },
-    {
-      "title": "Northern Burlington FFA Heads for Turfgrass Nationals",
-      "url": "https://www.lancasterfarming.com/country-life/youth/northern-burlington-ffa-heads-for-turfgrass-nationals/article_346c2253-b4a6-4f33-b13b-45a9b398f134.html",
-      "domain": "lancasterfarming.com",
-      "seenDate": "20270101T211500Z",
-      "image": "https://bloximages.newyork1.vip.townnews.com/lancasterfarming.com/content/tncms/assets/v3/editorial/c/be/cbe25389-4312-4515-83c3-cd7fc824b9e9/6b33d95568599.image.jpg?crop=1147%2C602%2C0%2C266"
-    },
-    {
-      "title": "Potential 2028 Democratic contenders sharply divided over Trump scholarship program",
-      "url": "https://www.channel3000.com/news/potential-2028-democratic-contenders-sharply-divided-over-trump-scholarship-program/article_f59d6c6d-f11e-5926-816d-c1f749e50884.html",
-      "domain": "channel3000.com",
-      "seenDate": "20270101T211500Z",
-      "image": "https://bloximages.newyork1.vip.townnews.com/channel3000.com/content/tncms/assets/v3/editorial/1/04/1049940d-4364-5e49-8d6e-60c4b555c9b0/6b380bfa70b29.image.jpg?crop=1763%2C926%2C0%2C124"
-    },
-    {
-      "title": "New Jersey Mike location coming to Holyoke",
-      "url": "https://www.westernmassnews.com/2027/01/01/new-jersey-mikes-location-coming-holyoke/",
-      "domain": "westernmassnews.com",
-      "seenDate": "20270101T201500Z",
-      "image": "https://gray-wggb-prod.gtv-cdn.com/resizer/v2/VXA3QBNREFBULG772GFHTVQUZ4.jpg?auth=dffc967cbacb9ee396c50c53f4e2641cb2227c33a2fa6649affcbc11a38f3e92&smart=true"
-    },
-    {
-      "title": "New laws in 2027 : Minimum wage hikes , social media rules , AI disclosures and more",
-      "url": "https://www.wwaytv3.com/new-laws-in-2027-minimum-wage-hikes-social-media-rules-ai-disclosures-and-more/",
-      "domain": "wwaytv3.com",
-      "seenDate": "20270101T201500Z",
-      "image": "https://wpcdn.us-east-1.vip.tn-cloud.net/www.wwaytv3.com/content/uploads/2019/12/l/a/new-laws-e1798820504289.jpg"
-    },
-    {
-      "title": "Latest Dispatches",
-      "url": "https://newsroomamerica.com/?before=134614",
-      "domain": "newsroomamerica.com",
-      "seenDate": "20270101T200000Z",
-      "image": null
-    }
-  ],
+  "news": [],
   "statuses": {
     "weather": "available",
-    "incidents": "available: 7 records",
-    "construction": "available: 69 records",
-    "news": "available: 20 records"
+    "incidents": "available: 13 records",
+    "construction": "available: 76 records",
+    "news": "unavailable: HTTP Error 429: Too Many Requests"
   }
 }
